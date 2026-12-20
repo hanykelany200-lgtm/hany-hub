@@ -1478,7 +1478,9 @@
           </div>
           ${l.area ? `<div class="lead-area">${esc(l.area)}</div>` : ''}
           <div class="lead-actions">
-            <a class="lead-btn send" href="${esc(waLink(l.phone, msg))}" target="_blank" rel="noopener">ابعت · ${esc(l.phone)}</a>
+            ${/^01\d{9}$/.test(String(l.phone || ''))
+              ? `<a class="lead-btn send" href="${esc(waLink(l.phone, msg))}" target="_blank" rel="noopener">ابعت · ${esc(l.phone)}</a>`
+              : `<a class="lead-btn send" href="tel:${esc(l.phone)}">اتصل · ${esc(l.phone)}</a>`}
             <a class="lead-btn" href="tel:${esc(l.phone)}">اتصل</a>
             ${l.maps ? `<a class="lead-btn" href="${esc(l.maps)}" target="_blank" rel="noopener">الماب</a>` : ''}
           </div>
