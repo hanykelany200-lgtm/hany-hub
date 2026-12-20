@@ -1458,8 +1458,8 @@
       </section>
 
       <div class="leadbar">
-        <span>${fmtNum(list.length)} عميل النهاردة</span>
-        <span>تحديث آخر: ${esc(upd)}</span>
+        <span>عملاء محتملين: ${fmtNum(list.length)}</span>
+        <span>آخر تحديث: ${esc(upd)}</span>
       </div>
 
       <div class="fr-msghead">الرسالة اللي بتبعت</div>
@@ -1483,6 +1483,7 @@
               : `<a class="lead-btn send" href="tel:${esc(l.phone)}">اتصل · ${esc(l.phone)}</a>`}
             <a class="lead-btn" href="tel:${esc(l.phone)}">اتصل</a>
             ${l.maps ? `<a class="lead-btn" href="${esc(l.maps)}" target="_blank" rel="noopener">الماب</a>` : ''}
+            ${l.link ? `<a class="lead-btn page" href="${esc(l.link)}" target="_blank" rel="noopener">الصفحة ↗</a>` : ''}
           </div>
         </div>`).join('') : `<div class="empty"><b>مفيش عملاء لسه</b>ملف leads.json لسه ما اتحمّلش.</div>`}`;
   }
