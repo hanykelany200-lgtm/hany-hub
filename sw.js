@@ -1,4 +1,4 @@
-const CACHE = 'hanyhub-v6';
+const CACHE = 'hanyhub-v7';
 const SHELL = [
   './',
   'index.html',
