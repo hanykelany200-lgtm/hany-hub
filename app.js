@@ -318,6 +318,11 @@
           </div>
           <span class="hero-date">bytetechsuite.com</span>
         </div>
+        <div class="hero-stats">
+          <div class="stat accent"><b>٦</b><span>أنظمة شغالة</span></div>
+          <div class="stat"><b>٤</b><span>قطاعات</span></div>
+          <div class="stat"><b>+٣٠ ألف</b><span>صنف في Byte POS</span></div>
+        </div>
       </section>
 
       <div class="section-title"><b>البروجكتس</b><span>كل واحد ليه صفحة</span></div>
