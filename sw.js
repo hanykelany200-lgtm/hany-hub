@@ -1,4 +1,4 @@
-const CACHE = 'hanyhub-v2';
+const CACHE = 'hanyhub-v3';
 const SHELL = [
   './',
   'index.html',
@@ -23,7 +23,7 @@ self.addEventListener('activate', e => {
 });
 
 function networkFirst(req) {
-  return fetch(req).then(res => {
+  return fetch(req, { cache: 'no-cache' }).then(res => {
     if (res && res.ok) {
       const copy = res.clone();
       caches.open(CACHE).then(c => c.put(req, copy));
