@@ -519,6 +519,7 @@ button{font:inherit;color:inherit}
   background:var(--accent-soft);border:1px solid var(--accent-line);
   font-size:clamp(10.5px,2.9vw,12px);color:var(--accent);font-weight:500;
 }
+.lead-btn.page{color:var(--accent);border-color:var(--accent-line)}
 .lead-btn.send{
   background:var(--accent);color:var(--accent-ink);border-color:transparent;font-weight:600;
 }
