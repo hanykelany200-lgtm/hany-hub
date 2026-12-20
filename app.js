@@ -284,14 +284,14 @@
         const open = openSkill === s.id;
         return `
         <article class="skill ${open ? 'open' : ''}" data-skill="${s.id}">
-          <div class="skill-head" data-toggle-skill="${s.id}">
+          <button class="skill-head" type="button" data-toggle-skill="${s.id}" aria-expanded="${open}">
             <span class="skill-badge">${s.badge}</span>
-            <div class="skill-main">
-              <div class="skill-name">${esc(s.name)}</div>
-              <div class="skill-sub">${esc(s.sub)} — ${fmtNum(st.d)} من ${fmtNum(st.total)}</div>
-            </div>
+            <span class="skill-main">
+              <span class="skill-name">${esc(s.name)}</span>
+              <span class="skill-sub">${esc(s.sub)} — ${fmtNum(st.d)} من ${fmtNum(st.total)}</span>
+            </span>
             <span class="skill-pct">${st.pct === 100 ? 'تم ✓' : fmtNum(st.pct) + '٪'}</span>
-          </div>
+          </button>
           <div class="bar" style="margin:0 14px 0"><i style="width:${st.pct}%"></i></div>
           <div class="skill-body">
             ${s.items.map(i => {

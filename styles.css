@@ -159,15 +159,15 @@ body{
   transition:border-color .25s ease;
 }
 .skill.open{border-color:rgba(45,212,191,.3)}
-.skill-head{display:flex;align-items:center;gap:12px;padding:14px;cursor:pointer;user-select:none}
+.skill-head{display:flex;align-items:center;gap:12px;padding:14px;cursor:pointer;user-select:none;width:100%;background:none;border:none;font-family:inherit;color:inherit;text-align:start}
 .skill-badge{
   width:40px;height:40px;border-radius:13px;display:grid;place-items:center;flex:0 0 auto;
   background:rgba(45,212,191,.1);border:1px solid rgba(45,212,191,.22);color:var(--accent);
   font-weight:600;font-size:15px;
 }
-.skill-main{flex:1;min-width:0}
-.skill-name{font-size:14px;font-weight:600;margin-bottom:3px}
-.skill-sub{font-size:11px;color:var(--muted)}
+.skill-main{flex:1;min-width:0;display:flex;flex-direction:column;gap:3px}
+.skill-name{font-size:14px;font-weight:600;display:block}
+.skill-sub{font-size:11px;color:var(--muted);display:block}
 .skill-pct{font-size:12px;color:var(--accent);font-weight:600;min-width:38px;text-align:left}
 .skill-body{padding:0 14px 14px;display:none}
 .skill.open .skill-body{display:block}
