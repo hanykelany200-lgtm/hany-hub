@@ -1,4 +1,4 @@
-const CACHE = 'hanyhub-v1';
+const CACHE = 'hanyhub-v2';
 const SHELL = [
   './',
   'index.html',
@@ -22,40 +22,30 @@ self.addEventListener('activate', e => {
   );
 });
 
+function networkFirst(req) {
+  return fetch(req).then(res => {
+    if (res && res.ok) {
+      const copy = res.clone();
+      caches.open(CACHE).then(c => c.put(req, copy));
+    }
+    return res;
+  }).catch(() => caches.match(req));
+}
+
 self.addEventListener('fetch', e => {
   const req = e.request;
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
+  if (url.origin !== self.location.origin) return;
 
-  // التاسكات: الشبكة الأول عشان أي تعديل في الملف يبان
-  if (url.pathname.endsWith('/data/tasks.json')) {
-    e.respondWith(
-      fetch(req).then(res => {
-        const copy = res.clone();
-        caches.open(CACHE).then(c => c.put(req, copy));
-        return res;
-      }).catch(() => caches.match(req))
-    );
-    return;
-  }
-
-  // صفحات: الشبكة الأول وبعدين الكاش
+  // كل ملفات التطبيق: الشبكة الأول عشان أي تحديث يبان، والكاش وقت الأوفلاين
   if (req.mode === 'navigate') {
-    e.respondWith(
-      fetch(req).catch(() => caches.match('index.html').then(r => r || caches.match('./')))
-    );
+    e.respondWith(networkFirst(req).then(r => r || caches.match('index.html')));
     return;
   }
-
-  // الباقي: الكاش الأول مع تحديث في الخلفية
-  e.respondWith(
-    caches.match(req).then(hit => {
-      const net = fetch(req).then(res => {
-        const copy = res.clone();
-        caches.open(CACHE).then(c => c.put(req, copy));
-        return res;
-      }).catch(() => hit);
-      return hit || net;
-    })
-  );
+  if (/\.(png|jpg|jpeg|svg|webp|ico)$/.test(url.pathname)) {
+    e.respondWith(caches.match(req).then(hit => hit || networkFirst(req)));
+    return;
+  }
+  e.respondWith(networkFirst(req));
 });
