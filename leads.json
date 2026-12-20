@@ -1,738 +1,755 @@
 {
- "updated": "2026-12-20",
- "note": "أرقام من دليل أعمال عام (دليل شوية)، اتأكدت منها محل محل. كلها موبايل عشان زرار الإرسال يفتح واتساب على الرقم.",
- "systems": {
-  "pos": [
-   {
-    "name": "الصفا والمروة للاجهزة الكهربائية",
-    "area": "المنوفية",
-    "phone": "01203604044",
-    "maps": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D8%B5%D9%81%D8%A7%20%D9%88%D8%A7%D9%84%D9%85%D8%B1%D9%88%D8%A9%20%D9%84%D9%84%D8%A7%D8%AC%D9%87%D8%B2%D8%A9%20%D8%A7%D9%84%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A6%D9%8A%D8%A9%20%2C%20%D9%82%D8%B1%D9%8A%D8%A9%20%D8%A8%D9%88%D9%87%D8%A9%20%D8%B4%D8%B7%D8%A7%D9%86%D9%88%D9%81%2C%20%D8%A7%D8%B4%D9%85%D9%88%D9%86%2C%20%D8%A7%D9%84%D9%85%D9%86%D9%88%D9%81%D9%8A%D8%A9.%20%D8%A7%D8%B4%D9%85%D9%88%D9%86%2C%20%D8%A7%D9%84%D9%85%D9%86%D9%88%D9%81%D9%8A%D8%A9"
-   },
-   {
-    "name": "الادهم للاجهزة الكهربائية",
-    "area": "المنوفية",
-    "phone": "01011505114",
-    "maps": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D8%A7%D8%AF%D9%87%D9%85%20%D9%84%D9%84%D8%A7%D8%AC%D9%87%D8%B2%D8%A9%20%D8%A7%D9%84%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A6%D9%8A%D8%A9%2012%20%D8%B4%20%D8%A7%D9%84%D8%B1%D8%AD%D9%85%D8%A9%2C%20%D9%85%D9%86%D9%88%D9%81%2C%20%D8%A7%D9%84%D9%85%D9%86%D9%88%D9%81%D9%8A%D8%A9.%20%D9%85%D9%86%D9%88%D9%81%2C%20%D8%A7%D9%84%D9%85%D9%86%D9%88%D9%81%D9%8A%D8%A9"
-   },
-   {
-    "name": "اية للاجهزة الكهربائية",
-    "area": "المنوفية",
-    "phone": "01289803955",
-    "maps": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%8A%D8%A9%20%D9%84%D9%84%D8%A7%D8%AC%D9%87%D8%B2%D8%A9%20%D8%A7%D9%84%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A6%D9%8A%D8%A9%2090%20%D8%B4%20%D8%A7%D9%84%D8%AC%D9%84%D8%A7%D8%A1%2C%20%D9%85%D9%86%D9%88%D9%81%2C%20%D8%A7%D9%84%D9%85%D9%86%D9%88%D9%81%D9%8A%D8%A9.%20%D9%85%D9%86%D9%88%D9%81%2C%20%D8%A7%D9%84%D9%85%D9%86%D9%88%D9%81%D9%8A%D8%A9"
-   },
-   {
-    "name": "شارع عبد العزيز للاجهزة المنزلية",
-    "area": "الجيزة",
-    "phone": "01227757111",
-    "maps": "https://www.google.com/maps/search/?api=1&query=%D8%B4%D8%A7%D8%B1%D8%B9%20%D8%B9%D8%A8%D8%AF%20%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2%20%D9%84%D9%84%D8%A7%D8%AC%D9%87%D8%B2%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D8%B2%D9%84%D9%8A%D8%A9%2035%20%D8%B4%20%D9%83%D8%B9%D8%A7%D8%A8%D9%8A%D8%B4%2C%20%D8%A7%D9%84%D8%B7%D9%88%D8%A7%D8%A8%D9%82%2C%20%D9%81%D9%8A%D8%B5%D9%84%2C%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9.%20%D9%81%D9%8A%D8%B5%D9%84%2C%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9"
-   },
-   {
-    "name": "عمادة للاجهزة الكهربية",
-    "area": "الجيزة",
-    "phone": "01224035357",
-    "maps": "https://www.google.com/maps/search/?api=1&query=%D8%B9%D9%85%D8%A7%D8%AF%D8%A9%20%D9%84%D9%84%D8%A7%D8%AC%D9%87%D8%B2%D8%A9%20%D8%A7%D9%84%D9%83%D9%87%D8%B1%D8%A8%D9%8A%D8%A9%20%D8%B4%20%D8%A7%D9%84%D9%85%D9%84%D9%83%D8%A9%2C%20%D9%81%D9%8A%D8%B5%D9%84%2C%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9.%20%D9%81%D9%8A%D8%B5%D9%84%2C%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9"
-   },
-   {
-    "name": "الاولى",
-    "area": "الجيزة",
-    "phone": "01276949514",
-    "maps": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D8%A7%D9%88%D9%84%D9%89%202%20%D8%B4%20%D8%B9%D8%A8%D8%AF%20%D8%A7%D9%84%D9%81%D8%AA%D8%A7%D8%AD%20%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82%D9%89%2C%20%D9%81%D9%8A%D8%B5%D9%84%2C%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9.%20%D9%81%D9%8A%D8%B5%D9%84%2C%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9"
-   },
-   {
-    "name": "المتخصص",
-    "area": "الجيزة",
-    "phone": "01223623541",
-    "maps": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D9%85%D8%AA%D8%AE%D8%B5%D8%B5%205%20%D8%B4%20%D8%B3%D8%B9%D9%8A%D8%AF%20%D8%B9%D9%84%D9%89%2C%20%D9%81%D9%8A%D8%B5%D9%84%2C%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9.%20%D9%81%D9%8A%D8%B5%D9%84%2C%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9"
-   },
-   {
-    "name": "المصطفى",
-    "area": "الجيزة",
-    "phone": "01271251293",
-    "maps": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%B4%20%D9%85%D8%AD%D9%85%D9%88%D8%AF%20%D8%A8%D8%AF%D9%88%D9%89%2C%20%D9%81%D9%8A%D8%B5%D9%84%2C%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9.%20%D9%81%D9%8A%D8%B5%D9%84%2C%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9"
-   },
-   {
-    "name": "الراعى",
-    "area": "الجيزة",
-    "phone": "01221299334",
-    "maps": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D8%B1%D8%A7%D8%B9%D9%89%2026%20%D8%B4%20%D9%83%D8%B9%D8%A8%D9%8A%D8%B4%2C%20%D9%81%D9%8A%D8%B5%D9%84%2C%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9.%20%D9%81%D9%8A%D8%B5%D9%84%2C%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9"
-   },
-   {
-    "name": "المصطفى",
-    "area": "الجيزة",
-    "phone": "01005114063",
-    "maps": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%B4%20%D9%85%D8%B9%D8%B3%D9%83%D8%B1%20%D8%A7%D9%84%D9%83%D8%B4%D8%A7%D9%81%D8%A9%2C%20%D9%81%D9%8A%D8%B5%D9%84%2C%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9.%20%D9%81%D9%8A%D8%B5%D9%84%2C%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9"
-   },
-   {
-    "name": "الاقصى للاجهزة الكهربائية",
-    "area": "المعادي",
-    "phone": "01114079890",
-    "maps": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D8%A7%D9%82%D8%B5%D9%89%20%D9%84%D9%84%D8%A7%D8%AC%D9%87%D8%B2%D8%A9%20%D8%A7%D9%84%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A6%D9%8A%D8%A9%2018%20%D8%B4%20%D8%AD%D8%B3%D9%86%D9%8A%D9%86%20%D8%AF%D8%B3%D9%88%D9%82%D9%89%2C%20%D8%AD%D8%AF%D8%A7%D8%A6%D9%82%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%89%2C%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%89%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%89%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
-   },
-   {
-    "name": "مركز عرابى للاجهزة الكهربائية",
-    "area": "المعادي",
-    "phone": "01225686173",
-    "maps": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B1%D9%83%D8%B2%20%D8%B9%D8%B1%D8%A7%D8%A8%D9%89%20%D9%84%D9%84%D8%A7%D8%AC%D9%87%D8%B2%D8%A9%20%D8%A7%D9%84%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A6%D9%8A%D8%A9%207%20%D8%B4%2010%2C%20%D8%AD%D8%AF%D8%A7%D8%A6%D9%82%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%89%2C%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%89%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%89%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
-   },
-   {
-    "name": "المصرية للاجهزة المنزلية",
-    "area": "المعادي",
-    "phone": "01019826931",
-    "maps": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9%20%D9%84%D9%84%D8%A7%D8%AC%D9%87%D8%B2%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D8%B2%D9%84%D9%8A%D8%A9%2029%20%D8%B4%20%D8%A7%D9%84%D8%AA%D8%AD%D8%B1%D9%8A%D8%B1%20%D8%A7%D9%84%D8%BA%D8%B1%D8%A8%D9%89%2C%20%D9%85%D8%AA%D9%81%D8%B1%D8%B9%20%D9%85%D9%86%20%D8%B4%20%D8%B9%D8%A8%D8%AF%20%D8%A7%D9%84%D8%AD%D9%85%D9%8A%D8%AF%20%D9%85%D9%83%D9%89%2C%20%D8%AD%D8%AF%D8%A7%D8%A6%D9%82%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%89%2C%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%89%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%89%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
-   },
-   {
-    "name": "السندباد للاجهزة الكهربائية",
-    "area": "شبرا الخيمة",
-    "phone": "01227771598",
-    "maps": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D8%B3%D9%86%D8%AF%D8%A8%D8%A7%D8%AF%20%D9%84%D9%84%D8%A7%D8%AC%D9%87%D8%B2%D8%A9%20%D8%A7%D9%84%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A6%D9%8A%D8%A9%203%20%D8%B4%20%D8%A7%D9%84%D8%AC%D9%84%D8%A7%D8%A1%2C%20%D9%85%D8%AA%D9%81%D8%B1%D8%B9%20%D9%85%D9%86%20%D8%B4%20%D8%A7%D8%AD%D9%85%D8%AF%20%D8%B9%D8%B1%D8%A7%D8%A8%D9%89%2C%20%D8%B4%D8%A8%D8%B1%D8%A7%20%D8%A7%D9%84%D8%AE%D9%8A%D9%85%D8%A9%2C%20%D8%A7%D9%84%D9%82%D9%84%D9%8A%D9%88%D8%A8%D9%8A%D8%A9.%20%D8%B4%D8%A8%D8%B1%D8%A7%20%D8%A7%D9%84%D8%AE%D9%8A%D9%85%D8%A9%2C%20%D8%A7%D9%84%D9%82%D9%84%D9%8A%D9%88%D8%A8%D9%8A%D8%A9"
-   },
-   {
-    "name": "الصعيدى للاجهزة الكهربائية",
-    "area": "شبرا الخيمة",
-    "phone": "01270977723",
-    "maps": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D8%B5%D8%B9%D9%8A%D8%AF%D9%89%20%D9%84%D9%84%D8%A7%D8%AC%D9%87%D8%B2%D8%A9%20%D8%A7%D9%84%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A6%D9%8A%D8%A9%203%20%D8%B4%20%D9%85%D8%AF%D8%B1%D8%B3%D8%A9%20%D8%A8%D9%86%20%D8%AE%D9%84%D8%AF%D9%88%D9%86%2C%20%D8%B4%D8%A8%D8%B1%D8%A7%20%D8%A7%D9%84%D8%AE%D9%8A%D9%85%D8%A9%2C%20%D8%A7%D9%84%D9%82%D9%84%D9%8A%D9%88%D8%A8%D9%8A%D8%A9.%20%D8%B4%D8%A8%D8%B1%D8%A7%20%D8%A7%D9%84%D8%AE%D9%8A%D9%85%D8%A9%2C%20%D8%A7%D9%84%D9%82%D9%84%D9%8A%D9%88%D8%A8%D9%8A%D8%A9"
-   },
-   {
-    "name": "مكس للاجهزة الكهربائية",
-    "area": "شبرا الخيمة",
-    "phone": "01281937833",
-    "maps": "https://www.google.com/maps/search/?api=1&query=%D9%85%D9%83%D8%B3%20%D9%84%D9%84%D8%A7%D8%AC%D9%87%D8%B2%D8%A9%20%D8%A7%D9%84%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A6%D9%8A%D8%A9%207%20%D8%B4%20%D8%A7%D9%84%D8%B4%D8%B9%D8%B1%D8%A7%D9%88%D9%89%2C%20%D8%B4%D8%A8%D8%B1%D8%A7%20%D8%A7%D9%84%D8%AE%D9%8A%D9%85%D8%A9%2C%20%D8%A7%D9%84%D9%82%D9%84%D9%8A%D9%88%D8%A8%D9%8A%D8%A9.%20%D8%B4%D8%A8%D8%B1%D8%A7%20%D8%A7%D9%84%D8%AE%D9%8A%D9%85%D8%A9%2C%20%D8%A7%D9%84%D9%82%D9%84%D9%8A%D9%88%D8%A8%D9%8A%D8%A9"
-   },
-   {
-    "name": "المحبة للاجهزة الكهربائية",
-    "area": "شبرا الخيمة",
-    "phone": "01286295319",
-    "maps": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D9%85%D8%AD%D8%A8%D8%A9%20%D9%84%D9%84%D8%A7%D8%AC%D9%87%D8%B2%D8%A9%20%D8%A7%D9%84%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A6%D9%8A%D8%A9%2023%20%D8%B4%20%D8%A7%D9%84%D9%88%D8%B7%D9%86%2C%20%D8%B4%D8%A8%D8%B1%D8%A7%20%D8%A7%D9%84%D8%AE%D9%8A%D9%85%D8%A9%2C%20%D8%A7%D9%84%D9%82%D9%84%D9%8A%D9%88%D8%A8%D9%8A%D8%A9.%20%D8%B4%D8%A8%D8%B1%D8%A7%20%D8%A7%D9%84%D8%AE%D9%8A%D9%85%D8%A9%2C%20%D8%A7%D9%84%D9%82%D9%84%D9%8A%D9%88%D8%A8%D9%8A%D8%A9"
-   },
-   {
-    "name": "سارة للاجهزة الكهربائية",
-    "area": "شبرا الخيمة",
-    "phone": "01006820310",
-    "maps": "https://www.google.com/maps/search/?api=1&query=%D8%B3%D8%A7%D8%B1%D8%A9%20%D9%84%D9%84%D8%A7%D8%AC%D9%87%D8%B2%D8%A9%20%D8%A7%D9%84%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A6%D9%8A%D8%A9%2054%20%D8%B4%20%D8%A7%D9%84%D9%85%D9%84%D8%A7%D8%AD%2C%20%D8%B4%D8%A8%D8%B1%D8%A7%20%D8%A7%D9%84%D8%AE%D9%8A%D9%85%D8%A9%2C%20%D8%A7%D9%84%D9%82%D9%84%D9%8A%D9%88%D8%A8%D9%8A%D8%A9.%20%D8%B4%D8%A8%D8%B1%D8%A7%20%D8%A7%D9%84%D8%AE%D9%8A%D9%85%D8%A9%2C%20%D8%A7%D9%84%D9%82%D9%84%D9%8A%D9%88%D8%A8%D9%8A%D8%A9"
-   },
-   {
-    "name": "عمار للاجهزة المنزلية",
-    "area": "المنوفية",
-    "phone": "01201536204",
-    "maps": "https://www.google.com/maps/search/?api=1&query=%D8%B9%D9%85%D8%A7%D8%B1%20%D9%84%D9%84%D8%A7%D8%AC%D9%87%D8%B2%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D8%B2%D9%84%D9%8A%D8%A9%2030%20%D8%B4%20%D8%A7%D9%84%D8%B1%D9%88%D8%B6%D8%A9%2C%20%D8%A7%D8%B4%D9%85%D9%88%D9%86%2C%20%D8%A7%D9%84%D9%85%D9%86%D9%88%D9%81%D9%8A%D8%A9.%20%D8%A7%D8%B4%D9%85%D9%88%D9%86%2C%20%D8%A7%D9%84%D9%85%D9%86%D9%88%D9%81%D9%8A%D8%A9"
-   },
-   {
-    "name": "العربى للاجهزة المنزلية",
-    "area": "المنوفية",
-    "phone": "01092616241",
-    "maps": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%89%20%D9%84%D9%84%D8%A7%D8%AC%D9%87%D8%B2%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D8%B2%D9%84%D9%8A%D8%A9%2027%20%D8%B4%20%D8%B3%D8%B9%D8%AF%20%D8%B2%D8%BA%D9%84%D9%88%D9%84%2C%20%D8%A7%D8%B4%D9%85%D9%88%D9%86%2C%20%D8%A7%D9%84%D9%85%D9%86%D9%88%D9%81%D9%8A%D8%A9.%20%D8%A7%D8%B4%D9%85%D9%88%D9%86%2C%20%D8%A7%D9%84%D9%85%D9%86%D9%88%D9%81%D9%8A%D8%A9"
-   }
-  ],
-  "cafeflow": [
-   {
-    "name": "كافيه على اد الايد",
-    "area": "القاهرة",
-    "phone": "01009411555",
-    "maps": "https://www.google.com/maps/search/?api=1&query=%D9%83%D8%A7%D9%81%D9%8A%D9%87%20%D8%B9%D9%84%D9%89%20%D8%A7%D8%AF%20%D8%A7%D9%84%D8%A7%D9%8A%D8%AF%2019%20%D8%B4%20%D9%87%D8%AF%D9%89%20%D8%B4%D8%B9%D8%B1%D8%A7%D9%88%D9%89%2C%20%D9%85%D8%AA%D9%81%D8%B1%D8%B9%20%D9%85%D9%86%20%D8%B4%20%D9%8A%D9%88%D8%B3%D9%81%20%D8%A7%D9%84%D8%AC%D9%86%D8%AF%D9%89%2C%20%D9%88%D8%B3%D8%B7%20%D8%A7%D9%84%D8%A8%D9%84%D8%AF%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.%20%D9%88%D8%B3%D8%B7%20%D8%A7%D9%84%D8%A8%D9%84%D8%AF%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
-   },
-   {
-    "name": "كافيتشى كافيه",
-    "area": "مصر الجديدة",
-    "phone": "01000900076",
-    "maps": "https://www.google.com/maps/search/?api=1&query=%D9%83%D8%A7%D9%81%D9%8A%D8%AA%D8%B4%D9%89%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%2076%20%D8%B4%20%D8%A7%D9%84%D8%AD%D8%AC%D8%A7%D8%B2%2C%20%D9%85%D9%8A%D8%AF%D8%A7%D9%86%20%D8%A7%D9%84%D8%AD%D8%AC%D8%A7%D8%B2%2C%20%D9%85%D8%B5%D8%B1%20%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.%20%D9%85%D8%B5%D8%B1%20%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
-   },
-   {
-    "name": "اى وان كافيه",
-    "area": "حلوان",
-    "phone": "01018811142",
-    "maps": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%89%20%D9%88%D8%A7%D9%86%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%2036%20%D8%A8%20%D8%B4%20%D8%B4%D8%B1%D9%8A%D9%81%2C%20%D8%AD%D9%84%D9%88%D8%A7%D9%86%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.%20%D8%AD%D9%84%D9%88%D8%A7%D9%86%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
-   },
-   {
-    "name": "مطعم عبده كباب",
-    "area": "المعادي",
-    "phone": "01122237005",
-    "maps": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%B9%D8%A8%D8%AF%D9%87%20%D9%83%D8%A8%D8%A7%D8%A8%2031%20%D8%B9%D9%85%D8%A7%D8%B1%D8%A7%D8%AA%20%D8%B5%D9%82%D8%B1%20%D9%82%D8%B1%D9%8A%D8%B4%2C%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%89%20%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9%2C%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%89%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%89%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
-   },
-   {
-    "name": "مطعم كبسة",
-    "area": "حلوان",
-    "phone": "01145702430",
-    "maps": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D9%83%D8%A8%D8%B3%D8%A9%2019%20%D8%B4%20%D8%B9%D8%A8%D8%AF%20%D8%A7%D9%84%D8%B1%D8%AD%D9%85%D9%86%2C%20%D8%AA%D9%82%D8%A7%D8%B7%D8%B9%20%D8%B4%20%D8%AE%D8%B3%D8%B1%D9%88%2C%20%D8%AD%D9%84%D9%88%D8%A7%D9%86%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.%20%D8%AD%D9%84%D9%88%D8%A7%D9%86%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
-   },
-   {
-    "name": "مطعم ماى القليوبى",
-    "area": "القاهرة",
-    "phone": "01111696945",
-    "maps": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D9%85%D8%A7%D9%89%20%D8%A7%D9%84%D9%82%D9%84%D9%8A%D9%88%D8%A8%D9%89%202%20%D8%A3%20%D8%B4%20%D8%AC%D8%B3%D8%B1%20%D8%A7%D9%84%D8%B3%D9%88%D9%8A%D8%B3%2C%20%D8%AA%D9%82%D8%A7%D8%B7%D8%B9%20%D8%B4%20%D8%A7%D8%AD%D9%85%D8%AF%20%D8%B9%D8%B5%D9%85%D8%AA%2C%20%D8%AC%D8%B3%D8%B1%20%D8%A7%D9%84%D8%B3%D9%88%D9%8A%D8%B3%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.%20%D8%AC%D8%B3%D8%B1%20%D8%A7%D9%84%D8%B3%D9%88%D9%8A%D8%B3%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
-   },
-   {
-    "name": "مطعم شامينا",
-    "area": "شبرا",
-    "phone": "01206905308",
-    "maps": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%B4%D8%A7%D9%85%D9%8A%D9%86%D8%A7%20117%20%D8%B4%20%D8%A7%D9%84%D8%AA%D8%B1%D8%B9%D8%A9%20%D8%A7%D9%84%D8%A8%D9%88%D9%84%D8%A7%D9%82%D9%8A%D8%A9%2C%20%D8%B4%D8%A8%D8%B1%D8%A7%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.%20%D8%B4%D8%A8%D8%B1%D8%A7%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
-   },
-   {
-    "name": "شقاوة كافيه",
-    "area": "الهرم",
-    "phone": "01116336152",
-    "maps": "https://www.google.com/maps/search/?api=1&query=%D8%B4%D9%82%D8%A7%D9%88%D8%A9%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%2055%20%D8%B4%20%D9%85%D8%AD%D9%85%D8%AF%20%D9%85%D8%AA%D9%88%D9%84%D9%89%20%D8%A7%D9%84%D8%B4%D8%B9%D8%B1%D8%A7%D9%88%D9%89%2C%20%D8%A7%D9%84%D9%87%D8%B1%D9%85%2C%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9.%20%D8%A7%D9%84%D9%87%D8%B1%D9%85%2C%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9"
-   },
-   {
-    "name": "كافيه القلعة",
-    "area": "المهندسين",
-    "phone": "01123210513",
-    "maps": "https://www.google.com/maps/search/?api=1&query=%D9%83%D8%A7%D9%81%D9%8A%D9%87%20%D8%A7%D9%84%D9%82%D9%84%D8%B9%D8%A9%209%20%D8%B4%20%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1%20%D9%85%D8%AA%D9%81%D8%B1%D8%B9%20%D9%85%D9%86%20%D8%B4%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A7%D9%84%D8%AF%D9%88%D9%84%20%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9%2C%20%D8%A7%D9%84%D9%85%D9%87%D9%86%D8%AF%D8%B3%D9%8A%D9%86%2C%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9.%20%D8%A7%D9%84%D9%85%D9%87%D9%86%D8%AF%D8%B3%D9%8A%D9%86%2C%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9"
-   },
-   {
-    "name": "طيبة كافيه",
-    "area": "الهرم",
-    "phone": "01009350808",
-    "maps": "https://www.google.com/maps/search/?api=1&query=%D8%B7%D9%8A%D8%A8%D8%A9%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%201%20%D8%B4%20%D9%85%D8%AD%D9%85%D8%AF%20%D9%85%D8%AA%D9%88%D9%84%D9%89%20%D8%A7%D9%84%D8%B4%D8%B9%D8%B1%D9%88%D8%A7%D9%89%2C%20%D8%A7%D9%84%D9%85%D8%B1%D9%8A%D9%88%D8%B7%D9%8A%D8%A9%2C%20%D8%A7%D9%84%D9%87%D8%B1%D9%85%2C%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9.%20%D8%A7%D9%84%D9%87%D8%B1%D9%85%2C%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9"
-   },
-   {
-    "name": "تويتا كافيه",
-    "area": "المهندسين",
-    "phone": "01096199907",
-    "maps": "https://www.google.com/maps/search/?api=1&query=%D8%AA%D9%88%D9%8A%D8%AA%D8%A7%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%2023%20%D8%B4%20%D8%B4%D9%87%D8%A7%D8%A8%2C%20%D8%A7%D9%84%D9%85%D9%87%D9%86%D8%AF%D8%B3%D9%8A%D9%86%2C%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9.%20%D8%A7%D9%84%D9%85%D9%87%D9%86%D8%AF%D8%B3%D9%8A%D9%86%2C%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9"
-   },
-   {
-    "name": "اسكوالى كافيه",
-    "area": "الدقي",
-    "phone": "01028244819",
-    "maps": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D8%B3%D9%83%D9%88%D8%A7%D9%84%D9%89%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%202%20%D8%B4%20%D8%A7%D9%84%D9%85%D8%B1%D9%88%D8%A9%20%D9%85%D8%AA%D9%81%D8%B1%D8%B9%20%D9%85%D9%86%20%D8%B4%20%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86%2C%20%D8%A7%D9%84%D8%AF%D9%82%D9%89%2C%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9.%20%D8%A7%D9%84%D8%AF%D9%82%D9%89%2C%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9"
-   },
-   {
-    "name": "اكس كافيه",
-    "area": "شبرا",
-    "phone": "01271237373",
-    "maps": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%83%D8%B3%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%207%20%D8%A7%D8%A8%D8%B1%D8%A7%D8%AC%20%D8%A7%D8%BA%D8%A7%D8%AE%D8%A7%D9%86%20-%2C%20%D8%B4%D8%A8%D8%B1%D8%A7%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.%20%D8%B4%D8%A8%D8%B1%D8%A7%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
-   },
-   {
-    "name": "دردشة",
-    "area": "شبرا",
-    "phone": "01123564015",
-    "maps": "https://www.google.com/maps/search/?api=1&query=%D8%AF%D8%B1%D8%AF%D8%B4%D8%A9%2025%20%D8%B4%20%D8%B5%D8%A7%D8%A6%D9%85%20%D8%A7%D9%84%D8%AF%D9%87%D8%B1%2C%20%D8%B4%D8%A8%D8%B1%D8%A7%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.%20%D8%B4%D8%A8%D8%B1%D8%A7%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
-   },
-   {
-    "name": "كافيه تمرحنة",
-    "area": "شبرا الخيمة",
-    "phone": "01282556591",
-    "maps": "https://www.google.com/maps/search/?api=1&query=%D9%83%D8%A7%D9%81%D9%8A%D9%87%20%D8%AA%D9%85%D8%B1%D8%AD%D9%86%D8%A9%201%20%D8%A7%D8%A8%D8%B1%D8%A7%D8%AC%20%D8%A7%D9%84%D8%AD%D8%B1%D9%8A%D8%A9%20%D8%A8%D9%84%D8%A7%D8%B2%D8%A7%20-%20%D9%85%D9%8A%D8%AF%D8%A7%D9%86%20%D8%A7%D9%84%D9%85%D8%B1%D9%88%D8%B1%2C%20%D8%B4%D8%A8%D8%B1%D8%A7%20%D8%A7%D9%84%D8%AE%D9%8A%D9%85%D8%A9%2C%20%D8%A7%D9%84%D9%82%D9%84%D9%8A%D9%88%D8%A8%D9%8A%D8%A9.%20%D8%B4%D8%A8%D8%B1%D8%A7%20%D8%A7%D9%84%D8%AE%D9%8A%D9%85%D8%A9%2C%20%D8%A7%D9%84%D9%82%D9%84%D9%8A%D9%88%D8%A8%D9%8A%D8%A9"
-   },
-   {
-    "name": "كوفى شوب جنة",
-    "area": "شبرا الخيمة",
-    "phone": "01227952760",
-    "maps": "https://www.google.com/maps/search/?api=1&query=%D9%83%D9%88%D9%81%D9%89%20%D8%B4%D9%88%D8%A8%20%D8%AC%D9%86%D8%A9%201%20%D8%B4%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%B9%D9%81%D9%8A%D9%81%D9%89%2C%20%D8%B4%D8%A8%D8%B1%D8%A7%20%D8%A7%D9%84%D8%AE%D9%8A%D9%85%D8%A9%2C%20%D8%A7%D9%84%D9%82%D9%84%D9%8A%D9%88%D8%A8%D9%8A%D8%A9.%20%D8%B4%D8%A8%D8%B1%D8%A7%20%D8%A7%D9%84%D8%AE%D9%8A%D9%85%D8%A9%2C%20%D8%A7%D9%84%D9%82%D9%84%D9%8A%D9%88%D8%A8%D9%8A%D8%A9"
-   },
-   {
-    "name": "قهوة وشاى",
-    "area": "",
-    "phone": "01222373521",
-    "maps": "https://www.google.com/maps/search/?api=1&query=%D9%82%D9%87%D9%88%D8%A9%20%D9%88%D8%B4%D8%A7%D9%89"
-   },
-   {
-    "name": "مقهى هلتون بهوات",
-    "area": "المعادي",
-    "phone": "01224783155",
-    "maps": "https://www.google.com/maps/search/?api=1&query=%D9%85%D9%82%D9%87%D9%89%20%D9%87%D9%84%D8%AA%D9%88%D9%86%20%D8%A8%D9%87%D9%88%D8%A7%D8%AA%209%20%D8%B4%20151%2C%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%89%20%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9%2C%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%89%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%89%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
-   },
-   {
-    "name": "مقهى العروبة",
-    "area": "",
-    "phone": "01066741149",
-    "maps": "https://www.google.com/maps/search/?api=1&query=%D9%85%D9%82%D9%87%D9%89%20%D8%A7%D9%84%D8%B9%D8%B1%D9%88%D8%A8%D8%A9"
-   },
-   {
-    "name": "مطعم بسيطة",
-    "area": "الهرم",
-    "phone": "01111433203",
-    "maps": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%A8%D8%B3%D9%8A%D8%B7%D8%A9%2015%20%D8%A8%20%D8%B4%20%D8%A7%D9%84%D8%AB%D8%B1%D9%88%D8%A9%20%D8%A7%D9%84%D9%85%D8%B9%D8%AF%D9%86%D9%8A%D8%A9%2C%20%D8%AD%D8%AF%D8%A7%D8%A6%D9%82%20%D8%A7%D9%84%D8%A7%D9%87%D8%B1%D8%A7%D9%85%2C%20%D8%A7%D9%84%D9%87%D8%B1%D9%85%2C%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9.%20%D8%A7%D9%84%D9%87%D8%B1%D9%85%2C%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9"
-   }
-  ],
-  "menu": [
-   {
-    "name": "Kalāmantina",
-    "area": "",
-    "phone": "01279000033",
-    "maps": "https://www.google.com/maps/search/?api=1&query=Kal%C4%81mantina%20%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83%D8%8C%20%D9%A2%20%D8%B4%D8%A7%D8%B1%D8%B9%20%D8%B7%D9%87%20%D8%AD%D8%B3%D9%8A%D9%86"
-   },
-   {
-    "name": "Ahl Misr Cafe",
-    "area": "",
-    "phone": "01282215376",
-    "maps": "https://www.google.com/maps/search/?api=1&query=Ahl%20Misr%20Cafe%20%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83%D8%8C%20%D9%85%D9%85%D8%B4%D9%89%20%D8%A7%D9%84%D9%86%D9%8A%D9%84%20%D8%A3%D9%85%D8%A7%D9%85%20%D8%A7%D9%84%D9%85%D8%A7%D8%B1%D9%8A%D9%88%D8%AA"
-   },
-   {
-    "name": "Treffen Coffee",
-    "area": "",
-    "phone": "01022539955",
-    "maps": "https://www.google.com/maps/search/?api=1&query=Treffen%20Coffee%20%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83%D8%8C%20%D9%A1%D9%A7%20%D8%B4%D8%A7%D8%B1%D8%B9%20%D8%A7%D9%84%D9%85%D9%86%D8%B5%D9%88%D8%B1%20%D9%85%D8%AD%D9%85%D8%AF%D8%8C%20%D8%A3%D8%A8%D9%88%20%D8%A7%D9%84%D9%81%D8%AF%D8%A7"
-   },
-   {
-    "name": "1980 Coffee",
-    "area": "المعادي",
-    "phone": "01211000990",
-    "maps": "https://www.google.com/maps/search/?api=1&query=1980%20Coffee%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%8A%D8%8C%20%D8%B4%D8%A7%D8%B1%D8%B9%20%D9%A2%D9%A5%D9%A0"
-   },
-   {
-    "name": "El Qahwa Khan",
-    "area": "المعادي",
-    "phone": "01202512482",
-    "maps": "https://www.google.com/maps/search/?api=1&query=El%20Qahwa%20Khan%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%8A%D8%8C%20%D9%A2%D9%A5%20%D8%B4%D8%A7%D8%B1%D8%B9%20%D8%B9%D8%B1%D8%A7%D8%A8%D9%8A"
-   },
-   {
-    "name": "Café Greco",
-    "area": "المعادي",
-    "phone": "01227930397",
-    "maps": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9%20Greco%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%8A%D8%8C%20%D9%A6%D9%A4%20%D8%B4%D8%A7%D8%B1%D8%B9%20%D9%A9"
-   },
-   {
-    "name": "Usta Cafe",
-    "area": "المعادي",
-    "phone": "01055684333",
-    "maps": "https://www.google.com/maps/search/?api=1&query=Usta%20Cafe%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%8A%D8%8C%20%D9%A9%D9%A0%20%D8%B4%D8%A7%D8%B1%D8%B9%20%D9%A9"
-   },
-   {
-    "name": "Calisto Restaurant & Cafe",
-    "area": "المعادي",
-    "phone": "01029107026",
-    "maps": "https://www.google.com/maps/search/?api=1&query=Calisto%20Restaurant%20%26%20Cafe%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%8A%D8%8C%20%D9%81%D8%A7%D9%85%D9%8A%D9%84%D9%8A%20%D9%84%D8%A7%D9%86%D8%AF%D8%8C%20%D8%A3%D8%AD%D9%85%D8%AF%20%D8%A8%D9%87%D8%AC%D8%AA"
-   },
-   {
-    "name": "Kafo Speciality Coffee",
-    "area": "الدقي",
-    "phone": "01040330744",
-    "maps": "https://www.google.com/maps/search/?api=1&query=Kafo%20Speciality%20Coffee%20%D8%A7%D9%84%D8%AF%D9%82%D9%8A%D8%8C%20%D9%A2%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D9%88%D8%B1%D8%A9%D8%8C%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A7%D9%84%D8%AF%D9%88%D9%84"
-   },
-   {
-    "name": "Depond Cafe",
-    "area": "الدقي",
-    "phone": "01120881382",
-    "maps": "https://www.google.com/maps/search/?api=1&query=Depond%20Cafe%20%D8%A7%D9%84%D8%AF%D9%82%D9%8A%D8%8C%20%D9%A3%D9%A0%20%D8%A7%D9%84%D8%B3%D8%AF%20%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%8A%D8%8C%20%D9%85%D9%8A%D8%AF%D8%A7%D9%86%20%D8%B3%D9%84%D9%8A%D9%85%D8%A7%D9%86%20%D8%AC%D9%88%D9%87%D8%B1"
-   },
-   {
-    "name": "Kalm",
-    "area": "",
-    "phone": "01122922266",
-    "maps": "https://www.google.com/maps/search/?api=1&query=Kalm%20%D8%A7%D9%84%D8%B9%D8%AC%D9%88%D8%B2%D8%A9%D8%8C%20%D9%A8%20%D8%B4%D8%A7%D8%B1%D8%B9%20%D8%A3%D8%A8%D9%88%20%D8%A7%D9%84%D9%83%D8%B1%D9%85%D8%A7%D8%AA"
-   },
-   {
-    "name": "Rouh Restaurant & Café",
-    "area": "الدقي",
-    "phone": "01125086631",
-    "maps": "https://www.google.com/maps/search/?api=1&query=Rouh%20Restaurant%20%26%20Caf%C3%A9%20%D8%A7%D9%84%D8%AF%D9%82%D9%8A%D8%8C%20%D9%A3%20%D8%B4%D8%A7%D8%B1%D8%B9%20%D8%B9%D8%A8%D8%AF%20%D8%A7%D9%84%D8%AD%D9%85%D9%8A%D8%AF%20%D9%84%D8%B7%D9%81%D9%8A"
-   },
-   {
-    "name": "The Central",
-    "area": "",
-    "phone": "01041246762",
-    "maps": "https://www.google.com/maps/search/?api=1&query=The%20Central%20%D8%A7%D9%84%D8%B9%D8%AC%D9%88%D8%B2%D8%A9%D8%8C%20%D9%A7%20%D8%B4%D8%A7%D8%B1%D8%B9%20%D8%A3%D8%A8%D9%88%20%D8%A7%D9%84%D9%83%D8%B1%D9%85%D8%A7%D8%AA"
-   },
-   {
-    "name": "PAVONE Restaurant & Cafe",
-    "area": "الدقي",
-    "phone": "01062289492",
-    "maps": "https://www.google.com/maps/search/?api=1&query=PAVONE%20Restaurant%20%26%20Cafe%20%D8%A7%D9%84%D8%AF%D9%82%D9%8A%D8%8C%20%D9%A3%D9%A5%20%D8%B4%D8%A7%D8%B1%D8%B9%20%D8%A8%D8%A7%D8%A8%D9%84"
-   },
-   {
-    "name": "More Coffee Shop",
-    "area": "مصر الجديدة",
-    "phone": "01010132668",
-    "maps": "https://www.google.com/maps/search/?api=1&query=More%20Coffee%20Shop%20%D9%85%D8%B5%D8%B1%20%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9%D8%8C%20%D8%A7%D9%84%D8%A8%D8%B3%D8%AA%D8%A7%D9%86%D8%8C%20%D9%85%D9%8A%D8%AF%D8%A7%D9%86%20%D8%A7%D9%84%D9%85%D8%AD%D9%83%D9%85%D8%A9"
-   },
-   {
-    "name": "Sovrano Restaurant & Cafe",
-    "area": "مصر الجديدة",
-    "phone": "01208400844",
-    "maps": "https://www.google.com/maps/search/?api=1&query=Sovrano%20Restaurant%20%26%20Cafe%20%D9%85%D8%B5%D8%B1%20%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9%D8%8C%20%D9%A5%20%D8%A7%D9%84%D8%AE%D9%84%D9%81%D8%A7%D8%A1%D8%8C%20%D8%A7%D9%84%D8%A8%D8%B3%D8%AA%D8%A7%D9%86"
-   },
-   {
-    "name": "Carlo's Heliopolis",
-    "area": "مصر الجديدة",
-    "phone": "01207198887",
-    "maps": "https://www.google.com/maps/search/?api=1&query=Carlo%27s%20Heliopolis%20%D9%85%D8%B5%D8%B1%20%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9%D8%8C%20%D9%A5%D9%A8%20%D8%B4%D8%A7%D8%B1%D8%B9%20%D8%A8%D9%8A%D8%B1%D9%88%D8%AA"
-   },
-   {
-    "name": "Tree Trunk",
-    "area": "مصر الجديدة",
-    "phone": "01153466893",
-    "maps": "https://www.google.com/maps/search/?api=1&query=Tree%20Trunk%20%D9%85%D8%B5%D8%B1%20%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9%D8%8C%20%D9%A9%20%D8%B4%D8%A7%D8%B1%D8%B9%20%D8%A7%D9%84%D8%AB%D9%88%D8%B1%D8%A9%D8%8C%20%D8%A7%D9%84%D9%85%D9%86%D8%AA%D8%B2%D9%87"
-   },
-   {
-    "name": "Eugénie Cafe",
-    "area": "",
-    "phone": "01013414217",
-    "maps": "https://www.google.com/maps/search/?api=1&query=Eug%C3%A9nie%20Cafe%20%D9%88%D8%B3%D8%B7%20%D8%A7%D9%84%D8%A8%D9%84%D8%AF%D8%8C%20%D8%A7%D9%84%D8%A5%D8%B3%D9%85%D8%A7%D8%B9%D9%8A%D9%84%D9%8A%D8%A9%D8%8C%20%D9%82%D8%B5%D8%B1%20%D8%A7%D9%84%D9%86%D9%8A%D9%84"
-   },
-   {
-    "name": "Kapri Café",
-    "area": "",
-    "phone": "01279026948",
-    "maps": "https://www.google.com/maps/search/?api=1&query=Kapri%20Caf%C3%A9%20%D9%88%D8%B3%D8%B7%20%D8%A7%D9%84%D8%A8%D9%84%D8%AF%D8%8C%20%D9%A9%20%D8%B4%D8%A7%D8%B1%D8%B9%20%D8%A7%D9%84%D8%B4%D9%88%D8%A7%D8%B1%D8%A8%D9%8A%D8%8C%20%D8%B9%D8%A7%D8%A8%D8%AF%D9%8A%D9%86"
-   }
-  ],
-  "clinics": [
-   {
-    "name": "Dental Care Center",
-    "area": "مصر الجديدة (ميدان هليوبوليس",
-    "phone": "01210079996",
-    "maps": "https://www.google.com/maps/search/?api=1&query=Dental%20Care%20Center%20%28DCC%20Egypt%29%20%D9%85%D8%B5%D8%B1%20%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9%20%28%D9%85%D9%8A%D8%AF%D8%A7%D9%86%20%D9%87%D9%84%D9%8A%D9%88%D8%A8%D9%88%D9%84%D9%8A%D8%B3%29%D8%8C%20%D8%A7%D9%84%D8%AF%D9%82%D9%8A%D8%8C%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%8A%20%28%2B%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9%20%D9%85%D8%B4%20%D9%85%D8%AA%D8%A3%D9%83%D8%AF%29"
-   },
-   {
-    "name": "Tigan Dental Clinics",
-    "area": "مصر الجديدة (أرض الجولف)",
-    "phone": "01063300051",
-    "maps": "https://www.google.com/maps/search/?api=1&query=Tigan%20Dental%20Clinics%20%D9%85%D8%B5%D8%B1%20%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9%20%28%D8%A3%D8%B1%D8%B6%20%D8%A7%D9%84%D8%AC%D9%88%D9%84%D9%81%29%D8%8C%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%8A%D8%8C%20%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D9%86%D8%B5%D8%B1%D8%8C%20%D8%A7%D9%84%D8%AA%D8%AC%D9%85%D8%B9%20%28%D8%B4%D9%85%D8%A7%D9%84%20%D8%A7%D9%84%D8%AA%D8%B3%D8%B9%D9%8A%D9%86%29"
-   },
-   {
-    "name": "Cure Dental Clinics",
-    "area": "المقطم",
-    "phone": "01224333565",
-    "maps": "https://www.google.com/maps/search/?api=1&query=Cure%20Dental%20Clinics%20%D8%A7%D9%84%D9%85%D9%82%D8%B7%D9%85%D8%8C%20%D8%A7%D9%84%D9%85%D9%87%D9%86%D8%AF%D8%B3%D9%8A%D9%86%20%28%2B%20%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9%29"
-   },
-   {
-    "name": "Biel Dental Clinics",
-    "area": "مصر الجديدة (كوربا)",
-    "phone": "01023660050",
-    "maps": "https://www.google.com/maps/search/?api=1&query=Biel%20Dental%20Clinics%20%D9%85%D8%B5%D8%B1%20%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9%20%28%D9%83%D9%88%D8%B1%D8%A8%D8%A7%29%D8%8C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9%20%28%D9%85%D9%8A%D9%81%D9%8A%D8%AF%D8%A7%29"
-   },
-   {
-    "name": "عيادات المختار التخصصية",
-    "area": "الهرم / العمرانية — الجيزة",
-    "phone": "01044437797",
-    "maps": "https://www.google.com/maps/search/?api=1&query=%D8%B9%D9%8A%D8%A7%D8%AF%D8%A7%D8%AA%20%D8%A7%D9%84%D9%85%D8%AE%D8%AA%D8%A7%D8%B1%20%D8%A7%D9%84%D8%AA%D8%AE%D8%B5%D8%B5%D9%8A%D8%A9%20%D8%A7%D9%84%D9%87%D8%B1%D9%85%20/%20%D8%A7%D9%84%D8%B9%D9%85%D8%B1%D8%A7%D9%86%D9%8A%D8%A9%20%E2%80%94%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9"
-   },
-   {
-    "name": "Technoclinic",
-    "area": "المهندسين/الدقي (25 ش مكة)",
-    "phone": "01009450728",
-    "maps": "https://www.google.com/maps/search/?api=1&query=Technoclinic%20%28%D8%AA%D9%83%D9%86%D9%88%D9%83%D9%84%D9%8A%D9%86%D9%83%29%20%D8%A7%D9%84%D9%85%D9%87%D9%86%D8%AF%D8%B3%D9%8A%D9%86/%D8%A7%D9%84%D8%AF%D9%82%D9%8A%20%2825%20%D8%B4%20%D9%85%D9%83%D8%A9%29%D8%8C%20%D9%88%D8%B3%D8%B7%20%D8%A7%D9%84%D8%A8%D9%84%D8%AF%20%28183%20%D8%B4%20%D8%A7%D9%84%D8%AA%D8%AD%D8%B1%D9%8A%D8%B1%29"
-   },
-   {
-    "name": "Les Enfants Pediatric Specialized Clinics",
-    "area": "مصر الجديدة (مساكن شيراتون",
-    "phone": "01055156546",
-    "maps": "https://www.google.com/maps/search/?api=1&query=Les%20Enfants%20Pediatric%20Specialized%20Clinics%20%D9%85%D8%B5%D8%B1%20%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9%20%28%D9%85%D8%B3%D8%A7%D9%83%D9%86%20%D8%B4%D9%8A%D8%B1%D8%A7%D8%AA%D9%88%D9%86%D8%8C%2087%20%D8%B4%20%D8%A3%D8%B4%D8%A8%D9%8A%D9%84%D9%8A%D8%A7%29"
-   },
-   {
-    "name": "My Child Center",
-    "area": "التجمع الخامس",
-    "phone": "01008285222",
-    "maps": "https://www.google.com/maps/search/?api=1&query=My%20Child%20Center%20%28%D9%85%D8%B1%D8%A7%D9%83%D8%B2%20%D8%B7%D9%81%D9%84%D9%8A%29%20%E2%80%94%20Cardinal%20Care%20%D8%A7%D9%84%D8%AA%D8%AC%D9%85%D8%B9%20%D8%A7%D9%84%D8%AE%D8%A7%D9%85%D8%B3%D8%8C%20%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D9%86%D8%B5%D8%B1%D8%8C%20%D9%85%D8%AF%D9%8A%D9%86%D8%AA%D9%8A%D8%8C%20%D8%A7%D9%84%D8%B4%D8%B1%D9%88%D9%82%D8%8C%20%D9%85%D8%B5%D8%B1%20%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9%D8%8C%20%D8%A7%D9%84%D8%B1%D8%AD%D8%A7%D8%A8"
-   },
-   {
-    "name": "عيادات شامة",
-    "area": "مدينة نصر",
-    "phone": "01121880908",
-    "maps": "https://www.google.com/maps/search/?api=1&query=%D8%B9%D9%8A%D8%A7%D8%AF%D8%A7%D8%AA%20%D8%B4%D8%A7%D9%85%D8%A9%20%28Shamah%20Clinics%29%20%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D9%86%D8%B5%D8%B1%D8%8C%20%D8%A7%D9%84%D8%AA%D8%AC%D9%85%D8%B9%20%D8%A7%D9%84%D8%AE%D8%A7%D9%85%D8%B3%D8%8C%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D8%B2%D8%A7%D9%8A%D8%AF"
-   },
-   {
-    "name": "Phyxing — Physical Therapy & Rehabilitation",
-    "area": "شيراتون (صن سيتي مول)",
-    "phone": "01554871981",
-    "maps": "https://www.google.com/maps/search/?api=1&query=Phyxing%20%E2%80%94%20Physical%20Therapy%20%26%20Rehabilitation%20%D8%B4%D9%8A%D8%B1%D8%A7%D8%AA%D9%88%D9%86%20%28%D8%B5%D9%86%20%D8%B3%D9%8A%D8%AA%D9%8A%20%D9%85%D9%88%D9%84%29%D8%8C%20%D8%A7%D9%84%D8%B4%D8%B1%D9%88%D9%82%20%28%D8%AA%D9%8A%D8%B1%D8%A7%D8%B3%20%D9%85%D9%88%D9%84%29%D8%8C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9%20%28G7%29%D8%8C%20%D8%AC%D8%A7%D8%B1%D8%AF%D9%86%208"
-   },
-   {
-    "name": "عيادة اسنان بسمة حلوة",
-    "area": "",
-    "phone": "01026312165",
-    "maps": "https://www.google.com/maps/search/?api=1&query=%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9%20%D8%A7%D8%B3%D9%86%D8%A7%D9%86%20%D8%A8%D8%B3%D9%85%D8%A9%20%D8%AD%D9%84%D9%88%D8%A9"
-   },
-   {
-    "name": "عيادة سمايل",
-    "area": "الجيزة",
-    "phone": "01282004148",
-    "maps": "https://www.google.com/maps/search/?api=1&query=%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9%20%D8%B3%D9%85%D8%A7%D9%8A%D9%84%20%D8%B4%20%D9%83%D8%B9%D8%A8%D9%8A%D8%B4%2C%20%D9%81%D9%8A%D8%B5%D9%84%2C%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9.%20%D9%81%D9%8A%D8%B5%D9%84%2C%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9"
-   },
-   {
-    "name": "العيادة السورية",
-    "area": "٦ أكتوبر",
-    "phone": "01024315888",
-    "maps": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9%20%D8%A7%D9%84%D8%B3%D9%88%D8%B1%D9%8A%D8%A9%20.%2C%20%D8%A7%D9%84%D8%AD%D9%89%20%D8%A7%D9%84%D8%B3%D8%A7%D8%A8%D8%B9%2C%20%D8%A7%D9%84%D8%B3%D8%A7%D8%AF%D8%B3%20%D9%85%D9%86%20%D8%A7%D9%83%D8%AA%D9%88%D8%A8%D8%B1%2C%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9.%20%D8%A7%D9%84%D8%B3%D8%A7%D8%AF%D8%B3%20%D9%85%D9%86%20%D8%A7%D9%83%D8%AA%D9%88%D8%A8%D8%B1%2C%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9"
-   },
-   {
-    "name": "المركز الطبى",
-    "area": "الجيزة",
-    "phone": "01028252359",
-    "maps": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%20%D8%A7%D9%84%D8%B7%D8%A8%D9%89%2027%20%D8%B4%20%D8%A7%D9%84%D9%85%D8%B9%D8%AA%D9%85%D8%AF%D9%8A%D8%A9%2C%20%D8%A7%D8%B1%D8%B6%20%D8%A7%D9%84%D9%84%D9%88%D8%A7%D8%A1%2C%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9.%20%D8%A7%D8%B1%D8%B6%20%D8%A7%D9%84%D9%84%D9%88%D8%A7%D8%A1%2C%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9"
-   },
-   {
-    "name": "مركز د. شاهين الطبى",
-    "area": "حلوان",
-    "phone": "01223640124",
-    "maps": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B1%D9%83%D8%B2%20%D8%AF.%20%D8%B4%D8%A7%D9%87%D9%8A%D9%86%20%D8%A7%D9%84%D8%B7%D8%A8%D9%89%20140%20%D8%B7%D8%B1%D9%8A%D9%82%20%D9%85%D8%B5%D8%B1%20%D8%AD%D9%84%D9%88%D8%A7%D9%86%20%D8%A7%D9%84%D8%B2%D8%B1%D8%A7%D8%B9%D9%89%2C%20%D8%B7%D8%B1%D9%87%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.%20%D8%B7%D8%B1%D9%87%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
-   },
-   {
-    "name": "عيادة د. نرمين ابو شوشة",
-    "area": "",
-    "phone": "01001840460",
-    "maps": "https://www.google.com/maps/search/?api=1&query=%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9%20%D8%AF.%20%D9%86%D8%B1%D9%85%D9%8A%D9%86%20%D8%A7%D8%A8%D9%88%20%D8%B4%D9%88%D8%B4%D8%A9"
-   },
-   {
-    "name": "عيادات شفاء",
-    "area": "مصر الجديدة",
-    "phone": "01010932376",
-    "maps": "https://www.google.com/maps/search/?api=1&query=%D8%B9%D9%8A%D8%A7%D8%AF%D8%A7%D8%AA%20%D8%B4%D9%81%D8%A7%D8%A1%2053%20%D8%B4%20%D9%86%D8%AE%D9%84%D8%A9%20%D8%A7%D9%84%D9%85%D8%B7%D9%8A%D8%B9%D9%89%2C%20%D8%AA%D8%B1%D9%8A%D9%88%D9%85%D9%81%2C%20%D9%85%D8%B5%D8%B1%20%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.%20%D9%85%D8%B5%D8%B1%20%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
-   },
-   {
-    "name": "عيادات الشفا",
-    "area": "القاهرة",
-    "phone": "01002503146",
-    "maps": "https://www.google.com/maps/search/?api=1&query=%D8%B9%D9%8A%D8%A7%D8%AF%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B4%D9%81%D8%A7%2012%20%D8%B4%20%D8%B9%D8%A8%D8%AF%20%D8%A7%D9%84%D8%B9%D8%A7%D8%B7%D9%89%2C%20%D8%A7%D9%84%D9%85%D8%B1%D8%AC%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.%20%D8%A7%D9%84%D9%85%D8%B1%D8%AC%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
-   },
-   {
-    "name": "عيادة سمايل شو للاسنان",
-    "area": "مدينة نصر",
-    "phone": "01150031033",
-    "maps": "https://www.google.com/maps/search/?api=1&query=%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9%20%D8%B3%D9%85%D8%A7%D9%8A%D9%84%20%D8%B4%D9%88%20%D9%84%D9%84%D8%A7%D8%B3%D9%86%D8%A7%D9%86%2038%20%D8%B4%20%D8%B9%D8%B2%D8%AA%20%D8%B3%D9%84%D8%A7%D9%85%D8%A9%2C%20%D9%85%D8%AA%D9%81%D8%B1%D8%B9%20%D9%85%D9%86%20%D8%B4%20%D8%B9%D8%A8%D8%A7%D8%B3%20%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%AF%2C%20%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D9%86%D8%B5%D8%B1%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.%20%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D9%86%D8%B5%D8%B1%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
-   },
-   {
-    "name": "عيادة سمايل للاسنان",
-    "area": "القاهرة",
-    "phone": "01210215315",
-    "maps": "https://www.google.com/maps/search/?api=1&query=%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9%20%D8%B3%D9%85%D8%A7%D9%8A%D9%84%20%D9%84%D9%84%D8%A7%D8%B3%D9%86%D8%A7%D9%86%202%20%D8%B4%20%D8%A7%D9%84%D8%B2%D9%8A%D8%AA%D9%88%D9%86%20-%20%D8%A7%D8%A8%D8%B1%D8%A7%D8%AC%20%D8%A7%D9%84%D8%B2%D9%8A%D8%AA%D9%88%D9%86%20-%20%D8%A8%D8%B1%D8%AC%20%D8%A3%2C%20%D8%A7%D9%84%D8%B2%D9%8A%D8%AA%D9%88%D9%86%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.%20%D8%A7%D9%84%D8%B2%D9%8A%D8%AA%D9%88%D9%86%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
-   }
-  ],
-  "store": [
-   {
-    "name": "نورا",
-    "area": "المعادي",
-    "phone": "01221877352",
-    "maps": "https://www.google.com/maps/search/?api=1&query=%D9%86%D9%88%D8%B1%D8%A7%209%20%D8%B4%20%D8%A7%D9%84%D8%AB%D9%88%D8%B1%D8%A9%20%D9%85%D8%AA%D9%81%D8%B1%D8%B9%20%D9%85%D9%86%20%D8%B4%20%D8%AD%D8%B3%D9%86%D9%8A%D9%86%20%D8%AF%D8%B3%D9%88%D9%82%D9%89%2C%20%D8%AD%D8%AF%D8%A7%D8%A6%D9%82%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%89%2C%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%89%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%89%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
-   },
-   {
-    "name": "كويت للملابس",
-    "area": "المعادي",
-    "phone": "01004766645",
-    "maps": "https://www.google.com/maps/search/?api=1&query=%D9%83%D9%88%D9%8A%D8%AA%20%D9%84%D9%84%D9%85%D9%84%D8%A7%D8%A8%D8%B3%2030%20%D8%B7%D8%B1%D9%8A%D9%82%20%D9%85%D8%B5%D8%B1%20%D8%AD%D9%84%D9%88%D8%A7%D9%86%20%D8%A7%D9%84%D8%B2%D8%B1%D8%A7%D8%B9%D9%89%2C%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%89%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%89%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
-   },
-   {
-    "name": "كنزى شوبينج",
-    "area": "المعادي",
-    "phone": "01008760178",
-    "maps": "https://www.google.com/maps/search/?api=1&query=%D9%83%D9%86%D8%B2%D9%89%20%D8%B4%D9%88%D8%A8%D9%8A%D9%86%D8%AC%2023%20%D8%B4%20%D8%A7%D8%A8%D9%88%20%D8%A7%D9%84%D9%81%D8%AA%D9%88%D8%AD%20%D8%AD%D8%AC%D8%A7%D8%B2%D9%89%20%D9%85%D8%AA%D9%81%D8%B1%D8%B9%20%D9%85%D9%86%20%D8%B4%20%D9%85%D9%87%D8%B1%D8%A7%D9%86%2C%20%D8%AD%D8%AF%D8%A7%D8%A6%D9%82%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%89%2C%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%89%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%89%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
-   },
-   {
-    "name": "ميس ايمى للملابس",
-    "area": "المعادي",
-    "phone": "01111091417",
-    "maps": "https://www.google.com/maps/search/?api=1&query=%D9%85%D9%8A%D8%B3%20%D8%A7%D9%8A%D9%85%D9%89%20%D9%84%D9%84%D9%85%D9%84%D8%A7%D8%A8%D8%B3%202%20%D8%B4%20%D8%B9%D8%A8%D8%AF%20%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2%20%D9%87%D9%85%D8%A7%D9%85%2C%20%D9%85%D8%AA%D9%81%D8%B1%D8%B9%20%D9%85%D9%86%20%D8%B4%209%2C%20%D8%AD%D8%AF%D8%A7%D8%A6%D9%82%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%89%2C%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%89%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%89%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
-   },
-   {
-    "name": "جولد للاحذية والشنط",
-    "area": "باب الشعرية",
-    "phone": "01029442290",
-    "maps": "https://www.google.com/maps/search/?api=1&query=%D8%AC%D9%88%D9%84%D8%AF%20%D9%84%D9%84%D8%A7%D8%AD%D8%B0%D9%8A%D8%A9%20%D9%88%D8%A7%D9%84%D8%B4%D9%86%D8%B7%2092%2C%20%D8%A7%D9%84%D8%AF%D9%88%D8%B1%209%2C%20%D9%85%D9%8A%D8%AF%D8%A7%D9%86%20%D8%A8%D8%A7%D8%A8%20%D8%A7%D9%84%D8%B4%D8%B9%D8%B1%D9%8A%D8%A9%2C%20%D8%A8%D8%B1%D8%AC%20%D8%A7%D9%84%D8%A7%D9%8A%D9%85%D8%A7%D9%86%2C%20%D8%A8%D8%A7%D8%A8%20%D8%A7%D9%84%D8%B4%D8%B9%D8%B1%D9%8A%D8%A9%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.%20%D8%A8%D8%A7%D8%A8%20%D8%A7%D9%84%D8%B4%D8%B9%D8%B1%D9%8A%D8%A9%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
-   },
-   {
-    "name": "المحبة",
-    "area": "باب الشعرية",
-    "phone": "01288884507",
-    "maps": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D9%85%D8%AD%D8%A8%D8%A9%2010%20%D8%AF%D8%B1%D8%A8%20%D8%A7%D9%84%D8%B4%D8%B1%D9%81%D8%A7%2C%20%D8%A8%D8%A7%D8%A8%20%D8%A7%D9%84%D8%B4%D8%B9%D8%B1%D9%8A%D8%A9%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.%20%D8%A8%D8%A7%D8%A8%20%D8%A7%D9%84%D8%B4%D8%B9%D8%B1%D9%8A%D8%A9%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
-   },
-   {
-    "name": "طيبة",
-    "area": "القاهرة",
-    "phone": "01064102591",
-    "maps": "https://www.google.com/maps/search/?api=1&query=%D8%B7%D9%8A%D8%A8%D8%A9%208%20%D8%B4%20%D8%A7%D9%84%D9%81%D8%AD%D8%A7%D9%85%D9%8A%D9%86%2C%20%D8%A7%D9%84%D8%A7%D8%B2%D9%87%D8%B1%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.%20%D8%A7%D9%84%D8%A7%D8%B2%D9%87%D8%B1%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
-   },
-   {
-    "name": "الشيماء",
-    "area": "باب الشعرية",
-    "phone": "01281574790",
-    "maps": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D8%B4%D9%8A%D9%85%D8%A7%D8%A1%2028%20%D8%AF%D8%B1%D8%A8%20%D8%A7%D9%8A%D8%A9%20-%20%D9%85%D8%AA%D9%81%D8%B1%D8%B9%20%D9%85%D9%86%20%D8%B4%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B4%2C%20%D8%A8%D8%A7%D8%A8%20%D8%A7%D9%84%D8%B4%D8%B9%D8%B1%D9%8A%D8%A9%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.%20%D8%A8%D8%A7%D8%A8%20%D8%A7%D9%84%D8%B4%D8%B9%D8%B1%D9%8A%D8%A9%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
-   },
-   {
-    "name": "كاميلا للاحذية والشنط",
-    "area": "شبرا",
-    "phone": "01099250812",
-    "maps": "https://www.google.com/maps/search/?api=1&query=%D9%83%D8%A7%D9%85%D9%8A%D9%84%D8%A7%20%D9%84%D9%84%D8%A7%D8%AD%D8%B0%D9%8A%D8%A9%20%D9%88%D8%A7%D9%84%D8%B4%D9%86%D8%B7%20102%20%D8%B4%20%D8%AE%D9%84%D9%88%D8%B5%D9%89%2C%20%D8%B4%D8%A8%D8%B1%D8%A7%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.%20%D8%B4%D8%A8%D8%B1%D8%A7%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
-   },
-   {
-    "name": "احذية ميشو",
-    "area": "باب الشعرية",
-    "phone": "01003535734",
-    "maps": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D8%AD%D8%B0%D9%8A%D8%A9%20%D9%85%D9%8A%D8%B4%D9%88%20%D8%B2%D9%82%D8%A7%D9%82%20%D8%A7%D9%84%D8%AE%D9%86%D8%A7%D9%86%D9%89%20-%20%D8%AF%D8%B1%D8%A8%20%D8%A7%D9%8A%D8%A9%2C%20%D8%A8%D8%A7%D8%A8%20%D8%A7%D9%84%D8%B4%D8%B9%D8%B1%D9%8A%D8%A9%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.%20%D8%A8%D8%A7%D8%A8%20%D8%A7%D9%84%D8%B4%D8%B9%D8%B1%D9%8A%D8%A9%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
-   },
-   {
-    "name": "ندى باج",
-    "area": "القاهرة",
-    "phone": "01119112695",
-    "maps": "https://www.google.com/maps/search/?api=1&query=%D9%86%D8%AF%D9%89%20%D8%A8%D8%A7%D8%AC%2023%20%D8%B4%20%D8%A7%D8%A8%D8%B1%D8%A7%D9%87%D9%8A%D9%85%20%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D9%84%D9%89%2C%20%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D9%82%D8%A8%D8%A7%D8%A1%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.%20%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D9%82%D8%A8%D8%A7%D8%A1%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
-   },
-   {
-    "name": "براند للملابس",
-    "area": "مدينة نصر",
-    "phone": "01117965372",
-    "maps": "https://www.google.com/maps/search/?api=1&query=%D8%A8%D8%B1%D8%A7%D9%86%D8%AF%20%D9%84%D9%84%D9%85%D9%84%D8%A7%D8%A8%D8%B3%201%20%D8%B4%20%D8%B9%D9%85%D8%A7%D8%AF%20%D8%A7%D9%84%D8%B4%D8%A7%D9%81%D8%B9%D9%89%2C%20%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D9%86%D8%B5%D8%B1%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.%20%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D9%86%D8%B5%D8%B1%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
-   },
-   {
-    "name": "توب شوب للملابس",
-    "area": "مدينة نصر",
-    "phone": "01122211176",
-    "maps": "https://www.google.com/maps/search/?api=1&query=%D8%AA%D9%88%D8%A8%20%D8%B4%D9%88%D8%A8%20%D9%84%D9%84%D9%85%D9%84%D8%A7%D8%A8%D8%B3%2010%20%D8%B4%20%D8%B9%D8%A8%D8%AF%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%20%D8%A7%D9%84%D8%AC%D8%B1%D8%AC%D8%A7%D9%86%D9%89%2C%20%D8%A7%D9%84%D8%AD%D9%89%20%D8%A7%D9%84%D8%B3%D8%A7%D8%A8%D8%B9%2C%20%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D9%86%D8%B5%D8%B1%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.%20%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D9%86%D8%B5%D8%B1%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
-   },
-   {
-    "name": "صبايا شو",
-    "area": "مدينة نصر",
-    "phone": "01223372707",
-    "maps": "https://www.google.com/maps/search/?api=1&query=%D8%B5%D8%A8%D8%A7%D9%8A%D8%A7%20%D8%B4%D9%88%2022%20%D8%B4%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%B1%D9%8A%D9%81%D9%89%20%D9%85%D8%AA%D9%81%D8%B1%D8%B9%20%D9%85%D9%86%20%D8%B4%20%D8%AD%D8%B3%D9%86%20%D8%A7%D9%84%D9%85%D8%A3%D9%85%D9%88%D9%86%2C%20%D8%A7%D9%84%D9%85%D9%86%D8%B7%D9%82%D8%A9%20%D8%A7%D9%84%D8%B3%D8%A7%D8%AF%D8%B3%D8%A9%2C%20%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D9%86%D8%B5%D8%B1%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.%20%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D9%86%D8%B5%D8%B1%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
-   },
-   {
-    "name": "جوكان للملابس",
-    "area": "عين شمس",
-    "phone": "01143143161",
-    "maps": "https://www.google.com/maps/search/?api=1&query=%D8%AC%D9%88%D9%83%D8%A7%D9%86%20%D9%84%D9%84%D9%85%D9%84%D8%A7%D8%A8%D8%B3%2026%20%D8%B4%20%D8%A7%D9%84%D8%A7%D9%85%D8%A7%D9%85%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%B9%D8%A8%D8%AF%D9%87%2C%20%D8%A7%D9%84%D9%86%D8%B9%D8%A7%D9%85%2C%20%D8%B9%D9%8A%D9%86%20%D8%B4%D9%85%D8%B3%20%D8%A7%D9%84%D8%B4%D8%B1%D9%82%D9%8A%D8%A9%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.%20%D8%B9%D9%8A%D9%86%20%D8%B4%D9%85%D8%B3%20%D8%A7%D9%84%D8%B4%D8%B1%D9%82%D9%8A%D8%A9%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
-   },
-   {
-    "name": "مسلم ستور",
-    "area": "",
-    "phone": "01207010751",
-    "maps": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B3%D9%84%D9%85%20%D8%B3%D8%AA%D9%88%D8%B1"
-   },
-   {
-    "name": "شانيل",
-    "area": "حلوان",
-    "phone": "01210411401",
-    "maps": "https://www.google.com/maps/search/?api=1&query=%D8%B4%D8%A7%D9%86%D9%8A%D9%84%2046%20%D8%B4%20%D8%B4%D8%B1%D9%8A%D9%81%2C%20%D8%AD%D9%84%D9%88%D8%A7%D9%86%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.%20%D8%AD%D9%84%D9%88%D8%A7%D9%86%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
-   },
-   {
-    "name": "الحلوة لملابس الاطفال",
-    "area": "القليوبية",
-    "phone": "01006214078",
-    "maps": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D8%AD%D9%84%D9%88%D8%A9%20%D9%84%D9%85%D9%84%D8%A7%D8%A8%D8%B3%20%D8%A7%D9%84%D8%A7%D8%B7%D9%81%D8%A7%D9%84%20%D8%B4%20%D8%A7%D9%84%D8%B4%D8%A8%D8%A7%D9%86%20%D8%A7%D9%84%D9%85%D8%B3%D9%84%D9%85%D9%8A%D9%86%20-%20%D8%B3%D9%88%D8%B1%20%D8%AC%D9%85%D8%B9%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B4%D8%A8%D8%A7%D9%86%20%D8%A7%D9%84%D9%85%D8%B3%D9%84%D9%85%D9%8A%D9%86%20-%20%D9%85%D8%AD%D9%84%2031%2C%20%D8%A8%D9%86%D9%87%D8%A7%20%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9%2C%20%D8%A7%D9%84%D9%82%D9%84%D9%8A%D9%88%D8%A8%D9%8A%D8%A9.%20%D8%A8%D9%86%D9%87%D8%A7%20%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9%2C%20%D8%A7%D9%84%D9%82%D9%84%D9%8A%D9%88%D8%A8%D9%8A%D8%A9"
-   },
-   {
-    "name": "احذية",
-    "area": "القاهرة",
-    "phone": "01286023962",
-    "maps": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D8%AD%D8%B0%D9%8A%D8%A9%201%20%D8%B4%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%20%D8%A7%D9%84%D8%A7%D8%B3%D9%8A%D9%88%D8%B7%D9%89%2C%20%D8%A7%D9%84%D9%85%D8%B1%D8%AC%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.%20%D8%A7%D9%84%D9%85%D8%B1%D8%AC%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
-   },
-   {
-    "name": "احذية ماركة",
-    "area": "القليوبية",
-    "phone": "01281650587",
-    "maps": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D8%AD%D8%B0%D9%8A%D8%A9%20%D9%85%D8%A7%D8%B1%D9%83%D8%A9%2049%20%D8%B4%20%D9%85%D8%B5%D8%B1%D9%81%20%D8%A7%D9%84%D8%AD%D8%B5%D8%A9%2C%20%D8%B7%D9%88%D8%AE%2C%20%D8%A7%D9%84%D9%82%D9%84%D9%8A%D9%88%D8%A8%D9%8A%D8%A9.%20%D8%B7%D9%88%D8%AE%2C%20%D8%A7%D9%84%D9%82%D9%84%D9%8A%D9%88%D8%A8%D9%8A%D8%A9"
-   }
-  ],
-  "web": [
-   {
-    "name": "شركه الرساله لخدمات الشحن السريع",
-    "area": "المعادي",
-    "phone": "01111848914",
-    "maps": "https://www.google.com/maps/search/?api=1&query=%D8%B4%D8%B1%D9%83%D9%87%20%D8%A7%D9%84%D8%B1%D8%B3%D8%A7%D9%84%D9%87%20%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B4%D8%AD%D9%86%20%D8%A7%D9%84%D8%B3%D8%B1%D9%8A%D8%B9%20115%20%D8%B7%D8%B1%D9%8A%D9%82%20%D9%85%D8%B5%D8%B1%20%D8%AD%D9%84%D9%88%D8%A7%D9%86%20%D8%A7%D9%84%D8%B2%D8%B1%D8%A7%D8%B9%D9%89%2C%20%D8%A8%D8%B1%D8%AC%20%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%2C%20%D9%83%D9%88%D8%B1%D9%86%D9%8A%D8%B4%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%89%2C%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%89%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%89%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
-   },
-   {
-    "name": "ارسل للشحن",
-    "area": "مدينة نصر",
-    "phone": "01062216447",
-    "maps": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D8%B1%D8%B3%D9%84%20%D9%84%D9%84%D8%B4%D8%AD%D9%86%20%D8%A7%D9%84%D9%82%D8%B7%D8%B9%D8%A9%202090%20%D9%85%D8%B3%D8%A7%D9%83%D9%86%20%D8%A7%D9%84%D8%B6%D8%A8%D8%A7%D8%B7%2C%20%D8%B2%D9%87%D8%B1%D8%A7%D8%A1%20%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D9%86%D8%B5%D8%B1%2C%20%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D9%86%D8%B5%D8%B1%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.%20%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D9%86%D8%B5%D8%B1%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
-   },
-   {
-    "name": "التواصل للشحن",
-    "area": "مدينة نصر",
-    "phone": "01157953517",
-    "maps": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D8%AA%D9%88%D8%A7%D8%B5%D9%84%20%D9%84%D9%84%D8%B4%D8%AD%D9%86%2042%20%D8%B4%20%D8%A7%D9%84%D8%A8%D8%B7%D8%B1%D8%A7%D9%88%D9%89%2C%20%D9%85%D8%AA%D9%81%D8%B1%D8%B9%20%D9%85%D9%86%20%D8%B4%20%D8%B9%D8%A8%D8%A7%D8%B3%20%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%AF%2C%20%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D9%86%D8%B5%D8%B1%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.%20%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D9%86%D8%B5%D8%B1%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
-   },
-   {
-    "name": "مؤسسة المستشار - مؤسسة استشارات - خدمات قانونية - مكتب محاماة",
-    "area": "",
-    "phone": "01095000021",
-    "maps": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%A4%D8%B3%D8%B3%D8%A9%20%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1%20-%20%D9%85%D8%A4%D8%B3%D8%B3%D8%A9%20%D8%A7%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1%D8%A7%D8%AA%20-%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%20%D9%82%D8%A7%D9%86%D9%88%D9%86%D9%8A%D8%A9%20-%20%D9%85%D9%83%D8%AA%D8%A8%20%D9%85%D8%AD%D8%A7%D9%85%D8%A7%D8%A9"
-   },
-   {
-    "name": "الشركة العربية للمقاولات -اشرف رمضان",
-    "area": "المعادي",
-    "phone": "01222716272",
-    "maps": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A9%20%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9%20%D9%84%D9%84%D9%85%D9%82%D8%A7%D9%88%D9%84%D8%A7%D8%AA%20-%D8%A7%D8%B4%D8%B1%D9%81%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%2029%20%D8%B9%D9%85%D8%A7%D8%B1%D8%A7%D8%AA%20%D8%A7%D9%84%D9%81%D8%B1%D8%B3%D8%A7%D9%86%20%D8%A7%D9%84%D8%AF%D8%A7%D8%A6%D8%B1%D9%89%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%89%2C%20%D8%A7%D9%84%D8%B4%D9%82%D8%A9%20202%2C%20%D8%A7%D9%84%D9%82%D8%B7%D8%A7%D9%85%D9%8A%D8%A9%2C%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%89%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%89%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
-   },
-   {
-    "name": "الشركة العربية للمقاولات والتوريدات العمومية",
-    "area": "حلوان",
-    "phone": "01110110192",
-    "maps": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A9%20%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9%20%D9%84%D9%84%D9%85%D9%82%D8%A7%D9%88%D9%84%D8%A7%D8%AA%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B1%D9%8A%D8%AF%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B9%D9%85%D9%88%D9%85%D9%8A%D8%A9%2044%20%D8%B4%20%D8%A7%D9%84%D9%85%D8%AF%D8%B1%D8%B3%D8%A9%2C%20%D8%AD%D9%84%D9%88%D8%A7%D9%86%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.%20%D8%AD%D9%84%D9%88%D8%A7%D9%86%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
-   },
-   {
-    "name": "الشركة العالمية للمقاولات العامة والتوريدات - اى سى اس",
-    "area": "",
-    "phone": "01225424295",
-    "maps": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A9%20%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9%20%D9%84%D9%84%D9%85%D9%82%D8%A7%D9%88%D9%84%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B1%D9%8A%D8%AF%D8%A7%D8%AA%20-%20%D8%A7%D9%89%20%D8%B3%D9%89%20%D8%A7%D8%B3"
-   },
-   {
-    "name": "الشركة العالمية للمقاولات",
-    "area": "",
-    "phone": "01099933091",
-    "maps": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A9%20%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9%20%D9%84%D9%84%D9%85%D9%82%D8%A7%D9%88%D9%84%D8%A7%D8%AA"
-   },
-   {
-    "name": "المكتب القانونى للمحاماه والاستشارات القانونية",
-    "area": "الهرم",
-    "phone": "01006321774",
-    "maps": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D9%85%D9%83%D8%AA%D8%A8%20%D8%A7%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86%D9%89%20%D9%84%D9%84%D9%85%D8%AD%D8%A7%D9%85%D8%A7%D9%87%20%D9%88%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1%D8%A7%D8%AA%20%D8%A7%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86%D9%8A%D8%A9%204%20%D8%B4%20%D8%B9%D8%AC%D9%85%D9%89%20%D9%85%D8%AA%D9%81%D8%B1%D8%B9%20%D9%85%D9%86%20%D8%B4%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AF%20-%20%D8%A7%D9%84%D8%AF%D9%88%D8%B1%201%2C%20%D8%A7%D9%84%D8%B9%D9%85%D8%B1%D8%A7%D9%86%D9%8A%D8%A9%20%D8%A7%D9%84%D8%BA%D8%B1%D8%A8%D9%8A%D8%A9%2C%20%D8%A7%D9%84%D9%87%D8%B1%D9%85%2C%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9.%20%D8%A7%D9%84%D9%87%D8%B1%D9%85%2C%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9"
-   },
-   {
-    "name": "المكتب الاستشارى للمحاماه",
-    "area": "الدقي",
-    "phone": "01006642668",
-    "maps": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D9%85%D9%83%D8%AA%D8%A8%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1%D9%89%20%D9%84%D9%84%D9%85%D8%AD%D8%A7%D9%85%D8%A7%D9%87%203%20%D8%B4%20%D8%B9%D8%AF%D9%89%2C%20%D8%A7%D9%84%D8%AF%D9%82%D9%89%2C%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9.%20%D8%A7%D9%84%D8%AF%D9%82%D9%89%2C%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9"
-   },
-   {
-    "name": "المكتب الاستشارى لاعمال المحاماة",
-    "area": "مصر الجديدة",
-    "phone": "01001381685",
-    "maps": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D9%85%D9%83%D8%AA%D8%A8%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1%D9%89%20%D9%84%D8%A7%D8%B9%D9%85%D8%A7%D9%84%20%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D9%85%D8%A7%D8%A9%2014%20%D8%B4%20%D9%85%D9%86%D8%B4%D9%8A%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%B1%D9%89%20-%20%D8%A7%D9%84%D8%AF%D9%88%D8%B1%202%20%D8%B4%D9%82%D8%A9%209%2C%20%D9%85%D9%86%D8%B4%D9%8A%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%B1%D9%89%2C%20%D9%85%D8%B5%D8%B1%20%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.%20%D9%85%D8%B5%D8%B1%20%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
-   },
-   {
-    "name": "مكتب المأذون الشرعى",
-    "area": "",
-    "phone": "01203491935",
-    "maps": "https://www.google.com/maps/search/?api=1&query=%D9%85%D9%83%D8%AA%D8%A8%20%D8%A7%D9%84%D9%85%D8%A3%D8%B0%D9%88%D9%86%20%D8%A7%D9%84%D8%B4%D8%B1%D8%B9%D9%89"
-   },
-   {
-    "name": "معرض الفتيحى للاثاث",
-    "area": "إمبابة",
-    "phone": "01223687564",
-    "maps": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B9%D8%B1%D8%B6%20%D8%A7%D9%84%D9%81%D8%AA%D9%8A%D8%AD%D9%89%20%D9%84%D9%84%D8%A7%D8%AB%D8%A7%D8%AB%201%20%D8%B4%20%D8%A7%D8%A8%D9%88%20%D8%A7%D9%84%D9%88%D9%81%D8%A7%20%D9%85%D8%AA%D9%81%D8%B1%D8%B9%20%D9%85%D9%86%20%D8%B4%20%D8%A7%D9%84%D8%A7%D9%82%D8%B5%D8%B1%20-%20%D8%A7%D9%84%D9%85%D9%86%D9%8A%D8%B1%D8%A9%20%D8%A7%D9%84%D8%BA%D8%B1%D8%A8%D9%8A%D8%A9%2C%20%D8%A7%D9%85%D8%A8%D8%A7%D8%A8%D8%A9%2C%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9.%20%D8%A7%D9%85%D8%A8%D8%A7%D8%A8%D8%A9%2C%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9"
-   },
-   {
-    "name": "معرض ابو شهبة",
-    "area": "الجيزة",
-    "phone": "01003872721",
-    "maps": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B9%D8%B1%D8%B6%20%D8%A7%D8%A8%D9%88%20%D8%B4%D9%87%D8%A8%D8%A9%20100%20%D8%B4%20%D9%86%D8%A7%D9%87%D9%8A%D8%A9%2C%20%D8%A8%D9%88%D9%84%D8%A7%D9%82%20%D8%A7%D9%84%D8%AF%D9%83%D8%B1%D9%88%D8%B1%2C%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9.%20%D8%A8%D9%88%D9%84%D8%A7%D9%82%20%D8%A7%D9%84%D8%AF%D9%83%D8%B1%D9%88%D8%B1%2C%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9"
-   },
-   {
-    "name": "معرض المهندسين",
-    "area": "",
-    "phone": "01225008344",
-    "maps": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B9%D8%B1%D8%B6%20%D8%A7%D9%84%D9%85%D9%87%D9%86%D8%AF%D8%B3%D9%8A%D9%86"
-   },
-   {
-    "name": "عيوشه للدعاية والاعلان",
-    "area": "الجيزة",
-    "phone": "01020220004",
-    "maps": "https://www.google.com/maps/search/?api=1&query=%D8%B9%D9%8A%D9%88%D8%B4%D9%87%20%D9%84%D9%84%D8%AF%D8%B9%D8%A7%D9%8A%D8%A9%20%D9%88%D8%A7%D9%84%D8%A7%D8%B9%D9%84%D8%A7%D9%86%207%20%D8%B4%20%D8%A7%D8%B4%D8%B1%D9%81%20%D8%A7%D9%84%D8%B3%D8%A8%D8%A7%D8%B9%D9%89%2C%20%D8%A7%D8%B1%D8%B6%20%D8%A7%D9%84%D9%84%D9%88%D8%A7%D8%A1%2C%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9.%20%D8%A7%D8%B1%D8%B6%20%D8%A7%D9%84%D9%84%D9%88%D8%A7%D8%A1%2C%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9"
-   },
-   {
-    "name": "دليل للعقارات",
-    "area": "عين شمس",
-    "phone": "01147668137",
-    "maps": "https://www.google.com/maps/search/?api=1&query=%D8%AF%D9%84%D9%8A%D9%84%20%D9%84%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D8%A7%D8%AA%204%20%D8%B4%2018%2C%20%D8%B9%D9%8A%D9%86%20%D8%B4%D9%85%D8%B3%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.%20%D8%B9%D9%8A%D9%86%20%D8%B4%D9%85%D8%B3%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
-   },
-   {
-    "name": "المكتب المصرى للعقارات",
-    "area": "شبرا",
-    "phone": "01225935290",
-    "maps": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D9%85%D9%83%D8%AA%D8%A8%20%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%89%20%D9%84%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D8%A7%D8%AA%2022%20%D8%B4%20%D8%B4%D8%A8%D8%B1%D8%A7%2C%20%D8%B4%D8%A8%D8%B1%D8%A7%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.%20%D8%B4%D8%A8%D8%B1%D8%A7%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
-   },
-   {
-    "name": "المكتب العربى للعقارات",
-    "area": "الجيزة",
-    "phone": "01111751011",
-    "maps": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D9%85%D9%83%D8%AA%D8%A8%20%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%89%20%D9%84%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D8%A7%D8%AA%202%20%D8%B4%20%D8%B7%D9%84%D8%B9%D8%AA%20%D8%AD%D8%B1%D8%A8%2C%20%D8%A7%D9%88%D8%B3%D9%8A%D9%85%2C%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9.%20%D8%A7%D9%88%D8%B3%D9%8A%D9%85%2C%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9"
-   },
-   {
-    "name": "المكتب العربى للتسويق العقارى",
-    "area": "",
-    "phone": "01000008981",
-    "maps": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D9%85%D9%83%D8%AA%D8%A8%20%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%89%20%D9%84%D9%84%D8%AA%D8%B3%D9%88%D9%8A%D9%82%20%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D9%89"
-   }
-  ]
- }
+  "updated": "2026-12-20",
+  "note": "أرقام من دليل أعمال عام (دليل شوية)، اتأكدت منها محل محل. كلها موبايل عشان زرار الإرسال يفتح واتساب على الرقم. لينك الصفحة أو الموقع (link) متأكد منه برقم التليفون على صفحة المحل — اللي ملهوش لينك متأكد منه سايب فاضي.",
+  "systems": {
+    "pos": [
+      {
+        "name": "الصفا والمروة للاجهزة الكهربائية",
+        "area": "المنوفية",
+        "phone": "01203604044",
+        "maps": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D8%B5%D9%81%D8%A7%20%D9%88%D8%A7%D9%84%D9%85%D8%B1%D9%88%D8%A9%20%D9%84%D9%84%D8%A7%D8%AC%D9%87%D8%B2%D8%A9%20%D8%A7%D9%84%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A6%D9%8A%D8%A9%20%2C%20%D9%82%D8%B1%D9%8A%D8%A9%20%D8%A8%D9%88%D9%87%D8%A9%20%D8%B4%D8%B7%D8%A7%D9%86%D9%88%D9%81%2C%20%D8%A7%D8%B4%D9%85%D9%88%D9%86%2C%20%D8%A7%D9%84%D9%85%D9%86%D9%88%D9%81%D9%8A%D8%A9.%20%D8%A7%D8%B4%D9%85%D9%88%D9%86%2C%20%D8%A7%D9%84%D9%85%D9%86%D9%88%D9%81%D9%8A%D8%A9"
+      },
+      {
+        "name": "الادهم للاجهزة الكهربائية",
+        "area": "المنوفية",
+        "phone": "01011505114",
+        "maps": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D8%A7%D8%AF%D9%87%D9%85%20%D9%84%D9%84%D8%A7%D8%AC%D9%87%D8%B2%D8%A9%20%D8%A7%D9%84%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A6%D9%8A%D8%A9%2012%20%D8%B4%20%D8%A7%D9%84%D8%B1%D8%AD%D9%85%D8%A9%2C%20%D9%85%D9%86%D9%88%D9%81%2C%20%D8%A7%D9%84%D9%85%D9%86%D9%88%D9%81%D9%8A%D8%A9.%20%D9%85%D9%86%D9%88%D9%81%2C%20%D8%A7%D9%84%D9%85%D9%86%D9%88%D9%81%D9%8A%D8%A9"
+      },
+      {
+        "name": "اية للاجهزة الكهربائية",
+        "area": "المنوفية",
+        "phone": "01289803955",
+        "maps": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%8A%D8%A9%20%D9%84%D9%84%D8%A7%D8%AC%D9%87%D8%B2%D8%A9%20%D8%A7%D9%84%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A6%D9%8A%D8%A9%2090%20%D8%B4%20%D8%A7%D9%84%D8%AC%D9%84%D8%A7%D8%A1%2C%20%D9%85%D9%86%D9%88%D9%81%2C%20%D8%A7%D9%84%D9%85%D9%86%D9%88%D9%81%D9%8A%D8%A9.%20%D9%85%D9%86%D9%88%D9%81%2C%20%D8%A7%D9%84%D9%85%D9%86%D9%88%D9%81%D9%8A%D8%A9"
+      },
+      {
+        "name": "شارع عبد العزيز للاجهزة المنزلية",
+        "area": "الجيزة",
+        "phone": "01227757111",
+        "maps": "https://www.google.com/maps/search/?api=1&query=%D8%B4%D8%A7%D8%B1%D8%B9%20%D8%B9%D8%A8%D8%AF%20%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2%20%D9%84%D9%84%D8%A7%D8%AC%D9%87%D8%B2%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D8%B2%D9%84%D9%8A%D8%A9%2035%20%D8%B4%20%D9%83%D8%B9%D8%A7%D8%A8%D9%8A%D8%B4%2C%20%D8%A7%D9%84%D8%B7%D9%88%D8%A7%D8%A8%D9%82%2C%20%D9%81%D9%8A%D8%B5%D9%84%2C%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9.%20%D9%81%D9%8A%D8%B5%D9%84%2C%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9"
+      },
+      {
+        "name": "عمادة للاجهزة الكهربية",
+        "area": "الجيزة",
+        "phone": "01224035357",
+        "maps": "https://www.google.com/maps/search/?api=1&query=%D8%B9%D9%85%D8%A7%D8%AF%D8%A9%20%D9%84%D9%84%D8%A7%D8%AC%D9%87%D8%B2%D8%A9%20%D8%A7%D9%84%D9%83%D9%87%D8%B1%D8%A8%D9%8A%D8%A9%20%D8%B4%20%D8%A7%D9%84%D9%85%D9%84%D9%83%D8%A9%2C%20%D9%81%D9%8A%D8%B5%D9%84%2C%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9.%20%D9%81%D9%8A%D8%B5%D9%84%2C%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9"
+      },
+      {
+        "name": "الاولى",
+        "area": "الجيزة",
+        "phone": "01276949514",
+        "maps": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D8%A7%D9%88%D9%84%D9%89%202%20%D8%B4%20%D8%B9%D8%A8%D8%AF%20%D8%A7%D9%84%D9%81%D8%AA%D8%A7%D8%AD%20%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82%D9%89%2C%20%D9%81%D9%8A%D8%B5%D9%84%2C%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9.%20%D9%81%D9%8A%D8%B5%D9%84%2C%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9"
+      },
+      {
+        "name": "المتخصص",
+        "area": "الجيزة",
+        "phone": "01223623541",
+        "maps": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D9%85%D8%AA%D8%AE%D8%B5%D8%B5%205%20%D8%B4%20%D8%B3%D8%B9%D9%8A%D8%AF%20%D8%B9%D9%84%D9%89%2C%20%D9%81%D9%8A%D8%B5%D9%84%2C%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9.%20%D9%81%D9%8A%D8%B5%D9%84%2C%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9"
+      },
+      {
+        "name": "المصطفى",
+        "area": "الجيزة",
+        "phone": "01271251293",
+        "maps": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%B4%20%D9%85%D8%AD%D9%85%D9%88%D8%AF%20%D8%A8%D8%AF%D9%88%D9%89%2C%20%D9%81%D9%8A%D8%B5%D9%84%2C%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9.%20%D9%81%D9%8A%D8%B5%D9%84%2C%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9"
+      },
+      {
+        "name": "الراعى",
+        "area": "الجيزة",
+        "phone": "01221299334",
+        "maps": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D8%B1%D8%A7%D8%B9%D9%89%2026%20%D8%B4%20%D9%83%D8%B9%D8%A8%D9%8A%D8%B4%2C%20%D9%81%D9%8A%D8%B5%D9%84%2C%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9.%20%D9%81%D9%8A%D8%B5%D9%84%2C%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9"
+      },
+      {
+        "name": "المصطفى",
+        "area": "الجيزة",
+        "phone": "01005114063",
+        "maps": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D9%85%D8%B5%D8%B7%D9%81%D9%89%20%D8%B4%20%D9%85%D8%B9%D8%B3%D9%83%D8%B1%20%D8%A7%D9%84%D9%83%D8%B4%D8%A7%D9%81%D8%A9%2C%20%D9%81%D9%8A%D8%B5%D9%84%2C%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9.%20%D9%81%D9%8A%D8%B5%D9%84%2C%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9"
+      },
+      {
+        "name": "الاقصى للاجهزة الكهربائية",
+        "area": "المعادي",
+        "phone": "01114079890",
+        "maps": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D8%A7%D9%82%D8%B5%D9%89%20%D9%84%D9%84%D8%A7%D8%AC%D9%87%D8%B2%D8%A9%20%D8%A7%D9%84%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A6%D9%8A%D8%A9%2018%20%D8%B4%20%D8%AD%D8%B3%D9%86%D9%8A%D9%86%20%D8%AF%D8%B3%D9%88%D9%82%D9%89%2C%20%D8%AD%D8%AF%D8%A7%D8%A6%D9%82%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%89%2C%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%89%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%89%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
+      },
+      {
+        "name": "مركز عرابى للاجهزة الكهربائية",
+        "area": "المعادي",
+        "phone": "01225686173",
+        "maps": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B1%D9%83%D8%B2%20%D8%B9%D8%B1%D8%A7%D8%A8%D9%89%20%D9%84%D9%84%D8%A7%D8%AC%D9%87%D8%B2%D8%A9%20%D8%A7%D9%84%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A6%D9%8A%D8%A9%207%20%D8%B4%2010%2C%20%D8%AD%D8%AF%D8%A7%D8%A6%D9%82%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%89%2C%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%89%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%89%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
+      },
+      {
+        "name": "المصرية للاجهزة المنزلية",
+        "area": "المعادي",
+        "phone": "01019826931",
+        "maps": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9%20%D9%84%D9%84%D8%A7%D8%AC%D9%87%D8%B2%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D8%B2%D9%84%D9%8A%D8%A9%2029%20%D8%B4%20%D8%A7%D9%84%D8%AA%D8%AD%D8%B1%D9%8A%D8%B1%20%D8%A7%D9%84%D8%BA%D8%B1%D8%A8%D9%89%2C%20%D9%85%D8%AA%D9%81%D8%B1%D8%B9%20%D9%85%D9%86%20%D8%B4%20%D8%B9%D8%A8%D8%AF%20%D8%A7%D9%84%D8%AD%D9%85%D9%8A%D8%AF%20%D9%85%D9%83%D9%89%2C%20%D8%AD%D8%AF%D8%A7%D8%A6%D9%82%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%89%2C%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%89%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%89%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
+      },
+      {
+        "name": "السندباد للاجهزة الكهربائية",
+        "area": "شبرا الخيمة",
+        "phone": "01227771598",
+        "maps": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D8%B3%D9%86%D8%AF%D8%A8%D8%A7%D8%AF%20%D9%84%D9%84%D8%A7%D8%AC%D9%87%D8%B2%D8%A9%20%D8%A7%D9%84%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A6%D9%8A%D8%A9%203%20%D8%B4%20%D8%A7%D9%84%D8%AC%D9%84%D8%A7%D8%A1%2C%20%D9%85%D8%AA%D9%81%D8%B1%D8%B9%20%D9%85%D9%86%20%D8%B4%20%D8%A7%D8%AD%D9%85%D8%AF%20%D8%B9%D8%B1%D8%A7%D8%A8%D9%89%2C%20%D8%B4%D8%A8%D8%B1%D8%A7%20%D8%A7%D9%84%D8%AE%D9%8A%D9%85%D8%A9%2C%20%D8%A7%D9%84%D9%82%D9%84%D9%8A%D9%88%D8%A8%D9%8A%D8%A9.%20%D8%B4%D8%A8%D8%B1%D8%A7%20%D8%A7%D9%84%D8%AE%D9%8A%D9%85%D8%A9%2C%20%D8%A7%D9%84%D9%82%D9%84%D9%8A%D9%88%D8%A8%D9%8A%D8%A9"
+      },
+      {
+        "name": "الصعيدى للاجهزة الكهربائية",
+        "area": "شبرا الخيمة",
+        "phone": "01270977723",
+        "maps": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D8%B5%D8%B9%D9%8A%D8%AF%D9%89%20%D9%84%D9%84%D8%A7%D8%AC%D9%87%D8%B2%D8%A9%20%D8%A7%D9%84%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A6%D9%8A%D8%A9%203%20%D8%B4%20%D9%85%D8%AF%D8%B1%D8%B3%D8%A9%20%D8%A8%D9%86%20%D8%AE%D9%84%D8%AF%D9%88%D9%86%2C%20%D8%B4%D8%A8%D8%B1%D8%A7%20%D8%A7%D9%84%D8%AE%D9%8A%D9%85%D8%A9%2C%20%D8%A7%D9%84%D9%82%D9%84%D9%8A%D9%88%D8%A8%D9%8A%D8%A9.%20%D8%B4%D8%A8%D8%B1%D8%A7%20%D8%A7%D9%84%D8%AE%D9%8A%D9%85%D8%A9%2C%20%D8%A7%D9%84%D9%82%D9%84%D9%8A%D9%88%D8%A8%D9%8A%D8%A9"
+      },
+      {
+        "name": "مكس للاجهزة الكهربائية",
+        "area": "شبرا الخيمة",
+        "phone": "01281937833",
+        "maps": "https://www.google.com/maps/search/?api=1&query=%D9%85%D9%83%D8%B3%20%D9%84%D9%84%D8%A7%D8%AC%D9%87%D8%B2%D8%A9%20%D8%A7%D9%84%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A6%D9%8A%D8%A9%207%20%D8%B4%20%D8%A7%D9%84%D8%B4%D8%B9%D8%B1%D8%A7%D9%88%D9%89%2C%20%D8%B4%D8%A8%D8%B1%D8%A7%20%D8%A7%D9%84%D8%AE%D9%8A%D9%85%D8%A9%2C%20%D8%A7%D9%84%D9%82%D9%84%D9%8A%D9%88%D8%A8%D9%8A%D8%A9.%20%D8%B4%D8%A8%D8%B1%D8%A7%20%D8%A7%D9%84%D8%AE%D9%8A%D9%85%D8%A9%2C%20%D8%A7%D9%84%D9%82%D9%84%D9%8A%D9%88%D8%A8%D9%8A%D8%A9"
+      },
+      {
+        "name": "المحبة للاجهزة الكهربائية",
+        "area": "شبرا الخيمة",
+        "phone": "01286295319",
+        "maps": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D9%85%D8%AD%D8%A8%D8%A9%20%D9%84%D9%84%D8%A7%D8%AC%D9%87%D8%B2%D8%A9%20%D8%A7%D9%84%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A6%D9%8A%D8%A9%2023%20%D8%B4%20%D8%A7%D9%84%D9%88%D8%B7%D9%86%2C%20%D8%B4%D8%A8%D8%B1%D8%A7%20%D8%A7%D9%84%D8%AE%D9%8A%D9%85%D8%A9%2C%20%D8%A7%D9%84%D9%82%D9%84%D9%8A%D9%88%D8%A8%D9%8A%D8%A9.%20%D8%B4%D8%A8%D8%B1%D8%A7%20%D8%A7%D9%84%D8%AE%D9%8A%D9%85%D8%A9%2C%20%D8%A7%D9%84%D9%82%D9%84%D9%8A%D9%88%D8%A8%D9%8A%D8%A9"
+      },
+      {
+        "name": "سارة للاجهزة الكهربائية",
+        "area": "شبرا الخيمة",
+        "phone": "01006820310",
+        "maps": "https://www.google.com/maps/search/?api=1&query=%D8%B3%D8%A7%D8%B1%D8%A9%20%D9%84%D9%84%D8%A7%D8%AC%D9%87%D8%B2%D8%A9%20%D8%A7%D9%84%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A6%D9%8A%D8%A9%2054%20%D8%B4%20%D8%A7%D9%84%D9%85%D9%84%D8%A7%D8%AD%2C%20%D8%B4%D8%A8%D8%B1%D8%A7%20%D8%A7%D9%84%D8%AE%D9%8A%D9%85%D8%A9%2C%20%D8%A7%D9%84%D9%82%D9%84%D9%8A%D9%88%D8%A8%D9%8A%D8%A9.%20%D8%B4%D8%A8%D8%B1%D8%A7%20%D8%A7%D9%84%D8%AE%D9%8A%D9%85%D8%A9%2C%20%D8%A7%D9%84%D9%82%D9%84%D9%8A%D9%88%D8%A8%D9%8A%D8%A9"
+      },
+      {
+        "name": "عمار للاجهزة المنزلية",
+        "area": "المنوفية",
+        "phone": "01201536204",
+        "maps": "https://www.google.com/maps/search/?api=1&query=%D8%B9%D9%85%D8%A7%D8%B1%20%D9%84%D9%84%D8%A7%D8%AC%D9%87%D8%B2%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D8%B2%D9%84%D9%8A%D8%A9%2030%20%D8%B4%20%D8%A7%D9%84%D8%B1%D9%88%D8%B6%D8%A9%2C%20%D8%A7%D8%B4%D9%85%D9%88%D9%86%2C%20%D8%A7%D9%84%D9%85%D9%86%D9%88%D9%81%D9%8A%D8%A9.%20%D8%A7%D8%B4%D9%85%D9%88%D9%86%2C%20%D8%A7%D9%84%D9%85%D9%86%D9%88%D9%81%D9%8A%D8%A9"
+      },
+      {
+        "name": "العربى للاجهزة المنزلية",
+        "area": "المنوفية",
+        "phone": "01092616241",
+        "maps": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%89%20%D9%84%D9%84%D8%A7%D8%AC%D9%87%D8%B2%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D8%B2%D9%84%D9%8A%D8%A9%2027%20%D8%B4%20%D8%B3%D8%B9%D8%AF%20%D8%B2%D8%BA%D9%84%D9%88%D9%84%2C%20%D8%A7%D8%B4%D9%85%D9%88%D9%86%2C%20%D8%A7%D9%84%D9%85%D9%86%D9%88%D9%81%D9%8A%D8%A9.%20%D8%A7%D8%B4%D9%85%D9%88%D9%86%2C%20%D8%A7%D9%84%D9%85%D9%86%D9%88%D9%81%D9%8A%D8%A9"
+      }
+    ],
+    "cafeflow": [
+      {
+        "name": "كافيه على اد الايد",
+        "area": "القاهرة",
+        "phone": "01009411555",
+        "maps": "https://www.google.com/maps/search/?api=1&query=%D9%83%D8%A7%D9%81%D9%8A%D9%87%20%D8%B9%D9%84%D9%89%20%D8%A7%D8%AF%20%D8%A7%D9%84%D8%A7%D9%8A%D8%AF%2019%20%D8%B4%20%D9%87%D8%AF%D9%89%20%D8%B4%D8%B9%D8%B1%D8%A7%D9%88%D9%89%2C%20%D9%85%D8%AA%D9%81%D8%B1%D8%B9%20%D9%85%D9%86%20%D8%B4%20%D9%8A%D9%88%D8%B3%D9%81%20%D8%A7%D9%84%D8%AC%D9%86%D8%AF%D9%89%2C%20%D9%88%D8%B3%D8%B7%20%D8%A7%D9%84%D8%A8%D9%84%D8%AF%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.%20%D9%88%D8%B3%D8%B7%20%D8%A7%D9%84%D8%A8%D9%84%D8%AF%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
+      },
+      {
+        "name": "كافيتشى كافيه",
+        "area": "مصر الجديدة",
+        "phone": "01000900076",
+        "maps": "https://www.google.com/maps/search/?api=1&query=%D9%83%D8%A7%D9%81%D9%8A%D8%AA%D8%B4%D9%89%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%2076%20%D8%B4%20%D8%A7%D9%84%D8%AD%D8%AC%D8%A7%D8%B2%2C%20%D9%85%D9%8A%D8%AF%D8%A7%D9%86%20%D8%A7%D9%84%D8%AD%D8%AC%D8%A7%D8%B2%2C%20%D9%85%D8%B5%D8%B1%20%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.%20%D9%85%D8%B5%D8%B1%20%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
+      },
+      {
+        "name": "اى وان كافيه",
+        "area": "حلوان",
+        "phone": "01018811142",
+        "maps": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%89%20%D9%88%D8%A7%D9%86%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%2036%20%D8%A8%20%D8%B4%20%D8%B4%D8%B1%D9%8A%D9%81%2C%20%D8%AD%D9%84%D9%88%D8%A7%D9%86%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.%20%D8%AD%D9%84%D9%88%D8%A7%D9%86%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
+      },
+      {
+        "name": "مطعم عبده كباب",
+        "area": "المعادي",
+        "phone": "01122237005",
+        "maps": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%B9%D8%A8%D8%AF%D9%87%20%D9%83%D8%A8%D8%A7%D8%A8%2031%20%D8%B9%D9%85%D8%A7%D8%B1%D8%A7%D8%AA%20%D8%B5%D9%82%D8%B1%20%D9%82%D8%B1%D9%8A%D8%B4%2C%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%89%20%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9%2C%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%89%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%89%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
+      },
+      {
+        "name": "مطعم كبسة",
+        "area": "حلوان",
+        "phone": "01145702430",
+        "maps": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D9%83%D8%A8%D8%B3%D8%A9%2019%20%D8%B4%20%D8%B9%D8%A8%D8%AF%20%D8%A7%D9%84%D8%B1%D8%AD%D9%85%D9%86%2C%20%D8%AA%D9%82%D8%A7%D8%B7%D8%B9%20%D8%B4%20%D8%AE%D8%B3%D8%B1%D9%88%2C%20%D8%AD%D9%84%D9%88%D8%A7%D9%86%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.%20%D8%AD%D9%84%D9%88%D8%A7%D9%86%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
+      },
+      {
+        "name": "مطعم ماى القليوبى",
+        "area": "القاهرة",
+        "phone": "01111696945",
+        "maps": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D9%85%D8%A7%D9%89%20%D8%A7%D9%84%D9%82%D9%84%D9%8A%D9%88%D8%A8%D9%89%202%20%D8%A3%20%D8%B4%20%D8%AC%D8%B3%D8%B1%20%D8%A7%D9%84%D8%B3%D9%88%D9%8A%D8%B3%2C%20%D8%AA%D9%82%D8%A7%D8%B7%D8%B9%20%D8%B4%20%D8%A7%D8%AD%D9%85%D8%AF%20%D8%B9%D8%B5%D9%85%D8%AA%2C%20%D8%AC%D8%B3%D8%B1%20%D8%A7%D9%84%D8%B3%D9%88%D9%8A%D8%B3%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.%20%D8%AC%D8%B3%D8%B1%20%D8%A7%D9%84%D8%B3%D9%88%D9%8A%D8%B3%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
+      },
+      {
+        "name": "مطعم شامينا",
+        "area": "شبرا",
+        "phone": "01206905308",
+        "maps": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%B4%D8%A7%D9%85%D9%8A%D9%86%D8%A7%20117%20%D8%B4%20%D8%A7%D9%84%D8%AA%D8%B1%D8%B9%D8%A9%20%D8%A7%D9%84%D8%A8%D9%88%D9%84%D8%A7%D9%82%D9%8A%D8%A9%2C%20%D8%B4%D8%A8%D8%B1%D8%A7%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.%20%D8%B4%D8%A8%D8%B1%D8%A7%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
+      },
+      {
+        "name": "شقاوة كافيه",
+        "area": "الهرم",
+        "phone": "01116336152",
+        "maps": "https://www.google.com/maps/search/?api=1&query=%D8%B4%D9%82%D8%A7%D9%88%D8%A9%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%2055%20%D8%B4%20%D9%85%D8%AD%D9%85%D8%AF%20%D9%85%D8%AA%D9%88%D9%84%D9%89%20%D8%A7%D9%84%D8%B4%D8%B9%D8%B1%D8%A7%D9%88%D9%89%2C%20%D8%A7%D9%84%D9%87%D8%B1%D9%85%2C%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9.%20%D8%A7%D9%84%D9%87%D8%B1%D9%85%2C%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9"
+      },
+      {
+        "name": "كافيه القلعة",
+        "area": "المهندسين",
+        "phone": "01123210513",
+        "maps": "https://www.google.com/maps/search/?api=1&query=%D9%83%D8%A7%D9%81%D9%8A%D9%87%20%D8%A7%D9%84%D9%82%D9%84%D8%B9%D8%A9%209%20%D8%B4%20%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1%20%D9%85%D8%AA%D9%81%D8%B1%D8%B9%20%D9%85%D9%86%20%D8%B4%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A7%D9%84%D8%AF%D9%88%D9%84%20%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9%2C%20%D8%A7%D9%84%D9%85%D9%87%D9%86%D8%AF%D8%B3%D9%8A%D9%86%2C%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9.%20%D8%A7%D9%84%D9%85%D9%87%D9%86%D8%AF%D8%B3%D9%8A%D9%86%2C%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9"
+      },
+      {
+        "name": "طيبة كافيه",
+        "area": "الهرم",
+        "phone": "01009350808",
+        "maps": "https://www.google.com/maps/search/?api=1&query=%D8%B7%D9%8A%D8%A8%D8%A9%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%201%20%D8%B4%20%D9%85%D8%AD%D9%85%D8%AF%20%D9%85%D8%AA%D9%88%D9%84%D9%89%20%D8%A7%D9%84%D8%B4%D8%B9%D8%B1%D9%88%D8%A7%D9%89%2C%20%D8%A7%D9%84%D9%85%D8%B1%D9%8A%D9%88%D8%B7%D9%8A%D8%A9%2C%20%D8%A7%D9%84%D9%87%D8%B1%D9%85%2C%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9.%20%D8%A7%D9%84%D9%87%D8%B1%D9%85%2C%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9"
+      },
+      {
+        "name": "تويتا كافيه",
+        "area": "المهندسين",
+        "phone": "01096199907",
+        "maps": "https://www.google.com/maps/search/?api=1&query=%D8%AA%D9%88%D9%8A%D8%AA%D8%A7%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%2023%20%D8%B4%20%D8%B4%D9%87%D8%A7%D8%A8%2C%20%D8%A7%D9%84%D9%85%D9%87%D9%86%D8%AF%D8%B3%D9%8A%D9%86%2C%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9.%20%D8%A7%D9%84%D9%85%D9%87%D9%86%D8%AF%D8%B3%D9%8A%D9%86%2C%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9"
+      },
+      {
+        "name": "اسكوالى كافيه",
+        "area": "الدقي",
+        "phone": "01028244819",
+        "maps": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D8%B3%D9%83%D9%88%D8%A7%D9%84%D9%89%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%202%20%D8%B4%20%D8%A7%D9%84%D9%85%D8%B1%D9%88%D8%A9%20%D9%85%D8%AA%D9%81%D8%B1%D8%B9%20%D9%85%D9%86%20%D8%B4%20%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86%2C%20%D8%A7%D9%84%D8%AF%D9%82%D9%89%2C%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9.%20%D8%A7%D9%84%D8%AF%D9%82%D9%89%2C%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9"
+      },
+      {
+        "name": "اكس كافيه",
+        "area": "شبرا",
+        "phone": "01271237373",
+        "maps": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%83%D8%B3%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%207%20%D8%A7%D8%A8%D8%B1%D8%A7%D8%AC%20%D8%A7%D8%BA%D8%A7%D8%AE%D8%A7%D9%86%20-%2C%20%D8%B4%D8%A8%D8%B1%D8%A7%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.%20%D8%B4%D8%A8%D8%B1%D8%A7%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
+      },
+      {
+        "name": "دردشة",
+        "area": "شبرا",
+        "phone": "01123564015",
+        "maps": "https://www.google.com/maps/search/?api=1&query=%D8%AF%D8%B1%D8%AF%D8%B4%D8%A9%2025%20%D8%B4%20%D8%B5%D8%A7%D8%A6%D9%85%20%D8%A7%D9%84%D8%AF%D9%87%D8%B1%2C%20%D8%B4%D8%A8%D8%B1%D8%A7%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.%20%D8%B4%D8%A8%D8%B1%D8%A7%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
+      },
+      {
+        "name": "كافيه تمرحنة",
+        "area": "شبرا الخيمة",
+        "phone": "01282556591",
+        "maps": "https://www.google.com/maps/search/?api=1&query=%D9%83%D8%A7%D9%81%D9%8A%D9%87%20%D8%AA%D9%85%D8%B1%D8%AD%D9%86%D8%A9%201%20%D8%A7%D8%A8%D8%B1%D8%A7%D8%AC%20%D8%A7%D9%84%D8%AD%D8%B1%D9%8A%D8%A9%20%D8%A8%D9%84%D8%A7%D8%B2%D8%A7%20-%20%D9%85%D9%8A%D8%AF%D8%A7%D9%86%20%D8%A7%D9%84%D9%85%D8%B1%D9%88%D8%B1%2C%20%D8%B4%D8%A8%D8%B1%D8%A7%20%D8%A7%D9%84%D8%AE%D9%8A%D9%85%D8%A9%2C%20%D8%A7%D9%84%D9%82%D9%84%D9%8A%D9%88%D8%A8%D9%8A%D8%A9.%20%D8%B4%D8%A8%D8%B1%D8%A7%20%D8%A7%D9%84%D8%AE%D9%8A%D9%85%D8%A9%2C%20%D8%A7%D9%84%D9%82%D9%84%D9%8A%D9%88%D8%A8%D9%8A%D8%A9"
+      },
+      {
+        "name": "كوفى شوب جنة",
+        "area": "شبرا الخيمة",
+        "phone": "01227952760",
+        "maps": "https://www.google.com/maps/search/?api=1&query=%D9%83%D9%88%D9%81%D9%89%20%D8%B4%D9%88%D8%A8%20%D8%AC%D9%86%D8%A9%201%20%D8%B4%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%B9%D9%81%D9%8A%D9%81%D9%89%2C%20%D8%B4%D8%A8%D8%B1%D8%A7%20%D8%A7%D9%84%D8%AE%D9%8A%D9%85%D8%A9%2C%20%D8%A7%D9%84%D9%82%D9%84%D9%8A%D9%88%D8%A8%D9%8A%D8%A9.%20%D8%B4%D8%A8%D8%B1%D8%A7%20%D8%A7%D9%84%D8%AE%D9%8A%D9%85%D8%A9%2C%20%D8%A7%D9%84%D9%82%D9%84%D9%8A%D9%88%D8%A8%D9%8A%D8%A9"
+      },
+      {
+        "name": "قهوة وشاى",
+        "area": "",
+        "phone": "01222373521",
+        "maps": "https://www.google.com/maps/search/?api=1&query=%D9%82%D9%87%D9%88%D8%A9%20%D9%88%D8%B4%D8%A7%D9%89"
+      },
+      {
+        "name": "مقهى هلتون بهوات",
+        "area": "المعادي",
+        "phone": "01224783155",
+        "maps": "https://www.google.com/maps/search/?api=1&query=%D9%85%D9%82%D9%87%D9%89%20%D9%87%D9%84%D8%AA%D9%88%D9%86%20%D8%A8%D9%87%D9%88%D8%A7%D8%AA%209%20%D8%B4%20151%2C%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%89%20%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9%2C%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%89%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%89%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9",
+        "link": "https://www.facebook.com/374320752682305"
+      },
+      {
+        "name": "مقهى العروبة",
+        "area": "",
+        "phone": "01066741149",
+        "maps": "https://www.google.com/maps/search/?api=1&query=%D9%85%D9%82%D9%87%D9%89%20%D8%A7%D9%84%D8%B9%D8%B1%D9%88%D8%A8%D8%A9"
+      },
+      {
+        "name": "مطعم بسيطة",
+        "area": "الهرم",
+        "phone": "01111433203",
+        "maps": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%A8%D8%B3%D9%8A%D8%B7%D8%A9%2015%20%D8%A8%20%D8%B4%20%D8%A7%D9%84%D8%AB%D8%B1%D9%88%D8%A9%20%D8%A7%D9%84%D9%85%D8%B9%D8%AF%D9%86%D9%8A%D8%A9%2C%20%D8%AD%D8%AF%D8%A7%D8%A6%D9%82%20%D8%A7%D9%84%D8%A7%D9%87%D8%B1%D8%A7%D9%85%2C%20%D8%A7%D9%84%D9%87%D8%B1%D9%85%2C%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9.%20%D8%A7%D9%84%D9%87%D8%B1%D9%85%2C%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9"
+      }
+    ],
+    "menu": [
+      {
+        "name": "Kalāmantina",
+        "area": "",
+        "phone": "01279000033",
+        "maps": "https://www.google.com/maps/search/?api=1&query=Kal%C4%81mantina%20%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83%D8%8C%20%D9%A2%20%D8%B4%D8%A7%D8%B1%D8%B9%20%D8%B7%D9%87%20%D8%AD%D8%B3%D9%8A%D9%86"
+      },
+      {
+        "name": "Ahl Misr Cafe",
+        "area": "",
+        "phone": "01282215376",
+        "maps": "https://www.google.com/maps/search/?api=1&query=Ahl%20Misr%20Cafe%20%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83%D8%8C%20%D9%85%D9%85%D8%B4%D9%89%20%D8%A7%D9%84%D9%86%D9%8A%D9%84%20%D8%A3%D9%85%D8%A7%D9%85%20%D8%A7%D9%84%D9%85%D8%A7%D8%B1%D9%8A%D9%88%D8%AA"
+      },
+      {
+        "name": "Treffen Coffee",
+        "area": "",
+        "phone": "01022539955",
+        "maps": "https://www.google.com/maps/search/?api=1&query=Treffen%20Coffee%20%D8%A7%D9%84%D8%B2%D9%85%D8%A7%D9%84%D9%83%D8%8C%20%D9%A1%D9%A7%20%D8%B4%D8%A7%D8%B1%D8%B9%20%D8%A7%D9%84%D9%85%D9%86%D8%B5%D9%88%D8%B1%20%D9%85%D8%AD%D9%85%D8%AF%D8%8C%20%D8%A3%D8%A8%D9%88%20%D8%A7%D9%84%D9%81%D8%AF%D8%A7"
+      },
+      {
+        "name": "1980 Coffee",
+        "area": "المعادي",
+        "phone": "01211000990",
+        "maps": "https://www.google.com/maps/search/?api=1&query=1980%20Coffee%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%8A%D8%8C%20%D8%B4%D8%A7%D8%B1%D8%B9%20%D9%A2%D9%A5%D9%A0"
+      },
+      {
+        "name": "El Qahwa Khan",
+        "area": "المعادي",
+        "phone": "01202512482",
+        "maps": "https://www.google.com/maps/search/?api=1&query=El%20Qahwa%20Khan%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%8A%D8%8C%20%D9%A2%D9%A5%20%D8%B4%D8%A7%D8%B1%D8%B9%20%D8%B9%D8%B1%D8%A7%D8%A8%D9%8A",
+        "link": "https://www.facebook.com/536296686517518"
+      },
+      {
+        "name": "Café Greco",
+        "area": "المعادي",
+        "phone": "01227930397",
+        "maps": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9%20Greco%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%8A%D8%8C%20%D9%A6%D9%A4%20%D8%B4%D8%A7%D8%B1%D8%B9%20%D9%A9"
+      },
+      {
+        "name": "Usta Cafe",
+        "area": "المعادي",
+        "phone": "01055684333",
+        "maps": "https://www.google.com/maps/search/?api=1&query=Usta%20Cafe%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%8A%D8%8C%20%D9%A9%D9%A0%20%D8%B4%D8%A7%D8%B1%D8%B9%20%D9%A9"
+      },
+      {
+        "name": "Calisto Restaurant & Cafe",
+        "area": "المعادي",
+        "phone": "01029107026",
+        "maps": "https://www.google.com/maps/search/?api=1&query=Calisto%20Restaurant%20%26%20Cafe%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%8A%D8%8C%20%D9%81%D8%A7%D9%85%D9%8A%D9%84%D9%8A%20%D9%84%D8%A7%D9%86%D8%AF%D8%8C%20%D8%A3%D8%AD%D9%85%D8%AF%20%D8%A8%D9%87%D8%AC%D8%AA",
+        "link": "https://www.facebook.com/107410881860382"
+      },
+      {
+        "name": "Kafo Speciality Coffee",
+        "area": "الدقي",
+        "phone": "01040330744",
+        "maps": "https://www.google.com/maps/search/?api=1&query=Kafo%20Speciality%20Coffee%20%D8%A7%D9%84%D8%AF%D9%82%D9%8A%D8%8C%20%D9%A2%20%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D8%A7%D9%84%D9%85%D9%86%D9%88%D8%B1%D8%A9%D8%8C%20%D8%AC%D8%A7%D9%85%D8%B9%D8%A9%20%D8%A7%D9%84%D8%AF%D9%88%D9%84"
+      },
+      {
+        "name": "Depond Cafe",
+        "area": "الدقي",
+        "phone": "01120881382",
+        "maps": "https://www.google.com/maps/search/?api=1&query=Depond%20Cafe%20%D8%A7%D9%84%D8%AF%D9%82%D9%8A%D8%8C%20%D9%A3%D9%A0%20%D8%A7%D9%84%D8%B3%D8%AF%20%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%8A%D8%8C%20%D9%85%D9%8A%D8%AF%D8%A7%D9%86%20%D8%B3%D9%84%D9%8A%D9%85%D8%A7%D9%86%20%D8%AC%D9%88%D9%87%D8%B1"
+      },
+      {
+        "name": "Kalm",
+        "area": "",
+        "phone": "01122922266",
+        "maps": "https://www.google.com/maps/search/?api=1&query=Kalm%20%D8%A7%D9%84%D8%B9%D8%AC%D9%88%D8%B2%D8%A9%D8%8C%20%D9%A8%20%D8%B4%D8%A7%D8%B1%D8%B9%20%D8%A3%D8%A8%D9%88%20%D8%A7%D9%84%D9%83%D8%B1%D9%85%D8%A7%D8%AA"
+      },
+      {
+        "name": "Rouh Restaurant & Café",
+        "area": "الدقي",
+        "phone": "01125086631",
+        "maps": "https://www.google.com/maps/search/?api=1&query=Rouh%20Restaurant%20%26%20Caf%C3%A9%20%D8%A7%D9%84%D8%AF%D9%82%D9%8A%D8%8C%20%D9%A3%20%D8%B4%D8%A7%D8%B1%D8%B9%20%D8%B9%D8%A8%D8%AF%20%D8%A7%D9%84%D8%AD%D9%85%D9%8A%D8%AF%20%D9%84%D8%B7%D9%81%D9%8A"
+      },
+      {
+        "name": "The Central",
+        "area": "",
+        "phone": "01041246762",
+        "maps": "https://www.google.com/maps/search/?api=1&query=The%20Central%20%D8%A7%D9%84%D8%B9%D8%AC%D9%88%D8%B2%D8%A9%D8%8C%20%D9%A7%20%D8%B4%D8%A7%D8%B1%D8%B9%20%D8%A3%D8%A8%D9%88%20%D8%A7%D9%84%D9%83%D8%B1%D9%85%D8%A7%D8%AA"
+      },
+      {
+        "name": "PAVONE Restaurant & Cafe",
+        "area": "الدقي",
+        "phone": "01062289492",
+        "maps": "https://www.google.com/maps/search/?api=1&query=PAVONE%20Restaurant%20%26%20Cafe%20%D8%A7%D9%84%D8%AF%D9%82%D9%8A%D8%8C%20%D9%A3%D9%A5%20%D8%B4%D8%A7%D8%B1%D8%B9%20%D8%A8%D8%A7%D8%A8%D9%84",
+        "link": "https://www.facebook.com/109759288485465"
+      },
+      {
+        "name": "More Coffee Shop",
+        "area": "مصر الجديدة",
+        "phone": "01010132668",
+        "maps": "https://www.google.com/maps/search/?api=1&query=More%20Coffee%20Shop%20%D9%85%D8%B5%D8%B1%20%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9%D8%8C%20%D8%A7%D9%84%D8%A8%D8%B3%D8%AA%D8%A7%D9%86%D8%8C%20%D9%85%D9%8A%D8%AF%D8%A7%D9%86%20%D8%A7%D9%84%D9%85%D8%AD%D9%83%D9%85%D8%A9"
+      },
+      {
+        "name": "Sovrano Restaurant & Cafe",
+        "area": "مصر الجديدة",
+        "phone": "01208400844",
+        "maps": "https://www.google.com/maps/search/?api=1&query=Sovrano%20Restaurant%20%26%20Cafe%20%D9%85%D8%B5%D8%B1%20%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9%D8%8C%20%D9%A5%20%D8%A7%D9%84%D8%AE%D9%84%D9%81%D8%A7%D8%A1%D8%8C%20%D8%A7%D9%84%D8%A8%D8%B3%D8%AA%D8%A7%D9%86"
+      },
+      {
+        "name": "Carlo's Heliopolis",
+        "area": "مصر الجديدة",
+        "phone": "01207198887",
+        "maps": "https://www.google.com/maps/search/?api=1&query=Carlo%27s%20Heliopolis%20%D9%85%D8%B5%D8%B1%20%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9%D8%8C%20%D9%A5%D9%A8%20%D8%B4%D8%A7%D8%B1%D8%B9%20%D8%A8%D9%8A%D8%B1%D9%88%D8%AA"
+      },
+      {
+        "name": "Tree Trunk",
+        "area": "مصر الجديدة",
+        "phone": "01153466893",
+        "maps": "https://www.google.com/maps/search/?api=1&query=Tree%20Trunk%20%D9%85%D8%B5%D8%B1%20%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9%D8%8C%20%D9%A9%20%D8%B4%D8%A7%D8%B1%D8%B9%20%D8%A7%D9%84%D8%AB%D9%88%D8%B1%D8%A9%D8%8C%20%D8%A7%D9%84%D9%85%D9%86%D8%AA%D8%B2%D9%87",
+        "link": "https://www.facebook.com/treetrunkbistro"
+      },
+      {
+        "name": "Eugénie Cafe",
+        "area": "القاهرة",
+        "phone": "01013414217",
+        "maps": "https://www.google.com/maps/search/?api=1&query=Eug%C3%A9nie%20Cafe%20%D9%88%D8%B3%D8%B7%20%D8%A7%D9%84%D8%A8%D9%84%D8%AF%D8%8C%20%D8%A7%D9%84%D8%A5%D8%B3%D9%85%D8%A7%D8%B9%D9%8A%D9%84%D9%8A%D8%A9%D8%8C%20%D9%82%D8%B5%D8%B1%20%D8%A7%D9%84%D9%86%D9%8A%D9%84"
+      },
+      {
+        "name": "Kapri Café",
+        "area": "القاهرة",
+        "phone": "01279026948",
+        "maps": "https://www.google.com/maps/search/?api=1&query=Kapri%20Caf%C3%A9%20%D9%88%D8%B3%D8%B7%20%D8%A7%D9%84%D8%A8%D9%84%D8%AF%D8%8C%20%D9%A9%20%D8%B4%D8%A7%D8%B1%D8%B9%20%D8%A7%D9%84%D8%B4%D9%88%D8%A7%D8%B1%D8%A8%D9%8A%D8%8C%20%D8%B9%D8%A7%D8%A8%D8%AF%D9%8A%D9%86",
+        "link": "https://www.facebook.com/377864123029969"
+      }
+    ],
+    "clinics": [
+      {
+        "name": "Dental Care Center",
+        "area": "مصر الجديدة (ميدان هليوبوليس",
+        "phone": "01210079996",
+        "maps": "https://www.google.com/maps/search/?api=1&query=Dental%20Care%20Center%20%28DCC%20Egypt%29%20%D9%85%D8%B5%D8%B1%20%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9%20%28%D9%85%D9%8A%D8%AF%D8%A7%D9%86%20%D9%87%D9%84%D9%8A%D9%88%D8%A8%D9%88%D9%84%D9%8A%D8%B3%29%D8%8C%20%D8%A7%D9%84%D8%AF%D9%82%D9%8A%D8%8C%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%8A%20%28%2B%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9%20%D9%85%D8%B4%20%D9%85%D8%AA%D8%A3%D9%83%D8%AF%29",
+        "link": "https://dccegypt.com"
+      },
+      {
+        "name": "Tigan Dental Clinics",
+        "area": "مصر الجديدة (أرض الجولف)",
+        "phone": "01063300051",
+        "maps": "https://www.google.com/maps/search/?api=1&query=Tigan%20Dental%20Clinics%20%D9%85%D8%B5%D8%B1%20%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9%20%28%D8%A3%D8%B1%D8%B6%20%D8%A7%D9%84%D8%AC%D9%88%D9%84%D9%81%29%D8%8C%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%8A%D8%8C%20%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D9%86%D8%B5%D8%B1%D8%8C%20%D8%A7%D9%84%D8%AA%D8%AC%D9%85%D8%B9%20%28%D8%B4%D9%85%D8%A7%D9%84%20%D8%A7%D9%84%D8%AA%D8%B3%D8%B9%D9%8A%D9%86%29",
+        "link": "https://www.facebook.com/1381764158750205"
+      },
+      {
+        "name": "Cure Dental Clinics",
+        "area": "المقطم",
+        "phone": "01224333565",
+        "maps": "https://www.google.com/maps/search/?api=1&query=Cure%20Dental%20Clinics%20%D8%A7%D9%84%D9%85%D9%82%D8%B7%D9%85%D8%8C%20%D8%A7%D9%84%D9%85%D9%87%D9%86%D8%AF%D8%B3%D9%8A%D9%86%20%28%2B%20%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9%29",
+        "link": "https://curedentalclinics.com"
+      },
+      {
+        "name": "Biel Dental Clinics",
+        "area": "مصر الجديدة (كوربا)",
+        "phone": "01023660050",
+        "maps": "https://www.google.com/maps/search/?api=1&query=Biel%20Dental%20Clinics%20%D9%85%D8%B5%D8%B1%20%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9%20%28%D9%83%D9%88%D8%B1%D8%A8%D8%A7%29%D8%8C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9%20%28%D9%85%D9%8A%D9%81%D9%8A%D8%AF%D8%A7%29",
+        "link": "https://bielclinics.com"
+      },
+      {
+        "name": "عيادات المختار التخصصية",
+        "area": "الهرم / العمرانية — الجيزة",
+        "phone": "01044437797",
+        "maps": "https://www.google.com/maps/search/?api=1&query=%D8%B9%D9%8A%D8%A7%D8%AF%D8%A7%D8%AA%20%D8%A7%D9%84%D9%85%D8%AE%D8%AA%D8%A7%D8%B1%20%D8%A7%D9%84%D8%AA%D8%AE%D8%B5%D8%B5%D9%8A%D8%A9%20%D8%A7%D9%84%D9%87%D8%B1%D9%85%20/%20%D8%A7%D9%84%D8%B9%D9%85%D8%B1%D8%A7%D9%86%D9%8A%D8%A9%20%E2%80%94%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9"
+      },
+      {
+        "name": "Technoclinic",
+        "area": "المهندسين/الدقي (25 ش مكة)",
+        "phone": "01009450728",
+        "maps": "https://www.google.com/maps/search/?api=1&query=Technoclinic%20%28%D8%AA%D9%83%D9%86%D9%88%D9%83%D9%84%D9%8A%D9%86%D9%83%29%20%D8%A7%D9%84%D9%85%D9%87%D9%86%D8%AF%D8%B3%D9%8A%D9%86/%D8%A7%D9%84%D8%AF%D9%82%D9%8A%20%2825%20%D8%B4%20%D9%85%D9%83%D8%A9%29%D8%8C%20%D9%88%D8%B3%D8%B7%20%D8%A7%D9%84%D8%A8%D9%84%D8%AF%20%28183%20%D8%B4%20%D8%A7%D9%84%D8%AA%D8%AD%D8%B1%D9%8A%D8%B1%29",
+        "link": "https://technoclinics.com"
+      },
+      {
+        "name": "Les Enfants Pediatric Specialized Clinics",
+        "area": "مصر الجديدة (مساكن شيراتون",
+        "phone": "01055156546",
+        "maps": "https://www.google.com/maps/search/?api=1&query=Les%20Enfants%20Pediatric%20Specialized%20Clinics%20%D9%85%D8%B5%D8%B1%20%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9%20%28%D9%85%D8%B3%D8%A7%D9%83%D9%86%20%D8%B4%D9%8A%D8%B1%D8%A7%D8%AA%D9%88%D9%86%D8%8C%2087%20%D8%B4%20%D8%A3%D8%B4%D8%A8%D9%8A%D9%84%D9%8A%D8%A7%29",
+        "link": "https://www.facebook.com/510042162191872"
+      },
+      {
+        "name": "My Child Center",
+        "area": "التجمع الخامس",
+        "phone": "01008285222",
+        "maps": "https://www.google.com/maps/search/?api=1&query=My%20Child%20Center%20%28%D9%85%D8%B1%D8%A7%D9%83%D8%B2%20%D8%B7%D9%81%D9%84%D9%8A%29%20%E2%80%94%20Cardinal%20Care%20%D8%A7%D9%84%D8%AA%D8%AC%D9%85%D8%B9%20%D8%A7%D9%84%D8%AE%D8%A7%D9%85%D8%B3%D8%8C%20%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D9%86%D8%B5%D8%B1%D8%8C%20%D9%85%D8%AF%D9%8A%D9%86%D8%AA%D9%8A%D8%8C%20%D8%A7%D9%84%D8%B4%D8%B1%D9%88%D9%82%D8%8C%20%D9%85%D8%B5%D8%B1%20%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9%D8%8C%20%D8%A7%D9%84%D8%B1%D8%AD%D8%A7%D8%A8"
+      },
+      {
+        "name": "عيادات شامة",
+        "area": "مدينة نصر",
+        "phone": "01121880908",
+        "maps": "https://www.google.com/maps/search/?api=1&query=%D8%B9%D9%8A%D8%A7%D8%AF%D8%A7%D8%AA%20%D8%B4%D8%A7%D9%85%D8%A9%20%28Shamah%20Clinics%29%20%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D9%86%D8%B5%D8%B1%D8%8C%20%D8%A7%D9%84%D8%AA%D8%AC%D9%85%D8%B9%20%D8%A7%D9%84%D8%AE%D8%A7%D9%85%D8%B3%D8%8C%20%D8%A7%D9%84%D8%B4%D9%8A%D8%AE%20%D8%B2%D8%A7%D9%8A%D8%AF",
+        "link": "https://www.shamahclinics.com"
+      },
+      {
+        "name": "Phyxing — Physical Therapy & Rehabilitation",
+        "area": "شيراتون (صن سيتي مول)",
+        "phone": "01554871981",
+        "maps": "https://www.google.com/maps/search/?api=1&query=Phyxing%20%E2%80%94%20Physical%20Therapy%20%26%20Rehabilitation%20%D8%B4%D9%8A%D8%B1%D8%A7%D8%AA%D9%88%D9%86%20%28%D8%B5%D9%86%20%D8%B3%D9%8A%D8%AA%D9%8A%20%D9%85%D9%88%D9%84%29%D8%8C%20%D8%A7%D9%84%D8%B4%D8%B1%D9%88%D9%82%20%28%D8%AA%D9%8A%D8%B1%D8%A7%D8%B3%20%D9%85%D9%88%D9%84%29%D8%8C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9%20%28G7%29%D8%8C%20%D8%AC%D8%A7%D8%B1%D8%AF%D9%86%208",
+        "link": "https://phyxing.com"
+      },
+      {
+        "name": "عيادة اسنان بسمة حلوة",
+        "area": "",
+        "phone": "01026312165",
+        "maps": "https://www.google.com/maps/search/?api=1&query=%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9%20%D8%A7%D8%B3%D9%86%D8%A7%D9%86%20%D8%A8%D8%B3%D9%85%D8%A9%20%D8%AD%D9%84%D9%88%D8%A9"
+      },
+      {
+        "name": "عيادة سمايل",
+        "area": "الجيزة",
+        "phone": "01282004148",
+        "maps": "https://www.google.com/maps/search/?api=1&query=%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9%20%D8%B3%D9%85%D8%A7%D9%8A%D9%84%20%D8%B4%20%D9%83%D8%B9%D8%A8%D9%8A%D8%B4%2C%20%D9%81%D9%8A%D8%B5%D9%84%2C%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9.%20%D9%81%D9%8A%D8%B5%D9%84%2C%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9"
+      },
+      {
+        "name": "العيادة السورية",
+        "area": "٦ أكتوبر",
+        "phone": "01024315888",
+        "maps": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9%20%D8%A7%D9%84%D8%B3%D9%88%D8%B1%D9%8A%D8%A9%20.%2C%20%D8%A7%D9%84%D8%AD%D9%89%20%D8%A7%D9%84%D8%B3%D8%A7%D8%A8%D8%B9%2C%20%D8%A7%D9%84%D8%B3%D8%A7%D8%AF%D8%B3%20%D9%85%D9%86%20%D8%A7%D9%83%D8%AA%D9%88%D8%A8%D8%B1%2C%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9.%20%D8%A7%D9%84%D8%B3%D8%A7%D8%AF%D8%B3%20%D9%85%D9%86%20%D8%A7%D9%83%D8%AA%D9%88%D8%A8%D8%B1%2C%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9"
+      },
+      {
+        "name": "المركز الطبى",
+        "area": "الجيزة",
+        "phone": "01028252359",
+        "maps": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%20%D8%A7%D9%84%D8%B7%D8%A8%D9%89%2027%20%D8%B4%20%D8%A7%D9%84%D9%85%D8%B9%D8%AA%D9%85%D8%AF%D9%8A%D8%A9%2C%20%D8%A7%D8%B1%D8%B6%20%D8%A7%D9%84%D9%84%D9%88%D8%A7%D8%A1%2C%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9.%20%D8%A7%D8%B1%D8%B6%20%D8%A7%D9%84%D9%84%D9%88%D8%A7%D8%A1%2C%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9"
+      },
+      {
+        "name": "مركز د. شاهين الطبى",
+        "area": "حلوان",
+        "phone": "01223640124",
+        "maps": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B1%D9%83%D8%B2%20%D8%AF.%20%D8%B4%D8%A7%D9%87%D9%8A%D9%86%20%D8%A7%D9%84%D8%B7%D8%A8%D9%89%20140%20%D8%B7%D8%B1%D9%8A%D9%82%20%D9%85%D8%B5%D8%B1%20%D8%AD%D9%84%D9%88%D8%A7%D9%86%20%D8%A7%D9%84%D8%B2%D8%B1%D8%A7%D8%B9%D9%89%2C%20%D8%B7%D8%B1%D9%87%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.%20%D8%B7%D8%B1%D9%87%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
+      },
+      {
+        "name": "عيادة د. نرمين ابو شوشة",
+        "area": "",
+        "phone": "01001840460",
+        "maps": "https://www.google.com/maps/search/?api=1&query=%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9%20%D8%AF.%20%D9%86%D8%B1%D9%85%D9%8A%D9%86%20%D8%A7%D8%A8%D9%88%20%D8%B4%D9%88%D8%B4%D8%A9"
+      },
+      {
+        "name": "عيادات شفاء",
+        "area": "مصر الجديدة",
+        "phone": "01010932376",
+        "maps": "https://www.google.com/maps/search/?api=1&query=%D8%B9%D9%8A%D8%A7%D8%AF%D8%A7%D8%AA%20%D8%B4%D9%81%D8%A7%D8%A1%2053%20%D8%B4%20%D9%86%D8%AE%D9%84%D8%A9%20%D8%A7%D9%84%D9%85%D8%B7%D9%8A%D8%B9%D9%89%2C%20%D8%AA%D8%B1%D9%8A%D9%88%D9%85%D9%81%2C%20%D9%85%D8%B5%D8%B1%20%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.%20%D9%85%D8%B5%D8%B1%20%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
+      },
+      {
+        "name": "عيادات الشفا",
+        "area": "القاهرة",
+        "phone": "01002503146",
+        "maps": "https://www.google.com/maps/search/?api=1&query=%D8%B9%D9%8A%D8%A7%D8%AF%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B4%D9%81%D8%A7%2012%20%D8%B4%20%D8%B9%D8%A8%D8%AF%20%D8%A7%D9%84%D8%B9%D8%A7%D8%B7%D9%89%2C%20%D8%A7%D9%84%D9%85%D8%B1%D8%AC%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.%20%D8%A7%D9%84%D9%85%D8%B1%D8%AC%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
+      },
+      {
+        "name": "عيادة سمايل شو للاسنان",
+        "area": "مدينة نصر",
+        "phone": "01150031033",
+        "maps": "https://www.google.com/maps/search/?api=1&query=%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9%20%D8%B3%D9%85%D8%A7%D9%8A%D9%84%20%D8%B4%D9%88%20%D9%84%D9%84%D8%A7%D8%B3%D9%86%D8%A7%D9%86%2038%20%D8%B4%20%D8%B9%D8%B2%D8%AA%20%D8%B3%D9%84%D8%A7%D9%85%D8%A9%2C%20%D9%85%D8%AA%D9%81%D8%B1%D8%B9%20%D9%85%D9%86%20%D8%B4%20%D8%B9%D8%A8%D8%A7%D8%B3%20%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%AF%2C%20%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D9%86%D8%B5%D8%B1%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.%20%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D9%86%D8%B5%D8%B1%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9",
+        "link": "https://www.facebook.com/237022469978222"
+      },
+      {
+        "name": "عيادة سمايل للاسنان",
+        "area": "القاهرة",
+        "phone": "01210215315",
+        "maps": "https://www.google.com/maps/search/?api=1&query=%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9%20%D8%B3%D9%85%D8%A7%D9%8A%D9%84%20%D9%84%D9%84%D8%A7%D8%B3%D9%86%D8%A7%D9%86%202%20%D8%B4%20%D8%A7%D9%84%D8%B2%D9%8A%D8%AA%D9%88%D9%86%20-%20%D8%A7%D8%A8%D8%B1%D8%A7%D8%AC%20%D8%A7%D9%84%D8%B2%D9%8A%D8%AA%D9%88%D9%86%20-%20%D8%A8%D8%B1%D8%AC%20%D8%A3%2C%20%D8%A7%D9%84%D8%B2%D9%8A%D8%AA%D9%88%D9%86%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.%20%D8%A7%D9%84%D8%B2%D9%8A%D8%AA%D9%88%D9%86%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
+      }
+    ],
+    "store": [
+      {
+        "name": "نورا",
+        "area": "المعادي",
+        "phone": "01221877352",
+        "maps": "https://www.google.com/maps/search/?api=1&query=%D9%86%D9%88%D8%B1%D8%A7%209%20%D8%B4%20%D8%A7%D9%84%D8%AB%D9%88%D8%B1%D8%A9%20%D9%85%D8%AA%D9%81%D8%B1%D8%B9%20%D9%85%D9%86%20%D8%B4%20%D8%AD%D8%B3%D9%86%D9%8A%D9%86%20%D8%AF%D8%B3%D9%88%D9%82%D9%89%2C%20%D8%AD%D8%AF%D8%A7%D8%A6%D9%82%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%89%2C%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%89%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%89%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
+      },
+      {
+        "name": "كويت للملابس",
+        "area": "المعادي",
+        "phone": "01004766645",
+        "maps": "https://www.google.com/maps/search/?api=1&query=%D9%83%D9%88%D9%8A%D8%AA%20%D9%84%D9%84%D9%85%D9%84%D8%A7%D8%A8%D8%B3%2030%20%D8%B7%D8%B1%D9%8A%D9%82%20%D9%85%D8%B5%D8%B1%20%D8%AD%D9%84%D9%88%D8%A7%D9%86%20%D8%A7%D9%84%D8%B2%D8%B1%D8%A7%D8%B9%D9%89%2C%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%89%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%89%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
+      },
+      {
+        "name": "كنزى شوبينج",
+        "area": "المعادي",
+        "phone": "01008760178",
+        "maps": "https://www.google.com/maps/search/?api=1&query=%D9%83%D9%86%D8%B2%D9%89%20%D8%B4%D9%88%D8%A8%D9%8A%D9%86%D8%AC%2023%20%D8%B4%20%D8%A7%D8%A8%D9%88%20%D8%A7%D9%84%D9%81%D8%AA%D9%88%D8%AD%20%D8%AD%D8%AC%D8%A7%D8%B2%D9%89%20%D9%85%D8%AA%D9%81%D8%B1%D8%B9%20%D9%85%D9%86%20%D8%B4%20%D9%85%D9%87%D8%B1%D8%A7%D9%86%2C%20%D8%AD%D8%AF%D8%A7%D8%A6%D9%82%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%89%2C%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%89%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%89%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
+      },
+      {
+        "name": "ميس ايمى للملابس",
+        "area": "المعادي",
+        "phone": "01111091417",
+        "maps": "https://www.google.com/maps/search/?api=1&query=%D9%85%D9%8A%D8%B3%20%D8%A7%D9%8A%D9%85%D9%89%20%D9%84%D9%84%D9%85%D9%84%D8%A7%D8%A8%D8%B3%202%20%D8%B4%20%D8%B9%D8%A8%D8%AF%20%D8%A7%D9%84%D8%B9%D8%B2%D9%8A%D8%B2%20%D9%87%D9%85%D8%A7%D9%85%2C%20%D9%85%D8%AA%D9%81%D8%B1%D8%B9%20%D9%85%D9%86%20%D8%B4%209%2C%20%D8%AD%D8%AF%D8%A7%D8%A6%D9%82%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%89%2C%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%89%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%89%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
+      },
+      {
+        "name": "جولد للاحذية والشنط",
+        "area": "باب الشعرية",
+        "phone": "01029442290",
+        "maps": "https://www.google.com/maps/search/?api=1&query=%D8%AC%D9%88%D9%84%D8%AF%20%D9%84%D9%84%D8%A7%D8%AD%D8%B0%D9%8A%D8%A9%20%D9%88%D8%A7%D9%84%D8%B4%D9%86%D8%B7%2092%2C%20%D8%A7%D9%84%D8%AF%D9%88%D8%B1%209%2C%20%D9%85%D9%8A%D8%AF%D8%A7%D9%86%20%D8%A8%D8%A7%D8%A8%20%D8%A7%D9%84%D8%B4%D8%B9%D8%B1%D9%8A%D8%A9%2C%20%D8%A8%D8%B1%D8%AC%20%D8%A7%D9%84%D8%A7%D9%8A%D9%85%D8%A7%D9%86%2C%20%D8%A8%D8%A7%D8%A8%20%D8%A7%D9%84%D8%B4%D8%B9%D8%B1%D9%8A%D8%A9%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.%20%D8%A8%D8%A7%D8%A8%20%D8%A7%D9%84%D8%B4%D8%B9%D8%B1%D9%8A%D8%A9%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
+      },
+      {
+        "name": "المحبة",
+        "area": "باب الشعرية",
+        "phone": "01288884507",
+        "maps": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D9%85%D8%AD%D8%A8%D8%A9%2010%20%D8%AF%D8%B1%D8%A8%20%D8%A7%D9%84%D8%B4%D8%B1%D9%81%D8%A7%2C%20%D8%A8%D8%A7%D8%A8%20%D8%A7%D9%84%D8%B4%D8%B9%D8%B1%D9%8A%D8%A9%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.%20%D8%A8%D8%A7%D8%A8%20%D8%A7%D9%84%D8%B4%D8%B9%D8%B1%D9%8A%D8%A9%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
+      },
+      {
+        "name": "طيبة",
+        "area": "القاهرة",
+        "phone": "01064102591",
+        "maps": "https://www.google.com/maps/search/?api=1&query=%D8%B7%D9%8A%D8%A8%D8%A9%208%20%D8%B4%20%D8%A7%D9%84%D9%81%D8%AD%D8%A7%D9%85%D9%8A%D9%86%2C%20%D8%A7%D9%84%D8%A7%D8%B2%D9%87%D8%B1%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.%20%D8%A7%D9%84%D8%A7%D8%B2%D9%87%D8%B1%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
+      },
+      {
+        "name": "الشيماء",
+        "area": "باب الشعرية",
+        "phone": "01281574790",
+        "maps": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D8%B4%D9%8A%D9%85%D8%A7%D8%A1%2028%20%D8%AF%D8%B1%D8%A8%20%D8%A7%D9%8A%D8%A9%20-%20%D9%85%D8%AA%D9%81%D8%B1%D8%B9%20%D9%85%D9%86%20%D8%B4%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B4%2C%20%D8%A8%D8%A7%D8%A8%20%D8%A7%D9%84%D8%B4%D8%B9%D8%B1%D9%8A%D8%A9%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.%20%D8%A8%D8%A7%D8%A8%20%D8%A7%D9%84%D8%B4%D8%B9%D8%B1%D9%8A%D8%A9%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
+      },
+      {
+        "name": "كاميلا للاحذية والشنط",
+        "area": "شبرا",
+        "phone": "01099250812",
+        "maps": "https://www.google.com/maps/search/?api=1&query=%D9%83%D8%A7%D9%85%D9%8A%D9%84%D8%A7%20%D9%84%D9%84%D8%A7%D8%AD%D8%B0%D9%8A%D8%A9%20%D9%88%D8%A7%D9%84%D8%B4%D9%86%D8%B7%20102%20%D8%B4%20%D8%AE%D9%84%D9%88%D8%B5%D9%89%2C%20%D8%B4%D8%A8%D8%B1%D8%A7%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.%20%D8%B4%D8%A8%D8%B1%D8%A7%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
+      },
+      {
+        "name": "احذية ميشو",
+        "area": "باب الشعرية",
+        "phone": "01003535734",
+        "maps": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D8%AD%D8%B0%D9%8A%D8%A9%20%D9%85%D9%8A%D8%B4%D9%88%20%D8%B2%D9%82%D8%A7%D9%82%20%D8%A7%D9%84%D8%AE%D9%86%D8%A7%D9%86%D9%89%20-%20%D8%AF%D8%B1%D8%A8%20%D8%A7%D9%8A%D8%A9%2C%20%D8%A8%D8%A7%D8%A8%20%D8%A7%D9%84%D8%B4%D8%B9%D8%B1%D9%8A%D8%A9%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.%20%D8%A8%D8%A7%D8%A8%20%D8%A7%D9%84%D8%B4%D8%B9%D8%B1%D9%8A%D8%A9%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
+      },
+      {
+        "name": "ندى باج",
+        "area": "القاهرة",
+        "phone": "01119112695",
+        "maps": "https://www.google.com/maps/search/?api=1&query=%D9%86%D8%AF%D9%89%20%D8%A8%D8%A7%D8%AC%2023%20%D8%B4%20%D8%A7%D8%A8%D8%B1%D8%A7%D9%87%D9%8A%D9%85%20%D8%A7%D9%84%D8%AE%D9%84%D9%8A%D9%84%D9%89%2C%20%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D9%82%D8%A8%D8%A7%D8%A1%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.%20%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D9%82%D8%A8%D8%A7%D8%A1%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
+      },
+      {
+        "name": "براند للملابس",
+        "area": "مدينة نصر",
+        "phone": "01117965372",
+        "maps": "https://www.google.com/maps/search/?api=1&query=%D8%A8%D8%B1%D8%A7%D9%86%D8%AF%20%D9%84%D9%84%D9%85%D9%84%D8%A7%D8%A8%D8%B3%201%20%D8%B4%20%D8%B9%D9%85%D8%A7%D8%AF%20%D8%A7%D9%84%D8%B4%D8%A7%D9%81%D8%B9%D9%89%2C%20%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D9%86%D8%B5%D8%B1%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.%20%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D9%86%D8%B5%D8%B1%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
+      },
+      {
+        "name": "توب شوب للملابس",
+        "area": "مدينة نصر",
+        "phone": "01122211176",
+        "maps": "https://www.google.com/maps/search/?api=1&query=%D8%AA%D9%88%D8%A8%20%D8%B4%D9%88%D8%A8%20%D9%84%D9%84%D9%85%D9%84%D8%A7%D8%A8%D8%B3%2010%20%D8%B4%20%D8%B9%D8%A8%D8%AF%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%20%D8%A7%D9%84%D8%AC%D8%B1%D8%AC%D8%A7%D9%86%D9%89%2C%20%D8%A7%D9%84%D8%AD%D9%89%20%D8%A7%D9%84%D8%B3%D8%A7%D8%A8%D8%B9%2C%20%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D9%86%D8%B5%D8%B1%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.%20%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D9%86%D8%B5%D8%B1%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
+      },
+      {
+        "name": "صبايا شو",
+        "area": "مدينة نصر",
+        "phone": "01223372707",
+        "maps": "https://www.google.com/maps/search/?api=1&query=%D8%B5%D8%A8%D8%A7%D9%8A%D8%A7%20%D8%B4%D9%88%2022%20%D8%B4%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%A7%D9%84%D9%85%D9%82%D8%B1%D9%8A%D9%81%D9%89%20%D9%85%D8%AA%D9%81%D8%B1%D8%B9%20%D9%85%D9%86%20%D8%B4%20%D8%AD%D8%B3%D9%86%20%D8%A7%D9%84%D9%85%D8%A3%D9%85%D9%88%D9%86%2C%20%D8%A7%D9%84%D9%85%D9%86%D8%B7%D9%82%D8%A9%20%D8%A7%D9%84%D8%B3%D8%A7%D8%AF%D8%B3%D8%A9%2C%20%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D9%86%D8%B5%D8%B1%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.%20%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D9%86%D8%B5%D8%B1%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
+      },
+      {
+        "name": "جوكان للملابس",
+        "area": "عين شمس",
+        "phone": "01143143161",
+        "maps": "https://www.google.com/maps/search/?api=1&query=%D8%AC%D9%88%D9%83%D8%A7%D9%86%20%D9%84%D9%84%D9%85%D9%84%D8%A7%D8%A8%D8%B3%2026%20%D8%B4%20%D8%A7%D9%84%D8%A7%D9%85%D8%A7%D9%85%20%D9%85%D8%AD%D9%85%D8%AF%20%D8%B9%D8%A8%D8%AF%D9%87%2C%20%D8%A7%D9%84%D9%86%D8%B9%D8%A7%D9%85%2C%20%D8%B9%D9%8A%D9%86%20%D8%B4%D9%85%D8%B3%20%D8%A7%D9%84%D8%B4%D8%B1%D9%82%D9%8A%D8%A9%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.%20%D8%B9%D9%8A%D9%86%20%D8%B4%D9%85%D8%B3%20%D8%A7%D9%84%D8%B4%D8%B1%D9%82%D9%8A%D8%A9%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
+      },
+      {
+        "name": "مسلم ستور",
+        "area": "الإسكندرية",
+        "phone": "01207010751",
+        "maps": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B3%D9%84%D9%85%20%D8%B3%D8%AA%D9%88%D8%B1",
+        "link": "https://www.facebook.com/654319538057288"
+      },
+      {
+        "name": "شانيل",
+        "area": "حلوان",
+        "phone": "01210411401",
+        "maps": "https://www.google.com/maps/search/?api=1&query=%D8%B4%D8%A7%D9%86%D9%8A%D9%84%2046%20%D8%B4%20%D8%B4%D8%B1%D9%8A%D9%81%2C%20%D8%AD%D9%84%D9%88%D8%A7%D9%86%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.%20%D8%AD%D9%84%D9%88%D8%A7%D9%86%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
+      },
+      {
+        "name": "الحلوة لملابس الاطفال",
+        "area": "القليوبية",
+        "phone": "01006214078",
+        "maps": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D8%AD%D9%84%D9%88%D8%A9%20%D9%84%D9%85%D9%84%D8%A7%D8%A8%D8%B3%20%D8%A7%D9%84%D8%A7%D8%B7%D9%81%D8%A7%D9%84%20%D8%B4%20%D8%A7%D9%84%D8%B4%D8%A8%D8%A7%D9%86%20%D8%A7%D9%84%D9%85%D8%B3%D9%84%D9%85%D9%8A%D9%86%20-%20%D8%B3%D9%88%D8%B1%20%D8%AC%D9%85%D8%B9%D9%8A%D8%A9%20%D8%A7%D9%84%D8%B4%D8%A8%D8%A7%D9%86%20%D8%A7%D9%84%D9%85%D8%B3%D9%84%D9%85%D9%8A%D9%86%20-%20%D9%85%D8%AD%D9%84%2031%2C%20%D8%A8%D9%86%D9%87%D8%A7%20%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9%2C%20%D8%A7%D9%84%D9%82%D9%84%D9%8A%D9%88%D8%A8%D9%8A%D8%A9.%20%D8%A8%D9%86%D9%87%D8%A7%20%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9%2C%20%D8%A7%D9%84%D9%82%D9%84%D9%8A%D9%88%D8%A8%D9%8A%D8%A9"
+      },
+      {
+        "name": "احذية",
+        "area": "القاهرة",
+        "phone": "01286023962",
+        "maps": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D8%AD%D8%B0%D9%8A%D8%A9%201%20%D8%B4%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%20%D8%A7%D9%84%D8%A7%D8%B3%D9%8A%D9%88%D8%B7%D9%89%2C%20%D8%A7%D9%84%D9%85%D8%B1%D8%AC%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.%20%D8%A7%D9%84%D9%85%D8%B1%D8%AC%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
+      },
+      {
+        "name": "احذية ماركة",
+        "area": "القليوبية",
+        "phone": "01281650587",
+        "maps": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D8%AD%D8%B0%D9%8A%D8%A9%20%D9%85%D8%A7%D8%B1%D9%83%D8%A9%2049%20%D8%B4%20%D9%85%D8%B5%D8%B1%D9%81%20%D8%A7%D9%84%D8%AD%D8%B5%D8%A9%2C%20%D8%B7%D9%88%D8%AE%2C%20%D8%A7%D9%84%D9%82%D9%84%D9%8A%D9%88%D8%A8%D9%8A%D8%A9.%20%D8%B7%D9%88%D8%AE%2C%20%D8%A7%D9%84%D9%82%D9%84%D9%8A%D9%88%D8%A8%D9%8A%D8%A9"
+      }
+    ],
+    "web": [
+      {
+        "name": "شركه الرساله لخدمات الشحن السريع",
+        "area": "المعادي",
+        "phone": "01111848914",
+        "maps": "https://www.google.com/maps/search/?api=1&query=%D8%B4%D8%B1%D9%83%D9%87%20%D8%A7%D9%84%D8%B1%D8%B3%D8%A7%D9%84%D9%87%20%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B4%D8%AD%D9%86%20%D8%A7%D9%84%D8%B3%D8%B1%D9%8A%D8%B9%20115%20%D8%B7%D8%B1%D9%8A%D9%82%20%D9%85%D8%B5%D8%B1%20%D8%AD%D9%84%D9%88%D8%A7%D9%86%20%D8%A7%D9%84%D8%B2%D8%B1%D8%A7%D8%B9%D9%89%2C%20%D8%A8%D8%B1%D8%AC%20%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%2C%20%D9%83%D9%88%D8%B1%D9%86%D9%8A%D8%B4%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%89%2C%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%89%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%89%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
+      },
+      {
+        "name": "ارسل للشحن",
+        "area": "مدينة نصر",
+        "phone": "01062216447",
+        "maps": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D8%B1%D8%B3%D9%84%20%D9%84%D9%84%D8%B4%D8%AD%D9%86%20%D8%A7%D9%84%D9%82%D8%B7%D8%B9%D8%A9%202090%20%D9%85%D8%B3%D8%A7%D9%83%D9%86%20%D8%A7%D9%84%D8%B6%D8%A8%D8%A7%D8%B7%2C%20%D8%B2%D9%87%D8%B1%D8%A7%D8%A1%20%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D9%86%D8%B5%D8%B1%2C%20%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D9%86%D8%B5%D8%B1%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.%20%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D9%86%D8%B5%D8%B1%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
+      },
+      {
+        "name": "التواصل للشحن",
+        "area": "مدينة نصر",
+        "phone": "01157953517",
+        "maps": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D8%AA%D9%88%D8%A7%D8%B5%D9%84%20%D9%84%D9%84%D8%B4%D8%AD%D9%86%2042%20%D8%B4%20%D8%A7%D9%84%D8%A8%D8%B7%D8%B1%D8%A7%D9%88%D9%89%2C%20%D9%85%D8%AA%D9%81%D8%B1%D8%B9%20%D9%85%D9%86%20%D8%B4%20%D8%B9%D8%A8%D8%A7%D8%B3%20%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%AF%2C%20%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D9%86%D8%B5%D8%B1%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.%20%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D9%86%D8%B5%D8%B1%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
+      },
+      {
+        "name": "مؤسسة المستشار - مؤسسة استشارات - خدمات قانونية - مكتب محاماة",
+        "area": "",
+        "phone": "01095000021",
+        "maps": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%A4%D8%B3%D8%B3%D8%A9%20%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1%20-%20%D9%85%D8%A4%D8%B3%D8%B3%D8%A9%20%D8%A7%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1%D8%A7%D8%AA%20-%20%D8%AE%D8%AF%D9%85%D8%A7%D8%AA%20%D9%82%D8%A7%D9%86%D9%88%D9%86%D9%8A%D8%A9%20-%20%D9%85%D9%83%D8%AA%D8%A8%20%D9%85%D8%AD%D8%A7%D9%85%D8%A7%D8%A9"
+      },
+      {
+        "name": "الشركة العربية للمقاولات -اشرف رمضان",
+        "area": "المعادي",
+        "phone": "01222716272",
+        "maps": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A9%20%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9%20%D9%84%D9%84%D9%85%D9%82%D8%A7%D9%88%D9%84%D8%A7%D8%AA%20-%D8%A7%D8%B4%D8%B1%D9%81%20%D8%B1%D9%85%D8%B6%D8%A7%D9%86%2029%20%D8%B9%D9%85%D8%A7%D8%B1%D8%A7%D8%AA%20%D8%A7%D9%84%D9%81%D8%B1%D8%B3%D8%A7%D9%86%20%D8%A7%D9%84%D8%AF%D8%A7%D8%A6%D8%B1%D9%89%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%89%2C%20%D8%A7%D9%84%D8%B4%D9%82%D8%A9%20202%2C%20%D8%A7%D9%84%D9%82%D8%B7%D8%A7%D9%85%D9%8A%D8%A9%2C%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%89%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%89%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
+      },
+      {
+        "name": "الشركة العربية للمقاولات والتوريدات العمومية",
+        "area": "حلوان",
+        "phone": "01110110192",
+        "maps": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A9%20%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9%20%D9%84%D9%84%D9%85%D9%82%D8%A7%D9%88%D9%84%D8%A7%D8%AA%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B1%D9%8A%D8%AF%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B9%D9%85%D9%88%D9%85%D9%8A%D8%A9%2044%20%D8%B4%20%D8%A7%D9%84%D9%85%D8%AF%D8%B1%D8%B3%D8%A9%2C%20%D8%AD%D9%84%D9%88%D8%A7%D9%86%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.%20%D8%AD%D9%84%D9%88%D8%A7%D9%86%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
+      },
+      {
+        "name": "الشركة العالمية للمقاولات العامة والتوريدات - اى سى اس",
+        "area": "",
+        "phone": "01225424295",
+        "maps": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A9%20%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9%20%D9%84%D9%84%D9%85%D9%82%D8%A7%D9%88%D9%84%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9%20%D9%88%D8%A7%D9%84%D8%AA%D9%88%D8%B1%D9%8A%D8%AF%D8%A7%D8%AA%20-%20%D8%A7%D9%89%20%D8%B3%D9%89%20%D8%A7%D8%B3"
+      },
+      {
+        "name": "الشركة العالمية للمقاولات",
+        "area": "",
+        "phone": "01099933091",
+        "maps": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A9%20%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9%20%D9%84%D9%84%D9%85%D9%82%D8%A7%D9%88%D9%84%D8%A7%D8%AA"
+      },
+      {
+        "name": "المكتب القانونى للمحاماه والاستشارات القانونية",
+        "area": "الهرم",
+        "phone": "01006321774",
+        "maps": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D9%85%D9%83%D8%AA%D8%A8%20%D8%A7%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86%D9%89%20%D9%84%D9%84%D9%85%D8%AD%D8%A7%D9%85%D8%A7%D9%87%20%D9%88%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1%D8%A7%D8%AA%20%D8%A7%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86%D9%8A%D8%A9%204%20%D8%B4%20%D8%B9%D8%AC%D9%85%D9%89%20%D9%85%D8%AA%D9%81%D8%B1%D8%B9%20%D9%85%D9%86%20%D8%B4%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AF%20-%20%D8%A7%D9%84%D8%AF%D9%88%D8%B1%201%2C%20%D8%A7%D9%84%D8%B9%D9%85%D8%B1%D8%A7%D9%86%D9%8A%D8%A9%20%D8%A7%D9%84%D8%BA%D8%B1%D8%A8%D9%8A%D8%A9%2C%20%D8%A7%D9%84%D9%87%D8%B1%D9%85%2C%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9.%20%D8%A7%D9%84%D9%87%D8%B1%D9%85%2C%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9",
+        "link": "https://www.facebook.com/104852441238722"
+      },
+      {
+        "name": "المكتب الاستشارى للمحاماه",
+        "area": "الدقي",
+        "phone": "01006642668",
+        "maps": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D9%85%D9%83%D8%AA%D8%A8%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1%D9%89%20%D9%84%D9%84%D9%85%D8%AD%D8%A7%D9%85%D8%A7%D9%87%203%20%D8%B4%20%D8%B9%D8%AF%D9%89%2C%20%D8%A7%D9%84%D8%AF%D9%82%D9%89%2C%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9.%20%D8%A7%D9%84%D8%AF%D9%82%D9%89%2C%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9"
+      },
+      {
+        "name": "المكتب الاستشارى لاعمال المحاماة",
+        "area": "مصر الجديدة",
+        "phone": "01001381685",
+        "maps": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D9%85%D9%83%D8%AA%D8%A8%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1%D9%89%20%D9%84%D8%A7%D8%B9%D9%85%D8%A7%D9%84%20%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D9%85%D8%A7%D8%A9%2014%20%D8%B4%20%D9%85%D9%86%D8%B4%D9%8A%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%B1%D9%89%20-%20%D8%A7%D9%84%D8%AF%D9%88%D8%B1%202%20%D8%B4%D9%82%D8%A9%209%2C%20%D9%85%D9%86%D8%B4%D9%8A%D8%A9%20%D8%A7%D9%84%D8%A8%D9%83%D8%B1%D9%89%2C%20%D9%85%D8%B5%D8%B1%20%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.%20%D9%85%D8%B5%D8%B1%20%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
+      },
+      {
+        "name": "مكتب المأذون الشرعى",
+        "area": "",
+        "phone": "01203491935",
+        "maps": "https://www.google.com/maps/search/?api=1&query=%D9%85%D9%83%D8%AA%D8%A8%20%D8%A7%D9%84%D9%85%D8%A3%D8%B0%D9%88%D9%86%20%D8%A7%D9%84%D8%B4%D8%B1%D8%B9%D9%89"
+      },
+      {
+        "name": "معرض الفتيحى للاثاث",
+        "area": "إمبابة",
+        "phone": "01223687564",
+        "maps": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B9%D8%B1%D8%B6%20%D8%A7%D9%84%D9%81%D8%AA%D9%8A%D8%AD%D9%89%20%D9%84%D9%84%D8%A7%D8%AB%D8%A7%D8%AB%201%20%D8%B4%20%D8%A7%D8%A8%D9%88%20%D8%A7%D9%84%D9%88%D9%81%D8%A7%20%D9%85%D8%AA%D9%81%D8%B1%D8%B9%20%D9%85%D9%86%20%D8%B4%20%D8%A7%D9%84%D8%A7%D9%82%D8%B5%D8%B1%20-%20%D8%A7%D9%84%D9%85%D9%86%D9%8A%D8%B1%D8%A9%20%D8%A7%D9%84%D8%BA%D8%B1%D8%A8%D9%8A%D8%A9%2C%20%D8%A7%D9%85%D8%A8%D8%A7%D8%A8%D8%A9%2C%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9.%20%D8%A7%D9%85%D8%A8%D8%A7%D8%A8%D8%A9%2C%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9"
+      },
+      {
+        "name": "معرض ابو شهبة",
+        "area": "الجيزة",
+        "phone": "01003872721",
+        "maps": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B9%D8%B1%D8%B6%20%D8%A7%D8%A8%D9%88%20%D8%B4%D9%87%D8%A8%D8%A9%20100%20%D8%B4%20%D9%86%D8%A7%D9%87%D9%8A%D8%A9%2C%20%D8%A8%D9%88%D9%84%D8%A7%D9%82%20%D8%A7%D9%84%D8%AF%D9%83%D8%B1%D9%88%D8%B1%2C%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9.%20%D8%A8%D9%88%D9%84%D8%A7%D9%82%20%D8%A7%D9%84%D8%AF%D9%83%D8%B1%D9%88%D8%B1%2C%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9"
+      },
+      {
+        "name": "معرض المهندسين",
+        "area": "",
+        "phone": "01225008344",
+        "maps": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B9%D8%B1%D8%B6%20%D8%A7%D9%84%D9%85%D9%87%D9%86%D8%AF%D8%B3%D9%8A%D9%86"
+      },
+      {
+        "name": "عيوشه للدعاية والاعلان",
+        "area": "الجيزة",
+        "phone": "01020220004",
+        "maps": "https://www.google.com/maps/search/?api=1&query=%D8%B9%D9%8A%D9%88%D8%B4%D9%87%20%D9%84%D9%84%D8%AF%D8%B9%D8%A7%D9%8A%D8%A9%20%D9%88%D8%A7%D9%84%D8%A7%D8%B9%D9%84%D8%A7%D9%86%207%20%D8%B4%20%D8%A7%D8%B4%D8%B1%D9%81%20%D8%A7%D9%84%D8%B3%D8%A8%D8%A7%D8%B9%D9%89%2C%20%D8%A7%D8%B1%D8%B6%20%D8%A7%D9%84%D9%84%D9%88%D8%A7%D8%A1%2C%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9.%20%D8%A7%D8%B1%D8%B6%20%D8%A7%D9%84%D9%84%D9%88%D8%A7%D8%A1%2C%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9"
+      },
+      {
+        "name": "دليل للعقارات",
+        "area": "عين شمس",
+        "phone": "01147668137",
+        "maps": "https://www.google.com/maps/search/?api=1&query=%D8%AF%D9%84%D9%8A%D9%84%20%D9%84%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D8%A7%D8%AA%204%20%D8%B4%2018%2C%20%D8%B9%D9%8A%D9%86%20%D8%B4%D9%85%D8%B3%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.%20%D8%B9%D9%8A%D9%86%20%D8%B4%D9%85%D8%B3%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
+      },
+      {
+        "name": "المكتب المصرى للعقارات",
+        "area": "شبرا",
+        "phone": "01225935290",
+        "maps": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D9%85%D9%83%D8%AA%D8%A8%20%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%89%20%D9%84%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D8%A7%D8%AA%2022%20%D8%B4%20%D8%B4%D8%A8%D8%B1%D8%A7%2C%20%D8%B4%D8%A8%D8%B1%D8%A7%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.%20%D8%B4%D8%A8%D8%B1%D8%A7%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
+      },
+      {
+        "name": "المكتب العربى للعقارات",
+        "area": "الجيزة",
+        "phone": "01111751011",
+        "maps": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D9%85%D9%83%D8%AA%D8%A8%20%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%89%20%D9%84%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D8%A7%D8%AA%202%20%D8%B4%20%D8%B7%D9%84%D8%B9%D8%AA%20%D8%AD%D8%B1%D8%A8%2C%20%D8%A7%D9%88%D8%B3%D9%8A%D9%85%2C%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9.%20%D8%A7%D9%88%D8%B3%D9%8A%D9%85%2C%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9"
+      },
+      {
+        "name": "المكتب العربى للتسويق العقارى",
+        "area": "",
+        "phone": "01000008981",
+        "maps": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D9%85%D9%83%D8%AA%D8%A8%20%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%89%20%D9%84%D9%84%D8%AA%D8%B3%D9%88%D9%8A%D9%82%20%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%B1%D9%89"
+      }
+    ]
+  }
 }
