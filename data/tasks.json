@@ -1,0 +1,141 @@
+{
+  "updated": "2026-12-20T03:40:00+02:00",
+  "note": "التاسكات دي متجمعة من شغل هاني الحقيقي. عدّل الملف ده وأي تغيير يظهر في التطبيق أول ما تفتحه.",
+  "tasks": [
+    {
+      "id": "cafes-20",
+      "title": "قايمة ٢٠ كافيه + رسالة المنيو الرقمي جاهزة لكل واحد",
+      "category": "شغل",
+      "priority": "high",
+      "due": "2026-12-20",
+      "source": "تاسك مفتوح — ٢٠ ديسمبر"
+    },
+    {
+      "id": "post-daily",
+      "title": "بوست ByteTech اليومي (تصميم + كابشن)",
+      "category": "شغل",
+      "priority": "high",
+      "due": "2026-12-20",
+      "source": "روتين يومي — بينزل الصبح"
+    },
+    {
+      "id": "menu-reel",
+      "title": "ريل المنيو الإلكتروني — ينشر على صفحة ByteTech",
+      "category": "شغل",
+      "due": "2026-12-20",
+      "source": "الريل جاهز ومستني النشر",
+      "link": "https://menu-ochre-phi.vercel.app/"
+    },
+    {
+      "id": "ispace-follow",
+      "title": "متابعة iSpace Technology بعد ميل التقديم",
+      "category": "تقديمات",
+      "due": "2026-12-23",
+      "source": "الميل اتبعت ١٦ ديسمبر — متابعة بعد ٥–٧ أيام"
+    },
+    {
+      "id": "softtrend",
+      "title": "Soft Trend — إرسال السيرة المحدثة (المسودة جاهزة)",
+      "category": "تقديمات",
+      "priority": "high",
+      "source": "مستني موافقته على المسودة"
+    },
+    {
+      "id": "nair",
+      "title": "Nair Systems — متابعة بعد ٣ أيام + نسخة Word",
+      "category": "تقديمات",
+      "source": "الإعلان بيطلب Word على nishanthini.suda@nairsystems.com"
+    },
+    {
+      "id": "natlov",
+      "title": "Natlov Technologies — إيميل techhr@natlov.com",
+      "category": "تقديمات",
+      "source": "إعلان .NET عن بُعد مع Blazor WebAssembly"
+    },
+    {
+      "id": "partovio",
+      "title": "Partovio — محتاج إجاباتك قبل التقديم",
+      "category": "تقديمات",
+      "priority": "high",
+      "source": "شغل من المعادي ٦ أيام + قصة حادثة السيرفر"
+    },
+    {
+      "id": "glassdoor",
+      "title": "Glassdoor — تسجيل دخول وضبط البروفايل وتنبيهات .NET",
+      "category": "تقديمات",
+      "source": "واقف على تسجيل الدخول"
+    },
+    {
+      "id": "mckinsey",
+      "title": "McKinsey Forward — تجهيز الطلب",
+      "category": "تقديمات",
+      "source": "١٠ أسابيع، أقل من ٥ سنين خبرة"
+    },
+    {
+      "id": "linkedin",
+      "title": "LinkedIn — تغيير العنوان الوظيفي ونشر بوست Open to Work",
+      "category": "تقديمات",
+      "source": "العنوان لسه Junior Back End Developer"
+    },
+    {
+      "id": "cv-2y",
+      "title": "نسخة CV خبرة سنتين (طلبها إعلان مجهول)",
+      "category": "تقديمات",
+      "source": "الإيميل قال سنتين والسيرة ٣+"
+    },
+    {
+      "id": "srf-follow",
+      "title": "Saudi Recruitment Firm — متابعة بعد التقديم",
+      "category": "تقديمات",
+      "source": "اتقدم ١٢ ديسمبر على Junior Software Engineer الرياض"
+    },
+    {
+      "id": "velvet",
+      "title": "فيلفيت كافيه — متابعة عرض CafeFlow",
+      "category": "شغل",
+      "source": "بيتش CafeFlow ضد Odoo"
+    },
+    {
+      "id": "factory",
+      "title": "معرض المصنع — إرسال عرض نظام المعرض",
+      "category": "شغل",
+      "source": "المواصفات جاهزة من ٥ ديسمبر"
+    },
+    {
+      "id": "suits",
+      "title": "محلات البدل — رسايل العرض",
+      "category": "شغل",
+      "source": "بيتش محلات البدل"
+    },
+    {
+      "id": "sagda",
+      "title": "ساجدة — بيتش الموقع",
+      "category": "شغل",
+      "source": "بيتش موقع الشركة"
+    },
+    {
+      "id": "momen",
+      "title": "ميتنج Byte POS مع م. أشرف",
+      "category": "شغل",
+      "source": "الميتنج لسه بيتظبط"
+    },
+    {
+      "id": "orders-repo",
+      "title": "أول commit في ريبو Orders (خطة الـ ١٣ أسبوع)",
+      "category": "تعلّم",
+      "source": "خطة Nov 30 – Feb 27"
+    },
+    {
+      "id": "azure-deploy",
+      "title": "نشر Orders على Azure",
+      "category": "تعلّم",
+      "source": "آخر خطوة في خطة المهارات"
+    },
+    {
+      "id": "baby-name",
+      "title": "اختيار اسم البيبي",
+      "category": "شخصي",
+      "source": "سأل ١١ ديسمبر — لسه محتاج قرار"
+    }
+  ]
+}
