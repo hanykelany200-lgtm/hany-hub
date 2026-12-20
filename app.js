@@ -1115,6 +1115,8 @@
   let filter = 'الكل';
   let frFilter = 'all';
   let frShops = hashTab === 'freelance' && hashParts[1] === 'shops';
+  let sysDetail = hashTab === 'company' ? (hashParts[1] || null) : null;
+  let LEADS = { updated: null, systems: {} };
 
   const iconCheck = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>';
 
@@ -1369,27 +1371,63 @@
       <a class="site-link" href="${m.page}" target="_blank" rel="noopener">افتح صفحة النظام على الموقع ↗</a>`;
   }
 
-  /* ---------- company view ---------- */
+  /* ---------- company + leads ---------- */
+  const SYSTEMS = [
+    { id: 'pos', name: 'Byte POS', tag: 'نقاط بيع ومخزون', icon: 'B', page: 'https://bytetechsuite.com/cashier-system.html' },
+    { id: 'cafeflow', name: 'CafeFlow', tag: 'كافيهات ومطاعم', icon: 'C', page: 'https://bytetechsuite.com/cafe-system.html' },
+    { id: 'menu', name: 'المنيو الرقمي', tag: 'منيو QR وطلب', icon: 'M', page: 'https://bytetechsuite.com/digital-menu.html' },
+    { id: 'clinics', name: 'نظام العيادات', tag: 'إدارة عيادات', icon: 'K', page: 'https://bytetechsuite.com/clinic-system.html' },
+    { id: 'store', name: 'المتاجر الإلكترونية', tag: 'متجر أونلاين', icon: 'S', page: 'https://bytetechsuite.com/ecommerce-store.html' },
+    { id: 'web', name: 'مواقع الشركات', tag: 'موقع تعريفي', icon: 'W', page: 'https://bytetechsuite.com/website-development.html' }
+  ];
+
+  function leadMsgOf(id) {
+    const m = MARKETING.find(x => x.id === id);
+    if (!m) return '';
+    return m.msg.indexOf('01221578045') > -1 ? m.msg : m.msg + '\nهاني — 01221578045';
+  }
+
+  function waLink(phone, msg) {
+    return 'https://wa.me/2' + String(phone || '').replace(/\D/g, '') + '?text=' + encodeURIComponent(msg);
+  }
+
+  function sysLeads(id) {
+    const s = (LEADS && LEADS.systems) || {};
+    return Array.isArray(s[id]) ? s[id] : [];
+  }
+
   function companyView() {
+    const total = SYSTEMS.reduce((n, s) => n + sysLeads(s.id).length, 0);
     return `
       <section class="hero">
         <div class="hero-top">
           <div>
             <h1>ByteTech Solutions</h1>
-            <p>٦ أنظمة شغالة، ٤ قطاعات، مواقع ومتاجر</p>
+            <p>٦ أنظمة — لكل واحد عملاؤه المحتملون ورسالته الجاهزة</p>
           </div>
-          <span class="hero-date">bytetechsuite.com</span>
+          <span class="hero-date">${fmtNum(total)} عميل</span>
         </div>
         <div class="hero-stats">
-          <div class="stat accent"><b>٦</b><span>أنظمة شغالة</span></div>
-          <div class="stat"><b>٤</b><span>قطاعات</span></div>
+          <div class="stat accent"><b>${fmtNum(SYSTEMS.length)}</b><span>أنظمة</span></div>
+          <div class="stat"><b>${fmtNum(total)}</b><span>عميل محتمل</span></div>
           <div class="stat"><b>+٣٠ ألف</b><span>صنف في Byte POS</span></div>
         </div>
       </section>
 
-      <div class="section-title"><b>البروجكتس</b><span>كل واحد ليه صفحة</span></div>
+      <div class="section-title"><b>الأنظمة</b><span>دوس على أي نظام تفتح عملاءه</span></div>
+      <div class="mk-list">
+        ${SYSTEMS.map(s => `
+          <button class="mcard" type="button" data-sys="${s.id}">
+            <span class="mcard-ico">${s.icon}</span>
+            <span class="mcard-txt"><b>${esc(s.name)}</b><span>${esc(s.tag)}</span></span>
+            <span class="sys-count">${fmtNum(sysLeads(s.id).length)} عميل</span>
+            <span class="mcard-arrow">‹</span>
+          </button>`).join('')}
+      </div>
+
+      <div class="section-title"><b>متاجر عملائنا</b><span>أمثلة في العرض</span></div>
       <div class="proj-grid">
-        ${PROJECTS.map(p => `
+        ${PROJECTS.filter(p => p.name === 'City Home' || p.name === 'Aqua Bravo').map(p => `
           <a class="proj" href="${p.link}" target="_blank" rel="noopener">
             <span class="proj-ico">${p.icon}</span>
             <span class="proj-txt"><b>${esc(p.name)}</b><span>${esc(p.desc)}</span></span>
@@ -1400,134 +1438,51 @@
       <a class="site-link" href="https://bytetechsuite.com/" target="_blank" rel="noopener">افتح موقع ByteTech ↗</a>`;
   }
 
-
-  /* ---------- freelance ---------- */
-  const FR_GROUPS = [
-    'طلبات من السوشيال ميديا — ناس طلبت بنفسها',
-    'جاهز للإرسال',
-    'متابعة ومكالمات',
-    'محتاج ديمو أو شغل أكبر'
-  ];
-  const FR_FILTERS = [['all', 'الكل'], ['social', 'سوشيال ميديا'], ['ready', 'جاهز للإرسال'], ['follow', 'متابعة'], ['build', 'شغل أكبر']];
-  const FR_STATUS = { social: 'طلب من السوشيال', ready: 'جاهز للإرسال', follow: 'محتاج متابعة', build: 'محتاج ديمو' };
-
-  function frOrdered() {
-    return FREELANCE.slice().sort((a, b) => (a.group - b.group) || ((a.rank || 0) - (b.rank || 0)));
-  }
-
-  function frCard(f, num, start) {
-    const st = f.status || 'ready';
+  function companyDetail(id) {
+    const s = SYSTEMS.find(x => x.id === id);
+    if (!s) return companyView();
+    const list = sysLeads(id);
+    const msg = leadMsgOf(id);
+    const upd = LEADS && LEADS.updated ? shortDate(LEADS.updated) : '—';
     return `
-      <article class="fr">
-        <div class="fr-head">
-          <div class="fr-title">
-            <span class="fr-num">${fmtNum(num)}</span>
-            <b>${esc(f.client)}</b>
-          </div>
-          <span class="pill st-${esc(st)}">${esc(f.statusLabel || FR_STATUS[st] || '')}</span>
-        </div>
-        ${start ? '<div class="fr-start">ابدأ من هنا</div>' : ''}
-        <div class="fr-meta">
-          ${f.area ? `<span>${esc(f.area)}</span>` : ''}
-          ${f.src ? `<span class="fr-src">${esc(f.src)}</span>` : ''}
-        </div>
-        <div class="kv"><span>المطلوب</span><b>${esc(f.need)}</b></div>
-        ${f.price ? `<div class="kv"><span>السعر</span><b>${esc(f.price)}</b></div>` : ''}
-        ${f.note ? `<p class="hintline">${esc(f.note)}</p>` : ''}
-        ${(f.msgs || []).map((m, i) => `
-          <div class="fr-msghead">${esc(m.label || 'الرسالة')}</div>
-          <pre class="msg" id="fr-${esc(f.id)}-${i}">${esc(m.text)}</pre>
-          <div class="row-btns">
-            <button class="btn btn-ghost btn-sm" type="button" data-copy="fr-${esc(f.id)}-${i}">انسخ الرسالة</button>
-            ${f.demo ? `<a class="btn btn-ghost btn-sm" href="${esc(f.demo.url)}" target="_blank" rel="noopener">${esc(f.demo.label)} ↗</a>` : ''}
-          </div>`).join('')}
-        ${f.mkJump ? `<button class="lead-btn" type="button" data-mk-jump="${esc(f.mkJump)}">الرسايل المخصصة في تاب التسويق ›</button>` : ''}
-        ${f.shops ? `<button class="btn btn-ghost btn-sm btn-wide" type="button" data-fr-shops="1">افتح قايمة المحلات (${fmtNum(SHOPS.shops.length)} محل)</button>` : ''}
-        ${f.leads ? `
-          <details class="fr-leads">
-            <summary>${fmtNum(f.leads.length)} رسالة مخصصة — باسم كل واحد</summary>
-            ${f.leads.map((l, i) => `
-              <div class="lead">
-                <div class="lead-top"><b>${esc(l.name)}</b><span class="lead-n">${fmtNum(i + 1)}</span></div>
-                ${l.meta ? `<div class="lead-area">${esc(l.meta)}</div>` : ''}
-                ${l.contact ? `<div class="lead-note">${esc(l.contact)}</div>` : ''}
-                <div class="lead-actions"><button class="lead-btn copy" type="button" data-fr-lead="${esc(f.id)}:${i}">انسخ الرسالة</button></div>
-              </div>`).join('')}
-          </details>` : ''}
-      </article>`;
-  }
+      <button class="back" type="button" data-sys-back>‹ رجوع للشركة</button>
 
-  function shopsView() {
-    const S = SHOPS;
-    const list = S.shops || [];
-    return `
-      <button class="back" type="button" data-fr-shops="0">‹ رجوع لفريلانس</button>
       <section class="hero">
         <div class="hero-top">
           <div>
-            <h1>محلات الأجهزة والمنزلية</h1>
-            <p>عرض النظام والموقع — كل محل برقمه ورسالته</p>
+            <h1>${esc(s.name)}</h1>
+            <p>${esc(s.tag)} — رسالة واحدة لكل عميل، وزرار يفتح واتسابه</p>
           </div>
-          <span class="hero-date">${fmtNum(list.length)} محل</span>
-        </div>
-      </section>
-      ${S.note ? `<p class="hintline">${esc(S.note)}</p>` : ''}
-      <div class="fr-msghead">الرسالة اللي تبعتها</div>
-      <pre class="msg" id="shops-msg">${esc(S.msg || '')}</pre>
-      <div class="row-btns"><button class="btn btn-ghost btn-sm btn-wide" type="button" data-copy="shops-msg">انسخ الرسالة</button></div>
-      ${list.map((s, i) => `
-        <div class="lead">
-          <div class="lead-top">
-            <b>${esc(s.name)}</b>
-            <span class="lead-n">${fmtNum(i + 1)}</span>
-          </div>
-          <div class="lead-area">${esc(s.area)}</div>
-          <div class="lead-actions">
-            ${s.phone ? (s.mobile
-              ? `<a class="lead-btn" href="https://wa.me/2${esc(s.phone)}" target="_blank" rel="noopener">واتساب ${esc(s.phone)}</a>`
-              : `<a class="lead-btn" href="tel:${esc(s.phone)}">اتصل ${esc(s.phone)}</a>`) : ''}
-            ${s.maps ? `<a class="lead-btn" href="${esc(s.maps)}" target="_blank" rel="noopener">الماب</a>` : ''}
-            <button class="lead-btn copy" type="button" data-shop-msg="${i}">انسخ الرسالة</button>
-          </div>
-        </div>`).join('')}`;
-  }
-
-  function freelanceView() {
-    if (frShops) return shopsView();
-    const all = frOrdered();
-    const count = st => all.filter(f => f.status === st).length;
-    const list = frFilter === 'all' ? all : all.filter(f => f.status === frFilter);
-    const numOf = f => all.indexOf(f) + 1;
-    return `
-      <section class="hero">
-        <div class="hero-top">
-          <div>
-            <h1>فريلانس</h1>
-            <p>مرتب بالأولوية — أول واحد فوق هو اللي تبدأ بيه</p>
-          </div>
-          <span class="hero-date">${fmtNum(all.length)} تاسك</span>
-        </div>
-        <div class="hero-stats">
-          <div class="stat accent"><b>${fmtNum(count('social'))}</b><span>طلب من السوشيال</span></div>
-          <div class="stat"><b>${fmtNum(count('ready'))}</b><span>جاهز للإرسال</span></div>
-          <div class="stat"><b>${fmtNum(count('follow'))}</b><span>متابعة</span></div>
+          <span class="hero-date">${fmtNum(list.length)} عميل</span>
         </div>
       </section>
 
-      <div class="chips">
-        ${FR_FILTERS.map(([k, t]) => `<button class="chip ${frFilter === k ? 'on' : ''}" data-fr-filter="${k}">${t}</button>`).join('')}
+      <div class="leadbar">
+        <span>${fmtNum(list.length)} عميل النهاردة</span>
+        <span>تحديث آخر: ${esc(upd)}</span>
       </div>
 
-      <div class="fr-list">
-        ${list.length ? list.map((f, i) => {
-          const g = f.group - 1;
-          const prev = i ? list[i - 1].group : null;
-          const head = (frFilter === 'all' && f.group !== prev)
-            ? `<div class="fr-group"><span>${esc(FR_GROUPS[g] || '')}</span><i>${fmtNum(list.filter(x => x.group === f.group).length)}</i></div>`
-            : '';
-          return head + frCard(f, numOf(f), numOf(f) === 1);
-        }).join('') : `<div class="empty"><b>مفيش حاجة هنا</b>غيّر الفلتر وشوف الباقي.</div>`}
-      </div>`;
+      <div class="fr-msghead">الرسالة اللي بتبعت</div>
+      <pre class="msg" id="sys-msg">${esc(msg)}</pre>
+      <div class="row-btns">
+        <button class="btn btn-ghost btn-sm" type="button" data-copy="sys-msg">انسخ الرسالة</button>
+        <a class="btn btn-ghost btn-sm" href="${esc(s.page)}" target="_blank" rel="noopener">صفحة النظام ↗</a>
+      </div>
+
+      <div class="section-title"><b>العملاء</b><span>زرار «ابعت» بيفتح واتساب برسالة جاهزة</span></div>
+      ${list.length ? list.map((l, i) => `
+        <div class="lead">
+          <div class="lead-top">
+            <b>${esc(l.name)}</b>
+            <span class="lead-n">${fmtNum(i + 1)}</span>
+          </div>
+          ${l.area ? `<div class="lead-area">${esc(l.area)}</div>` : ''}
+          <div class="lead-actions">
+            <a class="lead-btn send" href="${esc(waLink(l.phone, msg))}" target="_blank" rel="noopener">ابعت · ${esc(l.phone)}</a>
+            <a class="lead-btn" href="tel:${esc(l.phone)}">اتصل</a>
+            ${l.maps ? `<a class="lead-btn" href="${esc(l.maps)}" target="_blank" rel="noopener">الماب</a>` : ''}
+          </div>
+        </div>`).join('') : `<div class="empty"><b>مفيش عملاء لسه</b>ملف leads.json لسه ما اتحمّلش.</div>`}`;
   }
 
 
@@ -1542,7 +1497,7 @@
     if (tab === 'tasks') view.innerHTML = tasksView();
     else if (tab === 'skills') view.innerHTML = skillsView();
     else if (tab === 'freelance') view.innerHTML = freelanceView();
-    else if (tab === 'company') view.innerHTML = companyView();
+    else if (tab === 'company') view.innerHTML = sysDetail ? companyDetail(sysDetail) : companyView();
     else view.innerHTML = mkDetail ? marketingDetail(mkDetail) : marketingView();
     window.scrollTo({ top: 0, behavior: 'instant' in window ? 'instant' : 'auto' });
   }
@@ -1619,6 +1574,19 @@
       render(); window.scrollTo(0, 0); return;
     }
 
+    const sy = e.target.closest('[data-sys]');
+    if (sy) {
+      sysDetail = sy.dataset.sys; tab = 'company';
+      try { history.replaceState(null, '', '#company/' + sysDetail); } catch {}
+      render(); window.scrollTo(0, 0); return;
+    }
+
+    if (e.target.closest('[data-sys-back]')) {
+      sysDetail = null;
+      try { history.replaceState(null, '', '#company'); } catch {}
+      render(); window.scrollTo(0, 0); return;
+    }
+
     const mk = e.target.closest('[data-mk]');
     if (mk) { mkDetail = mk.dataset.mk; render(); window.scrollTo(0, 0); return; }
 
@@ -1660,10 +1628,19 @@
     }
   }
 
+  async function loadLeads(bust) {
+    try {
+      const res = await fetch('leads.json' + (bust ? `?t=${Date.now()}` : ''), { cache: bust ? 'reload' : 'default' });
+      if (!res.ok) throw new Error(res.status);
+      const json = await res.json();
+      if (json && json.systems) LEADS = json;
+    } catch {}
+  }
+
   const refreshBtn = $('#refreshBtn');
   refreshBtn.addEventListener('click', async () => {
     refreshBtn.classList.add('spin');
-    await loadTasks(true);
+    await Promise.all([loadTasks(true), loadLeads(true)]);
     refreshBtn.classList.remove('spin');
     render();
     toast('اتحدثت ✓');
@@ -1710,7 +1687,7 @@
   });
 
   /* ---------- init ---------- */
-  loadTasks(false).then(() => {
+  Promise.all([loadTasks(false), loadLeads(false)]).then(() => {
     if (!data.updated) data = { ...data, updated: new Date().toISOString() };
     render();
   });
