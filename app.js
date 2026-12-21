@@ -112,8 +112,17 @@
     { name: 'CafeFlow', desc: 'كافيهات ومطاعم، تطبيق عميل وولاء', link: 'https://bytetechsuite.com/projects/cafeflow.html', icon: 'C' },
     { name: 'Capital Clinics', desc: 'إدارة عيادات متعددة وأطباء وتقارير', link: 'https://bytetechsuite.com/projects/capital-clinics.html', icon: 'K' },
     { name: 'المنيو الرقمي', desc: 'منيو QR وطلب مباشر', link: 'https://bytetechsuite.com/digital-menu.html', icon: 'M' },
-    { name: 'City Home', desc: 'متجر أجهزة كهربائية ومنزلية', link: 'https://bytetechsuite.com/projects/ecommerce-app.html', icon: 'H' },
-    { name: 'Aqua Bravo', desc: 'متجر فلاتر مياه', link: 'https://bytetechsuite.com/projects/ecommerce-platform.html', icon: 'A' },
+    { name: 'City Home', desc: 'متجر أجهزة كهربائية ومنزلية', link: 'https://bytetechsuite.com/projects/ecommerce-app.html', icon: 'H', social: [
+      { id: 'fb', label: 'فيسبوك', url: 'https://www.facebook.com/61593183612784' },
+      { id: 'ig', label: 'إنستجرام', url: 'https://www.instagram.com/cityhome470' },
+      { id: 'tt', label: 'تيك توك', url: 'https://www.tiktok.com/@city.home47' }
+    ] },
+    { name: 'Aqua Bravo', desc: 'متجر فلاتر مياه', link: 'https://bytetechsuite.com/projects/ecommerce-platform.html', icon: 'A', social: [
+      { id: 'fb', label: 'فيسبوك', url: 'https://www.facebook.com/akwabravw.sna.als.adt' },
+      { id: 'ig', label: 'إنستجرام', url: 'https://www.instagram.com/aqua_bravoo' },
+      { id: 'yt', label: 'يوتيوب', url: 'https://www.youtube.com/@aqua-bravoo' },
+      { id: 'in', label: 'لينكد إن', url: 'https://www.linkedin.com/in/%D8%A3%D9%83%D9%88%D8%A7%D8%A8%D8%B1%D8%A7%DA%A4%D9%88-%D8%B5%D9%86%D8%A7%D8%B9-%D8%A7%D9%84%D8%B3%D8%B9%D8%A7%D8%AF%D8%A9-bab708274' }
+    ] },
     { name: 'مواقع الشركات', desc: 'مواقع تعريفية مهيأة للبحث', link: 'https://bytetechsuite.com/website-development.html', icon: 'W' }
   ];
 
@@ -1428,11 +1437,14 @@
       <div class="section-title"><b>متاجر عملائنا</b><span>أمثلة في العرض</span></div>
       <div class="proj-grid">
         ${PROJECTS.filter(p => p.name === 'City Home' || p.name === 'Aqua Bravo').map(p => `
-          <a class="proj" href="${p.link}" target="_blank" rel="noopener">
-            <span class="proj-ico">${p.icon}</span>
-            <span class="proj-txt"><b>${esc(p.name)}</b><span>${esc(p.desc)}</span></span>
-            <span class="proj-arrow">↗</span>
-          </a>`).join('')}
+          <div class="proj">
+            <a class="proj-main" href="${p.link}" target="_blank" rel="noopener">
+              <span class="proj-ico">${p.icon}</span>
+              <span class="proj-txt"><b>${esc(p.name)}</b><span>${esc(p.desc)}</span></span>
+              <span class="proj-arrow">↗</span>
+            </a>
+            ${p.social && p.social.length ? `<div class="proj-social">${p.social.map(s => `<a class="soc" href="${esc(s.url)}" target="_blank" rel="noopener" aria-label="${esc(s.label)}" title="${esc(s.label)}">${esc(s.label)}</a>`).join('')}</div>` : ''}
+          </div>`).join('')}
       </div>
 
       <a class="site-link" href="https://bytetechsuite.com/" target="_blank" rel="noopener">افتح موقع ByteTech ↗</a>`;

@@ -208,10 +208,19 @@ button{font:inherit;color:inherit}
 /* company */
 .proj-grid{display:grid;grid-template-columns:1fr;gap:8px}
 .proj{
-  display:flex;gap:10px;align-items:center;text-decoration:none;color:inherit;
+  display:block;
   background:var(--surface);border:1px solid var(--line);border-radius:14px;
   padding:clamp(11px,3vw,14px);min-width:0;
 }
+.proj-main{display:flex;gap:10px;align-items:center;text-decoration:none;color:inherit;min-width:0}
+.proj-social{display:flex;flex-wrap:wrap;gap:6px;margin-top:9px;padding-inline-start:48px}
+.soc{
+  display:inline-flex;align-items:center;justify-content:center;
+  font-size:clamp(9px,2.6vw,10.5px);line-height:1;font-weight:500;
+  padding:5px 9px;border-radius:999px;text-decoration:none;white-space:nowrap;
+  background:rgba(111,159,196,.08);border:1px solid rgba(111,159,196,.2);color:#9dbcd6;
+}
+.soc:active{background:var(--accent-soft);border-color:var(--accent-line);color:var(--accent)}
 .proj-ico{
   width:38px;height:38px;flex:0 0 auto;border-radius:11px;display:grid;place-items:center;
   background:rgba(111,159,196,.1);border:1px solid rgba(111,159,196,.22);
