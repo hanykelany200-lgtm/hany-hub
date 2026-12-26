@@ -1,6 +1,6 @@
 {
   "updated": "2026-12-20",
-  "note": "أرقام من دليل أعمال عام (دليل شوية)، اتأكدت منها محل محل. كلها موبايل عشان زرار الإرسال يفتح واتساب على الرقم. لينك الصفحة أو الموقع (link) متأكد منه برقم التليفون على صفحة المحل — اللي ملهوش لينك متأكد منه سايب فاضي.",
+  "note": "أرقام من دليل أعمال عام (دليل شوية)، اتأكدت منها محل محل. كلها موبايل عشان زرار الإرسال يفتح واتساب على الرقم. fb = صفحة فيسبوك متأكد منها (اسم النشاط + المنطقة، ورقم التليفون لو ظاهر)، link = موقع رسمي. اللي ملهوش صفحة متأكد منها سايب فاضي.",
   "systems": {
     "pos": [
       {
@@ -153,7 +153,8 @@
         "name": "مطعم كبسة",
         "area": "حلوان",
         "phone": "01145702430",
-        "maps": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D9%83%D8%A8%D8%B3%D8%A9%2019%20%D8%B4%20%D8%B9%D8%A8%D8%AF%20%D8%A7%D9%84%D8%B1%D8%AD%D9%85%D9%86%2C%20%D8%AA%D9%82%D8%A7%D8%B7%D8%B9%20%D8%B4%20%D8%AE%D8%B3%D8%B1%D9%88%2C%20%D8%AD%D9%84%D9%88%D8%A7%D9%86%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.%20%D8%AD%D9%84%D9%88%D8%A7%D9%86%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
+        "maps": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D9%83%D8%A8%D8%B3%D8%A9%2019%20%D8%B4%20%D8%B9%D8%A8%D8%AF%20%D8%A7%D9%84%D8%B1%D8%AD%D9%85%D9%86%2C%20%D8%AA%D9%82%D8%A7%D8%B7%D8%B9%20%D8%B4%20%D8%AE%D8%B3%D8%B1%D9%88%2C%20%D8%AD%D9%84%D9%88%D8%A7%D9%86%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.%20%D8%AD%D9%84%D9%88%D8%A7%D9%86%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9",
+        "fb": "https://www.facebook.com/111944097992889"
       },
       {
         "name": "مطعم ماى القليوبى",
@@ -232,7 +233,7 @@
         "area": "المعادي",
         "phone": "01224783155",
         "maps": "https://www.google.com/maps/search/?api=1&query=%D9%85%D9%82%D9%87%D9%89%20%D9%87%D9%84%D8%AA%D9%88%D9%86%20%D8%A8%D9%87%D9%88%D8%A7%D8%AA%209%20%D8%B4%20151%2C%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%89%20%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9%2C%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%89%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%89%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9",
-        "link": "https://www.facebook.com/374320752682305"
+        "fb": "https://www.facebook.com/374320752682305"
       },
       {
         "name": "مقهى العروبة",
@@ -277,7 +278,7 @@
         "area": "المعادي",
         "phone": "01202512482",
         "maps": "https://www.google.com/maps/search/?api=1&query=El%20Qahwa%20Khan%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%8A%D8%8C%20%D9%A2%D9%A5%20%D8%B4%D8%A7%D8%B1%D8%B9%20%D8%B9%D8%B1%D8%A7%D8%A8%D9%8A",
-        "link": "https://www.facebook.com/536296686517518"
+        "fb": "https://www.facebook.com/536296686517518"
       },
       {
         "name": "Café Greco",
@@ -296,7 +297,7 @@
         "area": "المعادي",
         "phone": "01029107026",
         "maps": "https://www.google.com/maps/search/?api=1&query=Calisto%20Restaurant%20%26%20Cafe%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%8A%D8%8C%20%D9%81%D8%A7%D9%85%D9%8A%D9%84%D9%8A%20%D9%84%D8%A7%D9%86%D8%AF%D8%8C%20%D8%A3%D8%AD%D9%85%D8%AF%20%D8%A8%D9%87%D8%AC%D8%AA",
-        "link": "https://www.facebook.com/107410881860382"
+        "fb": "https://www.facebook.com/107410881860382"
       },
       {
         "name": "Kafo Speciality Coffee",
@@ -333,7 +334,7 @@
         "area": "الدقي",
         "phone": "01062289492",
         "maps": "https://www.google.com/maps/search/?api=1&query=PAVONE%20Restaurant%20%26%20Cafe%20%D8%A7%D9%84%D8%AF%D9%82%D9%8A%D8%8C%20%D9%A3%D9%A5%20%D8%B4%D8%A7%D8%B1%D8%B9%20%D8%A8%D8%A7%D8%A8%D9%84",
-        "link": "https://www.facebook.com/109759288485465"
+        "fb": "https://www.facebook.com/109759288485465"
       },
       {
         "name": "More Coffee Shop",
@@ -351,14 +352,15 @@
         "name": "Carlo's Heliopolis",
         "area": "مصر الجديدة",
         "phone": "01207198887",
-        "maps": "https://www.google.com/maps/search/?api=1&query=Carlo%27s%20Heliopolis%20%D9%85%D8%B5%D8%B1%20%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9%D8%8C%20%D9%A5%D9%A8%20%D8%B4%D8%A7%D8%B1%D8%B9%20%D8%A8%D9%8A%D8%B1%D9%88%D8%AA"
+        "maps": "https://www.google.com/maps/search/?api=1&query=Carlo%27s%20Heliopolis%20%D9%85%D8%B5%D8%B1%20%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9%D8%8C%20%D9%A5%D9%A8%20%D8%B4%D8%A7%D8%B1%D8%B9%20%D8%A8%D9%8A%D8%B1%D9%88%D8%AA",
+        "fb": "https://www.facebook.com/carlos.heliopolis.1920"
       },
       {
         "name": "Tree Trunk",
         "area": "مصر الجديدة",
         "phone": "01153466893",
         "maps": "https://www.google.com/maps/search/?api=1&query=Tree%20Trunk%20%D9%85%D8%B5%D8%B1%20%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9%D8%8C%20%D9%A9%20%D8%B4%D8%A7%D8%B1%D8%B9%20%D8%A7%D9%84%D8%AB%D9%88%D8%B1%D8%A9%D8%8C%20%D8%A7%D9%84%D9%85%D9%86%D8%AA%D8%B2%D9%87",
-        "link": "https://www.facebook.com/treetrunkbistro"
+        "fb": "https://www.facebook.com/treetrunkbistro"
       },
       {
         "name": "Eugénie Cafe",
@@ -371,7 +373,7 @@
         "area": "القاهرة",
         "phone": "01279026948",
         "maps": "https://www.google.com/maps/search/?api=1&query=Kapri%20Caf%C3%A9%20%D9%88%D8%B3%D8%B7%20%D8%A7%D9%84%D8%A8%D9%84%D8%AF%D8%8C%20%D9%A9%20%D8%B4%D8%A7%D8%B1%D8%B9%20%D8%A7%D9%84%D8%B4%D9%88%D8%A7%D8%B1%D8%A8%D9%8A%D8%8C%20%D8%B9%D8%A7%D8%A8%D8%AF%D9%8A%D9%86",
-        "link": "https://www.facebook.com/377864123029969"
+        "fb": "https://www.facebook.com/377864123029969"
       }
     ],
     "clinics": [
@@ -380,34 +382,38 @@
         "area": "مصر الجديدة (ميدان هليوبوليس",
         "phone": "01210079996",
         "maps": "https://www.google.com/maps/search/?api=1&query=Dental%20Care%20Center%20%28DCC%20Egypt%29%20%D9%85%D8%B5%D8%B1%20%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9%20%28%D9%85%D9%8A%D8%AF%D8%A7%D9%86%20%D9%87%D9%84%D9%8A%D9%88%D8%A8%D9%88%D9%84%D9%8A%D8%B3%29%D8%8C%20%D8%A7%D9%84%D8%AF%D9%82%D9%8A%D8%8C%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%8A%20%28%2B%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9%20%D9%85%D8%B4%20%D9%85%D8%AA%D8%A3%D9%83%D8%AF%29",
-        "link": "https://dccegypt.com"
+        "link": "https://dccegypt.com",
+        "fb": "https://www.facebook.com/dccegypt"
       },
       {
         "name": "Tigan Dental Clinics",
         "area": "مصر الجديدة (أرض الجولف)",
         "phone": "01063300051",
         "maps": "https://www.google.com/maps/search/?api=1&query=Tigan%20Dental%20Clinics%20%D9%85%D8%B5%D8%B1%20%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9%20%28%D8%A3%D8%B1%D8%B6%20%D8%A7%D9%84%D8%AC%D9%88%D9%84%D9%81%29%D8%8C%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%8A%D8%8C%20%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D9%86%D8%B5%D8%B1%D8%8C%20%D8%A7%D9%84%D8%AA%D8%AC%D9%85%D8%B9%20%28%D8%B4%D9%85%D8%A7%D9%84%20%D8%A7%D9%84%D8%AA%D8%B3%D8%B9%D9%8A%D9%86%29",
-        "link": "https://www.facebook.com/1381764158750205"
+        "fb": "https://www.facebook.com/1381764158750205"
       },
       {
         "name": "Cure Dental Clinics",
         "area": "المقطم",
         "phone": "01224333565",
         "maps": "https://www.google.com/maps/search/?api=1&query=Cure%20Dental%20Clinics%20%D8%A7%D9%84%D9%85%D9%82%D8%B7%D9%85%D8%8C%20%D8%A7%D9%84%D9%85%D9%87%D9%86%D8%AF%D8%B3%D9%8A%D9%86%20%28%2B%20%D8%A7%D9%84%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1%D9%8A%D8%A9%29",
-        "link": "https://curedentalclinics.com"
+        "link": "https://curedentalclinics.com",
+        "fb": "https://www.facebook.com/331420737051691"
       },
       {
         "name": "Biel Dental Clinics",
         "area": "مصر الجديدة (كوربا)",
         "phone": "01023660050",
         "maps": "https://www.google.com/maps/search/?api=1&query=Biel%20Dental%20Clinics%20%D9%85%D8%B5%D8%B1%20%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9%20%28%D9%83%D9%88%D8%B1%D8%A8%D8%A7%29%D8%8C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9%20%28%D9%85%D9%8A%D9%81%D9%8A%D8%AF%D8%A7%29",
-        "link": "https://bielclinics.com"
+        "link": "https://bielclinics.com",
+        "fb": "https://www.facebook.com/268282869703355"
       },
       {
         "name": "عيادات المختار التخصصية",
         "area": "الهرم / العمرانية — الجيزة",
         "phone": "01044437797",
-        "maps": "https://www.google.com/maps/search/?api=1&query=%D8%B9%D9%8A%D8%A7%D8%AF%D8%A7%D8%AA%20%D8%A7%D9%84%D9%85%D8%AE%D8%AA%D8%A7%D8%B1%20%D8%A7%D9%84%D8%AA%D8%AE%D8%B5%D8%B5%D9%8A%D8%A9%20%D8%A7%D9%84%D9%87%D8%B1%D9%85%20/%20%D8%A7%D9%84%D8%B9%D9%85%D8%B1%D8%A7%D9%86%D9%8A%D8%A9%20%E2%80%94%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9"
+        "maps": "https://www.google.com/maps/search/?api=1&query=%D8%B9%D9%8A%D8%A7%D8%AF%D8%A7%D8%AA%20%D8%A7%D9%84%D9%85%D8%AE%D8%AA%D8%A7%D8%B1%20%D8%A7%D9%84%D8%AA%D8%AE%D8%B5%D8%B5%D9%8A%D8%A9%20%D8%A7%D9%84%D9%87%D8%B1%D9%85%20/%20%D8%A7%D9%84%D8%B9%D9%85%D8%B1%D8%A7%D9%86%D9%8A%D8%A9%20%E2%80%94%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9",
+        "fb": "https://www.facebook.com/104662074864110"
       },
       {
         "name": "Technoclinic",
@@ -421,13 +427,14 @@
         "area": "مصر الجديدة (مساكن شيراتون",
         "phone": "01055156546",
         "maps": "https://www.google.com/maps/search/?api=1&query=Les%20Enfants%20Pediatric%20Specialized%20Clinics%20%D9%85%D8%B5%D8%B1%20%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9%20%28%D9%85%D8%B3%D8%A7%D9%83%D9%86%20%D8%B4%D9%8A%D8%B1%D8%A7%D8%AA%D9%88%D9%86%D8%8C%2087%20%D8%B4%20%D8%A3%D8%B4%D8%A8%D9%8A%D9%84%D9%8A%D8%A7%29",
-        "link": "https://www.facebook.com/510042162191872"
+        "fb": "https://www.facebook.com/510042162191872"
       },
       {
         "name": "My Child Center",
         "area": "التجمع الخامس",
         "phone": "01008285222",
-        "maps": "https://www.google.com/maps/search/?api=1&query=My%20Child%20Center%20%28%D9%85%D8%B1%D8%A7%D9%83%D8%B2%20%D8%B7%D9%81%D9%84%D9%8A%29%20%E2%80%94%20Cardinal%20Care%20%D8%A7%D9%84%D8%AA%D8%AC%D9%85%D8%B9%20%D8%A7%D9%84%D8%AE%D8%A7%D9%85%D8%B3%D8%8C%20%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D9%86%D8%B5%D8%B1%D8%8C%20%D9%85%D8%AF%D9%8A%D9%86%D8%AA%D9%8A%D8%8C%20%D8%A7%D9%84%D8%B4%D8%B1%D9%88%D9%82%D8%8C%20%D9%85%D8%B5%D8%B1%20%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9%D8%8C%20%D8%A7%D9%84%D8%B1%D8%AD%D8%A7%D8%A8"
+        "maps": "https://www.google.com/maps/search/?api=1&query=My%20Child%20Center%20%28%D9%85%D8%B1%D8%A7%D9%83%D8%B2%20%D8%B7%D9%81%D9%84%D9%8A%29%20%E2%80%94%20Cardinal%20Care%20%D8%A7%D9%84%D8%AA%D8%AC%D9%85%D8%B9%20%D8%A7%D9%84%D8%AE%D8%A7%D9%85%D8%B3%D8%8C%20%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D9%86%D8%B5%D8%B1%D8%8C%20%D9%85%D8%AF%D9%8A%D9%86%D8%AA%D9%8A%D8%8C%20%D8%A7%D9%84%D8%B4%D8%B1%D9%88%D9%82%D8%8C%20%D9%85%D8%B5%D8%B1%20%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9%D8%8C%20%D8%A7%D9%84%D8%B1%D8%AD%D8%A7%D8%A8",
+        "fb": "https://www.facebook.com/197147993485479"
       },
       {
         "name": "عيادات شامة",
@@ -441,7 +448,8 @@
         "area": "شيراتون (صن سيتي مول)",
         "phone": "01554871981",
         "maps": "https://www.google.com/maps/search/?api=1&query=Phyxing%20%E2%80%94%20Physical%20Therapy%20%26%20Rehabilitation%20%D8%B4%D9%8A%D8%B1%D8%A7%D8%AA%D9%88%D9%86%20%28%D8%B5%D9%86%20%D8%B3%D9%8A%D8%AA%D9%8A%20%D9%85%D9%88%D9%84%29%D8%8C%20%D8%A7%D9%84%D8%B4%D8%B1%D9%88%D9%82%20%28%D8%AA%D9%8A%D8%B1%D8%A7%D8%B3%20%D9%85%D9%88%D9%84%29%D8%8C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9%20%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9%20%28G7%29%D8%8C%20%D8%AC%D8%A7%D8%B1%D8%AF%D9%86%208",
-        "link": "https://phyxing.com"
+        "link": "https://phyxing.com",
+        "fb": "https://www.facebook.com/967481620079291"
       },
       {
         "name": "عيادة اسنان بسمة حلوة",
@@ -489,14 +497,15 @@
         "name": "عيادات الشفا",
         "area": "القاهرة",
         "phone": "01002503146",
-        "maps": "https://www.google.com/maps/search/?api=1&query=%D8%B9%D9%8A%D8%A7%D8%AF%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B4%D9%81%D8%A7%2012%20%D8%B4%20%D8%B9%D8%A8%D8%AF%20%D8%A7%D9%84%D8%B9%D8%A7%D8%B7%D9%89%2C%20%D8%A7%D9%84%D9%85%D8%B1%D8%AC%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.%20%D8%A7%D9%84%D9%85%D8%B1%D8%AC%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
+        "maps": "https://www.google.com/maps/search/?api=1&query=%D8%B9%D9%8A%D8%A7%D8%AF%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B4%D9%81%D8%A7%2012%20%D8%B4%20%D8%B9%D8%A8%D8%AF%20%D8%A7%D9%84%D8%B9%D8%A7%D8%B7%D9%89%2C%20%D8%A7%D9%84%D9%85%D8%B1%D8%AC%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.%20%D8%A7%D9%84%D9%85%D8%B1%D8%AC%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9",
+        "fb": "https://www.facebook.com/alshafaEG"
       },
       {
         "name": "عيادة سمايل شو للاسنان",
         "area": "مدينة نصر",
         "phone": "01150031033",
         "maps": "https://www.google.com/maps/search/?api=1&query=%D8%B9%D9%8A%D8%A7%D8%AF%D8%A9%20%D8%B3%D9%85%D8%A7%D9%8A%D9%84%20%D8%B4%D9%88%20%D9%84%D9%84%D8%A7%D8%B3%D9%86%D8%A7%D9%86%2038%20%D8%B4%20%D8%B9%D8%B2%D8%AA%20%D8%B3%D9%84%D8%A7%D9%85%D8%A9%2C%20%D9%85%D8%AA%D9%81%D8%B1%D8%B9%20%D9%85%D9%86%20%D8%B4%20%D8%B9%D8%A8%D8%A7%D8%B3%20%D8%A7%D9%84%D8%B9%D9%82%D8%A7%D8%AF%2C%20%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D9%86%D8%B5%D8%B1%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.%20%D9%85%D8%AF%D9%8A%D9%86%D8%A9%20%D9%86%D8%B5%D8%B1%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9",
-        "link": "https://www.facebook.com/237022469978222"
+        "fb": "https://www.facebook.com/237022469978222"
       },
       {
         "name": "عيادة سمايل للاسنان",
@@ -601,7 +610,7 @@
         "area": "الإسكندرية",
         "phone": "01207010751",
         "maps": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B3%D9%84%D9%85%20%D8%B3%D8%AA%D9%88%D8%B1",
-        "link": "https://www.facebook.com/654319538057288"
+        "fb": "https://www.facebook.com/654319538057288"
       },
       {
         "name": "شانيل",
@@ -682,7 +691,7 @@
         "area": "الهرم",
         "phone": "01006321774",
         "maps": "https://www.google.com/maps/search/?api=1&query=%D8%A7%D9%84%D9%85%D9%83%D8%AA%D8%A8%20%D8%A7%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86%D9%89%20%D9%84%D9%84%D9%85%D8%AD%D8%A7%D9%85%D8%A7%D9%87%20%D9%88%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%B4%D8%A7%D8%B1%D8%A7%D8%AA%20%D8%A7%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86%D9%8A%D8%A9%204%20%D8%B4%20%D8%B9%D8%AC%D9%85%D9%89%20%D9%85%D8%AA%D9%81%D8%B1%D8%B9%20%D9%85%D9%86%20%D8%B4%20%D8%A7%D9%84%D8%A7%D8%B3%D8%AF%20-%20%D8%A7%D9%84%D8%AF%D9%88%D8%B1%201%2C%20%D8%A7%D9%84%D8%B9%D9%85%D8%B1%D8%A7%D9%86%D9%8A%D8%A9%20%D8%A7%D9%84%D8%BA%D8%B1%D8%A8%D9%8A%D8%A9%2C%20%D8%A7%D9%84%D9%87%D8%B1%D9%85%2C%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9.%20%D8%A7%D9%84%D9%87%D8%B1%D9%85%2C%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9",
-        "link": "https://www.facebook.com/104852441238722"
+        "fb": "https://www.facebook.com/104852441238722"
       },
       {
         "name": "المكتب الاستشارى للمحاماه",
