@@ -300,6 +300,11 @@
     safeCheck('notify');
   });
 
+  // التطبيق مفتوح في الخلفية: نفحص كل شوية عشان إشعار إنستنكت يوصل بسرعة
+  setInterval(() => {
+    if (document.hidden && supported && Notification.permission === 'granted') safeCheck('notify');
+  }, 3 * 60 * 1000);
+
   // أول ما المستخدم يعلّم تاسك خلص، نبلّغ النواة بالمنجز
   document.addEventListener('click', e => {
     if (e.target.closest('[data-toggle]')) setTimeout(() => safeCheck('preview'), 60);
