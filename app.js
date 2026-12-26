@@ -1495,6 +1495,7 @@
               : `<a class="lead-btn send" href="tel:${esc(l.phone)}">اتصل · ${esc(l.phone)}</a>`}
             <a class="lead-btn" href="tel:${esc(l.phone)}">اتصل</a>
             ${l.maps ? `<a class="lead-btn" href="${esc(l.maps)}" target="_blank" rel="noopener">الماب</a>` : ''}
+            ${l.fb ? `<a class="lead-btn fb" href="${esc(l.fb)}" target="_blank" rel="noopener">فيسبوك ↗</a>` : ''}
             ${l.link ? `<a class="lead-btn page" href="${esc(l.link)}" target="_blank" rel="noopener">الصفحة ↗</a>` : ''}
           </div>
         </div>`).join('') : `<div class="empty"><b>مفيش عملاء لسه</b>ملف leads.json لسه ما اتحمّلش.</div>`}`;
