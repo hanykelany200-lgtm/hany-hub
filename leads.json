@@ -424,7 +424,8 @@
         "area": "المهندسين/الدقي (25 ش مكة)",
         "phone": "01009450728",
         "maps": "https://www.google.com/maps/search/?api=1&query=Technoclinic%20%28%D8%AA%D9%83%D9%86%D9%88%D9%83%D9%84%D9%8A%D9%86%D9%83%29%20%D8%A7%D9%84%D9%85%D9%87%D9%86%D8%AF%D8%B3%D9%8A%D9%86/%D8%A7%D9%84%D8%AF%D9%82%D9%8A%20%2825%20%D8%B4%20%D9%85%D9%83%D8%A9%29%D8%8C%20%D9%88%D8%B3%D8%B7%20%D8%A7%D9%84%D8%A8%D9%84%D8%AF%20%28183%20%D8%B4%20%D8%A7%D9%84%D8%AA%D8%AD%D8%B1%D9%8A%D8%B1%29",
-        "link": "https://technoclinics.com"
+        "link": "https://technoclinics.com",
+        "fb": "https://www.facebook.com/technoclinicspecialityclinics"
       },
       {
         "name": "Les Enfants Pediatric Specialized Clinics",
@@ -483,7 +484,8 @@
         "name": "مركز د. شاهين الطبى",
         "area": "حلوان",
         "phone": "01223640124",
-        "maps": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B1%D9%83%D8%B2%20%D8%AF.%20%D8%B4%D8%A7%D9%87%D9%8A%D9%86%20%D8%A7%D9%84%D8%B7%D8%A8%D9%89%20140%20%D8%B7%D8%B1%D9%8A%D9%82%20%D9%85%D8%B5%D8%B1%20%D8%AD%D9%84%D9%88%D8%A7%D9%86%20%D8%A7%D9%84%D8%B2%D8%B1%D8%A7%D8%B9%D9%89%2C%20%D8%B7%D8%B1%D9%87%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.%20%D8%B7%D8%B1%D9%87%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
+        "maps": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B1%D9%83%D8%B2%20%D8%AF.%20%D8%B4%D8%A7%D9%87%D9%8A%D9%86%20%D8%A7%D9%84%D8%B7%D8%A8%D9%89%20140%20%D8%B7%D8%B1%D9%8A%D9%82%20%D9%85%D8%B5%D8%B1%20%D8%AD%D9%84%D9%88%D8%A7%D9%86%20%D8%A7%D9%84%D8%B2%D8%B1%D8%A7%D8%B9%D9%89%2C%20%D8%B7%D8%B1%D9%87%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.%20%D8%B7%D8%B1%D9%87%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9",
+        "fb": "https://www.facebook.com/shahin.clinical"
       },
       {
         "name": "عيادة د. نرمين ابو شوشة",
