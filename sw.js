@@ -1,6 +1,6 @@
 importScripts('notify-core.js');
 
-const CACHE = 'hanyhub-v8';
+const CACHE = 'hanyhub-v9';
 const SHELL = [
   './',
   'index.html',
