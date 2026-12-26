@@ -261,8 +261,14 @@
   async function check(mode) {
     const perm = supported ? Notification.permission : 'unsupported';
     const live = mode === 'notify' && perm === 'granted';
-    const r = await Core.runCheck({ done: doneIds(), preview: !live });
+    const visible = document.visibilityState === 'visible';
+    // لو التطبيق قدامه على الشاشة منعرضش إشعار نظام — بنسجّله في القايمة وبنطلّع تنبيه صغير
+    const r = await Core.runCheck({ done: doneIds(), preview: !live, show: live ? !visible : undefined });
     setBadge(r.badge);
+    if (live && visible && r.notifications && r.notifications.length) {
+      toast(r.notifications[0].title);
+      if (!wrap.hidden) paint().catch(() => {});
+    }
     return r;
   }
 
