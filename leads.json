@@ -166,13 +166,15 @@
         "name": "مطعم شامينا",
         "area": "شبرا",
         "phone": "01206905308",
-        "maps": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%B4%D8%A7%D9%85%D9%8A%D9%86%D8%A7%20117%20%D8%B4%20%D8%A7%D9%84%D8%AA%D8%B1%D8%B9%D8%A9%20%D8%A7%D9%84%D8%A8%D9%88%D9%84%D8%A7%D9%82%D9%8A%D8%A9%2C%20%D8%B4%D8%A8%D8%B1%D8%A7%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.%20%D8%B4%D8%A8%D8%B1%D8%A7%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9"
+        "maps": "https://www.google.com/maps/search/?api=1&query=%D9%85%D8%B7%D8%B9%D9%85%20%D8%B4%D8%A7%D9%85%D9%8A%D9%86%D8%A7%20117%20%D8%B4%20%D8%A7%D9%84%D8%AA%D8%B1%D8%B9%D8%A9%20%D8%A7%D9%84%D8%A8%D9%88%D9%84%D8%A7%D9%82%D9%8A%D8%A9%2C%20%D8%B4%D8%A8%D8%B1%D8%A7%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9.%20%D8%B4%D8%A8%D8%B1%D8%A7%2C%20%D8%A7%D9%84%D9%82%D8%A7%D9%87%D8%B1%D8%A9",
+        "fb": "https://www.facebook.com/100063984465276"
       },
       {
         "name": "شقاوة كافيه",
         "area": "الهرم",
         "phone": "01116336152",
-        "maps": "https://www.google.com/maps/search/?api=1&query=%D8%B4%D9%82%D8%A7%D9%88%D8%A9%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%2055%20%D8%B4%20%D9%85%D8%AD%D9%85%D8%AF%20%D9%85%D8%AA%D9%88%D9%84%D9%89%20%D8%A7%D9%84%D8%B4%D8%B9%D8%B1%D8%A7%D9%88%D9%89%2C%20%D8%A7%D9%84%D9%87%D8%B1%D9%85%2C%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9.%20%D8%A7%D9%84%D9%87%D8%B1%D9%85%2C%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9"
+        "maps": "https://www.google.com/maps/search/?api=1&query=%D8%B4%D9%82%D8%A7%D9%88%D8%A9%20%D9%83%D8%A7%D9%81%D9%8A%D9%87%2055%20%D8%B4%20%D9%85%D8%AD%D9%85%D8%AF%20%D9%85%D8%AA%D9%88%D9%84%D9%89%20%D8%A7%D9%84%D8%B4%D8%B9%D8%B1%D8%A7%D9%88%D9%89%2C%20%D8%A7%D9%84%D9%87%D8%B1%D9%85%2C%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9.%20%D8%A7%D9%84%D9%87%D8%B1%D9%85%2C%20%D8%A7%D9%84%D8%AC%D9%8A%D8%B2%D8%A9",
+        "fb": "https://www.facebook.com/61551087744770"
       },
       {
         "name": "كافيه القلعة",
@@ -271,7 +273,8 @@
         "name": "1980 Coffee",
         "area": "المعادي",
         "phone": "01211000990",
-        "maps": "https://www.google.com/maps/search/?api=1&query=1980%20Coffee%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%8A%D8%8C%20%D8%B4%D8%A7%D8%B1%D8%B9%20%D9%A2%D9%A5%D9%A0"
+        "maps": "https://www.google.com/maps/search/?api=1&query=1980%20Coffee%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%8A%D8%8C%20%D8%B4%D8%A7%D8%B1%D8%B9%20%D9%A2%D9%A5%D9%A0",
+        "fb": "https://www.facebook.com/1980.coffe"
       },
       {
         "name": "El Qahwa Khan",
@@ -284,7 +287,8 @@
         "name": "Café Greco",
         "area": "المعادي",
         "phone": "01227930397",
-        "maps": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9%20Greco%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%8A%D8%8C%20%D9%A6%D9%A4%20%D8%B4%D8%A7%D8%B1%D8%B9%20%D9%A9"
+        "maps": "https://www.google.com/maps/search/?api=1&query=Caf%C3%A9%20Greco%20%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D8%AF%D9%8A%D8%8C%20%D9%A6%D9%A4%20%D8%B4%D8%A7%D8%B1%D8%B9%20%D9%A9",
+        "fb": "https://www.facebook.com/Cafe-Greco-184582971646024"
       },
       {
         "name": "Usta Cafe",
