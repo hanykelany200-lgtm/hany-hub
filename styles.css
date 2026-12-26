@@ -529,6 +529,7 @@ button{font:inherit;color:inherit}
   font-size:clamp(10.5px,2.9vw,12px);color:var(--accent);font-weight:500;
 }
 .lead-btn.page{color:var(--accent);border-color:var(--accent-line)}
+.lead-btn.fb{color:var(--accent);border-color:var(--accent-line)}
 .lead-btn.send{
   background:var(--accent);color:var(--accent-ink);border-color:transparent;font-weight:600;
 }
